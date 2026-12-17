@@ -1,5 +1,385 @@
 [
   {
+    "id": "6007560052",
+    "title": "IT Operations Technician II",
+    "company": "CenturyLink",
+    "location": "Weehawken, Hudson County",
+    "url": "https://www.adzuna.com/details/6007560052?utm_medium=api&utm_source=f6273cbd",
+    "date_posted": "2026-12-16T22:39:09Z",
+    "description_snippet": "Lumen is the trusted network for the AI\u2011powered world, connecting people, data, and applications through our expansive fiber network and connected ecosystem. We enable secure, high\u2011performance connectivity across cloud, edge, and AI workloads for enterprises, governments, and com",
+    "source": "Adzuna"
+  },
+  {
+    "id": "6007493683",
+    "title": "Service Support Analyst",
+    "company": "Envera Systems",
+    "location": "Lakewood Ranch, Manatee County",
+    "url": "https://www.adzuna.com/details/6007493683?utm_medium=api&utm_source=f6273cbd",
+    "date_posted": "2026-12-16T20:21:07Z",
+    "description_snippet": "About the Organization: Envera Systems is a leading provider of smart community security and access control solutions, offering cloud-based technology that enhances safety, convenience, and peace of mind. Our platform integrates video surveillance, virtual gate services, and acce",
+    "source": "Adzuna"
+  },
+  {
+    "id": "6007493526",
+    "title": "IT Enterprise Services Architect",
+    "company": "Wahl Clipper Corporation",
+    "location": "O'Hare, Chicago",
+    "url": "https://www.adzuna.com/details/6007493526?utm_medium=api&utm_source=f6273cbd",
+    "date_posted": "2026-12-16T20:21:05Z",
+    "description_snippet": "Wahl Empowers People To Be Their Best! The IT Enterprise Services Architect is responsible for providing business-facing and technical leadership for the organization's enterprise application portfolio. This role delivers operational support and advanced troubleshooting for compl",
+    "source": "Adzuna"
+  },
+  {
+    "id": "6007492898",
+    "title": "Bioinformatics Business Analyst",
+    "company": "Metas Solutions",
+    "location": "Vista Grove, DeKalb County",
+    "url": "https://www.adzuna.com/details/6007492898?utm_medium=api&utm_source=f6273cbd",
+    "date_posted": "2026-12-16T20:20:54Z",
+    "description_snippet": "Metas Solutions excels in providing strategic consulting, program management, and data-driven analytics to federal public health agencies. Our expertise enhances health systems and delivers measurable outcomes, helping agencies achieve their mission. We collaborate with federal p",
+    "source": "Adzuna"
+  },
+  {
+    "id": "6007492389",
+    "title": "Property Management Coordinator",
+    "company": "Summit Properties",
+    "location": "Queen Park, Chittenden County",
+    "url": "https://www.adzuna.com/details/6007492389?utm_medium=api&utm_source=f6273cbd",
+    "date_posted": "2026-12-16T20:20:51Z",
+    "description_snippet": "Summit Properties seeks an Property Management & Compliance Coordinator that will work at either our main office in South Burlington, VT or at one of our properties . Property Management & Compliance Coordinator will work closely with the Director of Property Operations to suppor",
+    "source": "Adzuna"
+  },
+  {
+    "id": "6007492247",
+    "title": "HPC AI Technical Inventory Management, (Onsite - Royse City)",
+    "company": "Hewlett Packard Enterprise Company",
+    "location": "Highland Park, Dallas",
+    "url": "https://www.adzuna.com/details/6007492247?utm_medium=api&utm_source=f6273cbd",
+    "date_posted": "2026-12-16T20:20:50Z",
+    "description_snippet": "HPC AI Technical Inventory Management, (Onsite - Royse City) This role has been designated as 'Remote/Teleworker', which means you will primarily work from home. Who We Are: Hewlett Packard Enterprise is the global edge-to-cloud company advancing the way people live and work. We",
+    "source": "Adzuna"
+  },
+  {
+    "id": "6007492258",
+    "title": "High Performance Compute Systems Site Lead (Onsite - Royse City, TX)",
+    "company": "Hewlett Packard Enterprise Company",
+    "location": "Highland Park, Dallas",
+    "url": "https://www.adzuna.com/details/6007492258?utm_medium=api&utm_source=f6273cbd",
+    "date_posted": "2026-12-16T20:20:50Z",
+    "description_snippet": "High Performance Compute Systems Site Lead (Onsite - Royse City, TX) This role has been designated as 'Remote/Teleworker', which means you will primarily work from home. Who We Are: Hewlett Packard Enterprise is the global edge-to-cloud company advancing the way people live and w",
+    "source": "Adzuna"
+  },
+  {
+    "id": "6007491716",
+    "title": "Help Desk Team Lead",
+    "company": "LinTech Global",
+    "location": "Lewistown, Frederick County",
+    "url": "https://www.adzuna.com/details/6007491716?utm_medium=api&utm_source=f6273cbd",
+    "date_posted": "2026-12-16T20:20:45Z",
+    "description_snippet": "Dexian Government Solutions. is recruiting for a Help Desk Support Technician to support our contract at the USAMRIID in Fort Detrick, MD. Target Salary : $60,000.00 Position Overview: Dexian Government Solutions is seeking a Help Desk Technician to support mission-critical infra",
+    "source": "Adzuna"
+  },
+  {
+    "id": "6007491680",
+    "title": "Help Desk Team Lead",
+    "company": "LinTech Global",
+    "location": "Lewistown, Frederick County",
+    "url": "https://www.adzuna.com/details/6007491680?utm_medium=api&utm_source=f6273cbd",
+    "date_posted": "2026-12-16T20:20:45Z",
+    "description_snippet": "Dexian Government Solutions. is recruiting for a Help Desk Team Lead to support our contract at the USAMRIID in Fort Detrick, MD. Target Salary : $80,000.00 Position Overview: Dexian Government Solutions is seeking an experienced Help Desk Team Lead to lead the contractor Custome",
+    "source": "Adzuna"
+  },
+  {
+    "id": "6007478903",
+    "title": "Data Center Infrastructure Technician",
+    "company": "Amazon Web Services, Inc.",
+    "location": "Wharton, Wharton County",
+    "url": "https://www.adzuna.com/land/ad/6007478903?se=tsOxZ8_58RGebu80NCc2_w&utm_medium=api&utm_source=f6273cbd&v=12257CFC760B00F898A89FFA3EF6E01ABA49DA28",
+    "date_posted": "2026-12-16T20:19:27Z",
+    "description_snippet": "Amazon Web Services, Inc. is seeking an Infra Delivery Install Technician to build and expand AWS data center capacity. In this on-site role, you will install, rack, and cable servers, switches, and related infrastructure, executing build plans with precision and high ownership.",
+    "source": "Adzuna"
+  },
+  {
+    "id": "6007452428",
+    "title": "IT - Help Desk Technician",
+    "company": "Life Cycle Power",
+    "location": "Houston, Harris County",
+    "url": "https://www.adzuna.com/details/6007452428?utm_medium=api&utm_source=f6273cbd",
+    "date_posted": "2026-12-16T20:15:04Z",
+    "description_snippet": "IT - Help Desk Technician Job Status: Full Time Location: Houston, Texas (Onsite) Available Schedule(s) : 1st Shift: 7 AM \u2013 7 PM (Monday through Saturday) 2nd Shift: 7 PM \u2013 7 AM (Monday through Sunday) POSITION SUMMARY: We are hiring an Entry Level IT - Help Desk Technician who i",
+    "source": "Adzuna"
+  },
+  {
+    "id": "6007445645",
+    "title": "Lead Database Management Analyst",
+    "company": "Nationwide IT Services",
+    "location": "Fairfax, Fairfax County",
+    "url": "https://www.adzuna.com/details/6007445645?utm_medium=api&utm_source=f6273cbd",
+    "date_posted": "2026-12-16T20:12:53Z",
+    "description_snippet": "Lead Database Management Analyst Full Time The Lead Database Management Analyst provides technical leadership for database architecture and data services supporting a U.S. Navy labor-reporting application. The position guides database design, integration, performance, data integr",
+    "source": "Adzuna"
+  },
+  {
+    "id": "6007441547",
+    "title": "Facilities Services Coordinator (Remote)",
+    "company": "Kaiva Services",
+    "location": "US",
+    "url": "https://www.adzuna.com/details/6007441547?utm_medium=api&utm_source=f6273cbd",
+    "date_posted": "2026-12-16T20:11:40Z",
+    "description_snippet": "Kaiva Services is looking for a Facilities Services Coordinator (Remote) Location: Remote (Washington, DC area preferred; no onsite requirement) Type: Full-time Reports to: Director of Facilities Compensation: $90,000 \u2013 $110,000  benefits About the role Kaiva Services is looking",
+    "source": "Adzuna"
+  },
+  {
+    "id": "6007440752",
+    "title": "IT Infrastructure Compliance Engineer",
+    "company": "Vailexa",
+    "location": "Santa Clara, Santa Clara County",
+    "url": "https://www.adzuna.com/details/6007440752?utm_medium=api&utm_source=f6273cbd",
+    "date_posted": "2026-12-16T20:11:30Z",
+    "description_snippet": "Build More Than Just a Career. Build Your Future. At Vailexa, we\u2019re not just hiring \u2014 we\u2019re building thinkers, creators, and future leaders. We believe in giving people the space to grow, the freedom to think, and the opportunity to create real impact from day one. If you\u2019re some",
+    "source": "Adzuna"
+  },
+  {
+    "id": "6007440702",
+    "title": "Business Systems Analyst",
+    "company": "The Computer Merchant, Ltd",
+    "location": "US",
+    "url": "https://www.adzuna.com/details/6007440702?utm_medium=api&utm_source=f6273cbd",
+    "date_posted": "2026-12-16T20:11:30Z",
+    "description_snippet": "JOB TITLE: Associate Professional, Business Analyst JOB LOCATION: Remote WAGE RANGE: $30hr to $35hr w2 JOB NUMBER: 26-01320 JOB DESCRIPTION We are seeking a highly motivated and detail-oriented Operations Business Analyst to join our team. This position is responsible for the dai",
+    "source": "Adzuna"
+  },
+  {
+    "id": "6007439814",
+    "title": "Healthcare Data Analyst (Remote)",
+    "company": "Blanchard Valley Health System",
+    "location": "Findlay, Hancock County",
+    "url": "https://www.adzuna.com/details/6007439814?utm_medium=api&utm_source=f6273cbd",
+    "date_posted": "2026-12-16T20:11:20Z",
+    "description_snippet": "Remote States: Ohio, North Carolina, South Carolina, Georgia, Tennessee and Florida PURPOSE OF THIS POSITION The Data Analyst works with the Directors/Managers throughout BVHS to research and analyze relevant clinical, utilization, cost, and program outcome data to identify oppor",
+    "source": "Adzuna"
+  },
+  {
+    "id": "6007439654",
+    "title": "MS 365 / Entra Architect",
+    "company": "Ekman Associates, Inc",
+    "location": "Orange, Orange County",
+    "url": "https://www.adzuna.com/details/6007439654?utm_medium=api&utm_source=f6273cbd",
+    "date_posted": "2026-12-16T20:11:18Z",
+    "description_snippet": "Job Description Title: MS 365 / Entra Architect Location: Remote Ekman Associates is a management consulting firm that specializes in developing business, digital, and technology strategy, delivering solutions, and addressing human resource demands. Summary: Seeking an experience",
+    "source": "Adzuna"
+  },
+  {
+    "id": "6007439376",
+    "title": "Operations Analyst I",
+    "company": "Pinnacle Technical Resources",
+    "location": "Financial District, San Francisco",
+    "url": "https://www.adzuna.com/details/6007439376?utm_medium=api&utm_source=f6273cbd",
+    "date_posted": "2026-12-16T20:11:11Z",
+    "description_snippet": "Position: Sales Operations Specialists Location: 100% Remote Duration: 3 Months (with possible extension) Pay rate: $25/hr-$30/hr 181600 Sales Operations Specialist - Opportunity Creation & Management Team: Strategy & Operations, Business Process Locations: Flexible, must be avai",
+    "source": "Adzuna"
+  },
+  {
+    "id": "6007439321",
+    "title": "Business Analyst - II",
+    "company": "Pinnacle Technical Resources",
+    "location": "Seattle, King County",
+    "url": "https://www.adzuna.com/details/6007439321?utm_medium=api&utm_source=f6273cbd",
+    "date_posted": "2026-12-16T20:11:09Z",
+    "description_snippet": "Position: Business Analyst Location: Remote Duration: 6 Months (with possible extension) Pay rate: $45/hr-$50/hr 181638 Every executive review, product strategy discussion and financial plan at Salesforce depends on how we attribute pipeline, bookings and revenue across our produ",
+    "source": "Adzuna"
+  },
+  {
+    "id": "6007439222",
+    "title": "Junior Data Analyst/Junior Software Developer \u2013 Remote",
+    "company": "SynergisticIT",
+    "location": "San Jose, Santa Clara County",
+    "url": "https://www.adzuna.com/details/6007439222?utm_medium=api&utm_source=f6273cbd",
+    "date_posted": "2026-12-16T20:11:08Z",
+    "description_snippet": "The Degree Was Enough to Apply. Not Enough to Get Hired. You finished a computer science, IT, or engineering degree and expected recruiters to call. Instead, applications sit in ATS queues, \"entry-level\u201d Java jobs ask for two years of Spring Boot, and campus career services send",
+    "source": "Adzuna"
+  },
+  {
+    "id": "6007439175",
+    "title": "Entry-Level Data Engineer/Entry-Level Application Developer \u2013 Remote",
+    "company": "SynergisticIT",
+    "location": "Foy, Los Angeles County",
+    "url": "https://www.adzuna.com/details/6007439175?utm_medium=api&utm_source=f6273cbd",
+    "date_posted": "2026-12-16T20:11:07Z",
+    "description_snippet": "Ghosted After Applying: Candidates Tired of Silence Ghosting Is Now the Default. It Does Not Have to Be Your Default. You apply, sometimes complete a HackerRank, and then nothing. No rejection, no recruiter, no feedback. Data engineer roles are competitive, and companies ghost ca",
+    "source": "Adzuna"
+  },
+  {
+    "id": "6007439166",
+    "title": "Junior Operations Data Analyst/Junior Software Developer \u2013 Remote",
+    "company": "SynergisticIT",
+    "location": "Jacksonville, Duval County",
+    "url": "https://www.adzuna.com/details/6007439166?utm_medium=api&utm_source=f6273cbd",
+    "date_posted": "2026-12-16T20:11:07Z",
+    "description_snippet": "Three Hundred  Applications, Zero Recruiter Calls Volume Is Not a Strategy When Nobody Opens the Resume You track applications in a spreadsheet. The number looks impressive. The callback count is zero. ATS filters, keyword mismatches, and sourcers who never see your name are not",
+    "source": "Adzuna"
+  },
+  {
+    "id": "6007439147",
+    "title": "Operations Analyst II",
+    "company": "Pinnacle Technical Resources",
+    "location": "Seattle, King County",
+    "url": "https://www.adzuna.com/details/6007439147?utm_medium=api&utm_source=f6273cbd",
+    "date_posted": "2026-12-16T20:11:07Z",
+    "description_snippet": "Position: Operations Analyst II Location: Remote Duration: Contract Job ID: 181637 Job Overview: This Operations Analyst II role focuses on supporting critical revenue, product, and operational data processes that underpin executive reviews, product strategy discussions, and fina",
+    "source": "Adzuna"
+  },
+  {
+    "id": "6007438878",
+    "title": "Computer Forensics Analyst - Remote- 1 Week Contract Role",
+    "company": "The Peak Organization",
+    "location": "US",
+    "url": "https://www.adzuna.com/details/6007438878?utm_medium=api&utm_source=f6273cbd",
+    "date_posted": "2026-12-16T20:11:00Z",
+    "description_snippet": "Job Summary We are looking for an experienced Digital Forensics Analyst with hands-on experience using EnCase and FTK (Forensic Toolkit) to conduct digital forensic investigations, collect and preserve electronic evidence, analyze digital devices, and support cybersecurity incide",
+    "source": "Adzuna"
+  },
+  {
+    "id": "6007434910",
+    "title": "Information Security Analyst - Hybrid/Remote",
+    "company": "Genesis10",
+    "location": "Pittsburgh, Allegheny County",
+    "url": "https://www.adzuna.com/details/6007434910?utm_medium=api&utm_source=f6273cbd",
+    "date_posted": "2026-12-16T20:09:49Z",
+    "description_snippet": "Genesis10 is currently seeking a Senior Information Security Analyst \u2013 Application Penetration Tester for a Remote position with a Major Healthcare System located in Pittsburgh, PA. This is a 6-month contract-to-hire opportunity with three openings. Candidates local to the Pittsb",
+    "source": "Adzuna"
+  },
+  {
+    "id": "6007433988",
+    "title": "Administrative Operations Specialist (Remote)",
+    "company": "Never Ending Travels",
+    "location": "Los Angeles, Los Angeles County",
+    "url": "https://www.adzuna.com/details/6007433988?utm_medium=api&utm_source=f6273cbd",
+    "date_posted": "2026-12-16T20:09:34Z",
+    "description_snippet": "About the Role Our team is looking for a detail-oriented Administrative Operations Specialist to help maintain organized planning processes and coordinate the administrative details associated with customized vacation arrangements. This position focuses on managing information, t",
+    "source": "Adzuna"
+  },
+  {
+    "id": "6007433948",
+    "title": "Administrative Services Coordinator (Remote)",
+    "company": "Never Ending Travels",
+    "location": "Cleveland, Cuyahoga County",
+    "url": "https://www.adzuna.com/details/6007433948?utm_medium=api&utm_source=f6273cbd",
+    "date_posted": "2026-12-16T20:09:33Z",
+    "description_snippet": "About the Role We are seeking an organized and dependable Administrative Services Coordinator to assist with client communication, vacation planning, reservation management, and administrative responsibilities in a fully remote environment. This position involves supporting indiv",
+    "source": "Adzuna"
+  },
+  {
+    "id": "6007433134",
+    "title": "Network Engineer",
+    "company": "NAPCO Security Technologies",
+    "location": "Amityville, Suffolk County",
+    "url": "https://www.adzuna.com/details/6007433134?utm_medium=api&utm_source=f6273cbd",
+    "date_posted": "2026-12-16T20:09:23Z",
+    "description_snippet": "Position: Network Engineer Company: NAPCO Security Technologies, Inc. Location: Amityville, NY Reports to: Vice President, IT Company: NAPCO Security Technologies, a worldwide leader in the design and manufacturing of reliable, innovative solutions for physical security, access c",
+    "source": "Adzuna"
+  },
+  {
+    "id": "6007432760",
+    "title": "Network Operations Center (NOC) Engineer",
+    "company": "Presidio",
+    "location": "US",
+    "url": "https://www.adzuna.com/details/6007432760?utm_medium=api&utm_source=f6273cbd",
+    "date_posted": "2026-12-16T20:09:18Z",
+    "description_snippet": "Presidio is seeking a REMOTE Network Operations Center (NOC) Engineer to support a customer's vulnerability remediation and patch management initiatives. The successful candidates will have experience supporting enterprise network and security infrastructure, with a focus on patc",
+    "source": "Adzuna"
+  },
+  {
+    "id": "6007432102",
+    "title": "Insurance Underwriter",
+    "company": "Diedre Moire Corp.",
+    "location": "Eastland Commons, McLean County",
+    "url": "https://www.adzuna.com/details/6007432102?utm_medium=api&utm_source=f6273cbd",
+    "date_posted": "2026-12-16T20:09:09Z",
+    "description_snippet": "Insurance Underwriter Contractors - Bloomington, IL Insurance Underwriter Specialty Contractors and Service Providers General Liability GL Professional Liability PL Excess Liability Commercial Auto Workers' Compensation WC Property Damage Pollution HVAC Fire Suppression Pest Cont",
+    "source": "Adzuna"
+  },
+  {
+    "id": "6007431046",
+    "title": "Vulnerability Response Analyst - Remote",
+    "company": "Genesis10",
+    "location": "Castro District, San Francisco",
+    "url": "https://www.adzuna.com/details/6007431046?utm_medium=api&utm_source=f6273cbd",
+    "date_posted": "2026-12-16T20:08:55Z",
+    "description_snippet": "Aptask Global Workforce (AGW) is seeking a Vulnerability Response Analyst for a Remote position with a Leading Technology Firm located in the United States. This is a 6 month contract opportunity. This role joins a global vulnerability response team operating across North America",
+    "source": "Adzuna"
+  },
+  {
+    "id": "6007430745",
+    "title": "Computer Support Specialist-Journeyman",
+    "company": "NuAxis Innovations",
+    "location": "Capitol Heights, Prince George's County",
+    "url": "https://www.adzuna.com/details/6007430745?utm_medium=api&utm_source=f6273cbd",
+    "date_posted": "2026-12-16T20:08:50Z",
+    "description_snippet": "We are a federal IT company on a mission to make customer experience (CX) the center of every government solution. Technology is our Passion. People are our Purpose. We know tech, but we love people. NuAxis is home to thinkers and feelers, engineers and artists. We work hard and",
+    "source": "Adzuna"
+  },
+  {
+    "id": "6007429813",
+    "title": "Computer Support Specialist-Journeyman",
+    "company": "NuAxis Innovations",
+    "location": "Portland, Multnomah County",
+    "url": "https://www.adzuna.com/details/6007429813?utm_medium=api&utm_source=f6273cbd",
+    "date_posted": "2026-12-16T20:08:36Z",
+    "description_snippet": "We are a federal IT company on a mission to make customer experience (CX) the center of every government solution. Technology is our Passion. People are our Purpose. We know tech, but we love people. NuAxis is home to thinkers and feelers, engineers and artists. We work hard and",
+    "source": "Adzuna"
+  },
+  {
+    "id": "6007422153",
+    "title": "Compliance Analyst",
+    "company": "The Computer Merchant, Ltd",
+    "location": "US",
+    "url": "https://www.adzuna.com/details/6007422153?utm_medium=api&utm_source=f6273cbd",
+    "date_posted": "2026-12-16T20:06:58Z",
+    "description_snippet": "JOB TITLE: COMPLIANCE ANALYST JOB LOCATION: REMOTE WAGE RANGE*: 44.00-48.00 PER HOUR JOB NUMBER: RTXCJP00002117 JOB DESCRIPTION The Compliance Analyst supports the development, monitoring, and enforcement of regulatory and internal compliance requirements. This role analyzes poli",
+    "source": "Adzuna"
+  },
+  {
+    "id": "6007420744",
+    "title": "Subject Matter Expert (Task Lead)",
+    "company": "NuAxis Innovations",
+    "location": "Glendale, Denver",
+    "url": "https://www.adzuna.com/details/6007420744?utm_medium=api&utm_source=f6273cbd",
+    "date_posted": "2026-12-16T20:06:41Z",
+    "description_snippet": "We are a federal IT company on a mission to make customer experience (CX) the center of every government solution. Technology is our Passion. People are our Purpose. We know tech, but we love people. NuAxis is home to thinkers and feelers, engineers and artists. We work hard and",
+    "source": "Adzuna"
+  },
+  {
+    "id": "6007419784",
+    "title": "Computer Support Specialist-Journeyman",
+    "company": "NuAxis Innovations",
+    "location": "Worland, Washakie County",
+    "url": "https://www.adzuna.com/details/6007419784?utm_medium=api&utm_source=f6273cbd",
+    "date_posted": "2026-12-16T20:06:29Z",
+    "description_snippet": "We are a federal IT company on a mission to make customer experience (CX) the center of every government solution. Technology is our Passion. People are our Purpose. We know tech, but we love people. NuAxis is home to thinkers and feelers, engineers and artists. We work hard and",
+    "source": "Adzuna"
+  },
+  {
+    "id": "6007419475",
+    "title": "Computer Support Specialist-Journeyman",
+    "company": "NuAxis Innovations",
+    "location": "Craig, Moffat County",
+    "url": "https://www.adzuna.com/details/6007419475?utm_medium=api&utm_source=f6273cbd",
+    "date_posted": "2026-12-16T20:06:25Z",
+    "description_snippet": "We are a federal IT company on a mission to make customer experience (CX) the center of every government solution. Technology is our Passion. People are our Purpose. We know tech, but we love people. NuAxis is home to thinkers and feelers, engineers and artists. We work hard and",
+    "source": "Adzuna"
+  },
+  {
+    "id": "6007419412",
+    "title": "Computer Support Specialist-Journeyman",
+    "company": "NuAxis Innovations",
+    "location": "Hiland, Natrona County",
+    "url": "https://www.adzuna.com/details/6007419412?utm_medium=api&utm_source=f6273cbd",
+    "date_posted": "2026-12-16T20:06:24Z",
+    "description_snippet": "We are a federal IT company on a mission to make customer experience (CX) the center of every government solution. Technology is our Passion. People are our Purpose. We know tech, but we love people. NuAxis is home to thinkers and feelers, engineers and artists. We work hard and",
+    "source": "Adzuna"
+  },
+  {
     "id": "6007347327",
     "title": "Computer Support Specialist-Journeyman",
     "company": "NuAxis LLC",
@@ -15,6 +395,26 @@
     "company": "Pellera",
     "location": "US",
     "url": "https://www.adzuna.com/land/ad/6007347333?se=rI8sHqr58RGwRLJs7vw8Iw&utm_medium=api&utm_source=f6273cbd&v=9825BA5BD222B45571C61B44F52311566BE659C5",
+    "date_posted": "2026-12-16T18:00:25Z",
+    "description_snippet": "Position Title: Sales Compensation Analyst Practice/Department: People Operations Position Location: Remote Reports to: Sales Compensation Strategy Analyst Job Summary: The Sales Compensation Analyst maintains the monthly administration, calculation, reporting, and governance of",
+    "source": "Adzuna"
+  },
+  {
+    "id": "6007347327",
+    "title": "Computer Support Specialist-Journeyman",
+    "company": "NuAxis LLC",
+    "location": "Grand Junction, Mesa County",
+    "url": "https://www.adzuna.com/land/ad/6007347327?se=emcvac_58RGPc_XzyBVRNw&utm_medium=api&utm_source=f6273cbd&v=C9276F7BE432F4E77542E0945DA04FB60B986B0B",
+    "date_posted": "2026-12-16T18:00:25Z",
+    "description_snippet": "We are a federal IT company on a mission to make customer experience (CX) the center of every government solution. Technology is our Passion. People are our Purpose. We know tech, but we love people. NuAxis is home to thinkers and feelers, engineers and artists. We work hard and",
+    "source": "Adzuna"
+  },
+  {
+    "id": "6007347333",
+    "title": "Sales Compensation Analyst - 100% Remote",
+    "company": "Pellera",
+    "location": "US",
+    "url": "https://www.adzuna.com/land/ad/6007347333?se=EGMIbc_58RG_2vU68u3g_w&utm_medium=api&utm_source=f6273cbd&v=9825BA5BD222B45571C61B44F52311566BE659C5",
     "date_posted": "2026-12-16T18:00:25Z",
     "description_snippet": "Position Title: Sales Compensation Analyst Practice/Department: People Operations Position Location: Remote Reports to: Sales Compensation Strategy Analyst Job Summary: The Sales Compensation Analyst maintains the monthly administration, calculation, reporting, and governance of",
     "source": "Adzuna"
@@ -80,6 +480,16 @@
     "source": "Adzuna"
   },
   {
+    "id": "6007190299",
+    "title": "IT-DevOps Engineer - Operations System II",
+    "company": "iSpace, Inc",
+    "location": "US",
+    "url": "https://www.adzuna.com/land/ad/6007190299?se=emcvac_58RGPc_XzyBVRNw&utm_medium=api&utm_source=f6273cbd&v=E02441D9F79C68F5C639FD5D9C25A7557C9AA5CF",
+    "date_posted": "2026-12-16T15:57:52Z",
+    "description_snippet": "Title: IT-DevOps Engineer - Operations System II Location : Remote Duration : 6 Months Type: Contract \u2013 W2 Technical Skills: Strong proficiency in Terraform for cloud automation and infrastructure management. Experience with cloud platforms (AWS, Azure, Google Cloud) and their se",
+    "source": "Adzuna"
+  },
+  {
     "id": "6007101040",
     "title": "Sales Consultant",
     "company": "Taubman Financial Management",
@@ -95,6 +505,16 @@
     "company": "Knight Office Solutions Inc",
     "location": "Balcones, Travis County",
     "url": "https://www.adzuna.com/land/ad/6007099889?se=Zlp_Gar58RGe849CeCczOA&utm_medium=api&utm_source=f6273cbd&v=E385013175013BE51F446EAACC8B1F22D74DDC0E",
+    "date_posted": "2026-12-16T14:18:22Z",
+    "description_snippet": "Provide Level 2 technical support to business customers remotely and onsite. Troubleshoot computers, Microsoft 365, applications, printers, user accounts, servers, and networks; handle escalations, install and configure equipment, document customer IT environments, and support se",
+    "source": "Adzuna"
+  },
+  {
+    "id": "6007099889",
+    "title": "Managed Services Support Analyst II",
+    "company": "Knight Office Solutions Inc",
+    "location": "Balcones, Travis County",
+    "url": "https://www.adzuna.com/land/ad/6007099889?se=Zt3tZs_58RGnyNp6in2TQg&utm_medium=api&utm_source=f6273cbd&v=E385013175013BE51F446EAACC8B1F22D74DDC0E",
     "date_posted": "2026-12-16T14:18:22Z",
     "description_snippet": "Provide Level 2 technical support to business customers remotely and onsite. Troubleshoot computers, Microsoft 365, applications, printers, user accounts, servers, and networks; handle escalations, install and configure equipment, document customer IT environments, and support se",
     "source": "Adzuna"
@@ -130,6 +550,26 @@
     "source": "Adzuna"
   },
   {
+    "id": "6007055084",
+    "title": "Project Coordinator",
+    "company": "Sucafina",
+    "location": "New Orleans, Orleans Parish",
+    "url": "https://www.adzuna.com/details/6007055084?utm_medium=api&utm_source=f6273cbd",
+    "date_posted": "2026-12-16T13:26:15Z",
+    "description_snippet": "Job Description We are looking for a motivated and organized Remote Project Coordinator to assist with project planning, task tracking, team communication, and administrative coordination. The successful candidate will help ensure project activities remain organized and that assi",
+    "source": "Adzuna"
+  },
+  {
+    "id": "6007055034",
+    "title": "Operations Assistant",
+    "company": "Sucafina",
+    "location": "New Orleans, Orleans Parish",
+    "url": "https://www.adzuna.com/details/6007055034?utm_medium=api&utm_source=f6273cbd",
+    "date_posted": "2026-12-16T13:26:14Z",
+    "description_snippet": "Job Description We are seeking an organized and proactive Remote Operations Assistant to support daily business activities, coordinate internal processes, and help ensure operational tasks are completed accurately and on schedule.",
+    "source": "Adzuna"
+  },
+  {
     "id": "6007000040",
     "title": "Virtual Receptionist - Remote",
     "company": "S&S Urethane & Ceramics",
@@ -150,6 +590,16 @@
     "source": "Adzuna"
   },
   {
+    "id": "6006950072",
+    "title": "2027 Sensor Modeling and Simulation Engineer Grad Intern",
+    "company": "Aerospace Corporation",
+    "location": "Chantilly, Fairfax County",
+    "url": "https://www.adzuna.com/land/ad/6006950072?se=emcvac_58RGPc_XzyBVRNw&utm_medium=api&utm_source=f6273cbd&v=A9AC581BB3A9F18C0035A27CB09C9005C8A3BC58",
+    "date_posted": "2026-12-16T12:03:21Z",
+    "description_snippet": "The Aerospace Corporation is the trusted partner to the nation's space programs, solving the hardest problems and providing unmatched technical expertise. As the operator of a federally funded research and development center (FFRDC), we are broadly engaged across all aspects of s",
+    "source": "Adzuna"
+  },
+  {
     "id": "6006949567",
     "title": "Business Analyst",
     "company": "Digital Health Links",
@@ -160,11 +610,31 @@
     "source": "Adzuna"
   },
   {
+    "id": "6006949567",
+    "title": "Business Analyst",
+    "company": "Digital Health Links",
+    "location": "Minerva Park, Franklin County",
+    "url": "https://www.adzuna.com/land/ad/6006949567?se=QOJiaM_58RGgv71SbF_6Zw&utm_medium=api&utm_source=f6273cbd&v=470E522E3D3EA144CB02C18C04E9B4C16CA328FC",
+    "date_posted": "2026-12-16T12:02:55Z",
+    "description_snippet": "Role: Business Analyst Location Initially Remote, but eventually in-office at 1221 McKinley Avenue, Columbus, Ohio. Must live in Ohio. Interviews via Teams. Description We\u2019re seeking a mid-level Business Analyst to lead requirements gathering, analyze business processes, and supp",
+    "source": "Adzuna"
+  },
+  {
     "id": "6006949472",
     "title": "GRC AI Risk and Compliance Analyst",
     "company": "SOHO Square Solutions",
     "location": "US",
     "url": "https://www.adzuna.com/land/ad/6006949472?se=HnaMGqr58RGdMLHS8Wu_gw&utm_medium=api&utm_source=f6273cbd&v=993DA1C4A1B13E1ABE76A124E8161061AF5D1840",
+    "date_posted": "2026-12-16T12:02:51Z",
+    "description_snippet": "Title : GRC AI Risk and Compliance Analyst Des Moines , IA - Remote for 6 months of contract The Office of the CISO is seeking a hands-on Cybersecurity Risk and Compliance Analyst with an AI focus to work risk every day. This is not a program architect role. The analyst will be d",
+    "source": "Adzuna"
+  },
+  {
+    "id": "6006949472",
+    "title": "GRC AI Risk and Compliance Analyst",
+    "company": "SOHO Square Solutions",
+    "location": "US",
+    "url": "https://www.adzuna.com/land/ad/6006949472?se=QOJiaM_58RGgv71SbF_6Zw&utm_medium=api&utm_source=f6273cbd&v=993DA1C4A1B13E1ABE76A124E8161061AF5D1840",
     "date_posted": "2026-12-16T12:02:51Z",
     "description_snippet": "Title : GRC AI Risk and Compliance Analyst Des Moines , IA - Remote for 6 months of contract The Office of the CISO is seeking a hands-on Cybersecurity Risk and Compliance Analyst with an AI focus to work risk every day. This is not a program architect role. The analyst will be d",
     "source": "Adzuna"
@@ -185,6 +655,26 @@
     "company": "Rula Health",
     "location": "Bonner, Missoula County",
     "url": "https://www.adzuna.com/land/ad/6006941838?se=4J6-Fqr58RGPc_XzyBVRNw&utm_medium=api&utm_source=f6273cbd&v=58FEEACB5442914D5AFA38683E75530609461F68",
+    "date_posted": "2026-12-16T11:55:44Z",
+    "description_snippet": "About Rula Rula is a comprehensive behavioral health solution that works with a network of licensed clinicians to deliver high-quality care to individuals, couples, and families. By taking care of all the new client marketing and administrative heavy-lifting, we allow providers a",
+    "source": "Adzuna"
+  },
+  {
+    "id": "6006941854",
+    "title": "Licensed Clinical Social Worker (LCSW) (No Associates) - Remote",
+    "company": "Rula Health",
+    "location": "Butte, Silver Bow County",
+    "url": "https://www.adzuna.com/land/ad/6006941854?se=BrNnY8_58RGdMLHS8Wu_gw&utm_medium=api&utm_source=f6273cbd&v=6FC006D4190802777FBCF7740BF3ACCAAE44FB31",
+    "date_posted": "2026-12-16T11:55:44Z",
+    "description_snippet": "About Rula Rula is a comprehensive behavioral health solution that works with a network of licensed clinicians to deliver high-quality care to individuals, couples, and families. By taking care of all the new client marketing and administrative heavy-lifting, we allow providers a",
+    "source": "Adzuna"
+  },
+  {
+    "id": "6006941838",
+    "title": "Licensed Clinical Social Worker (LCSW) (No Associates) - Remote",
+    "company": "Rula Health",
+    "location": "Bonner, Missoula County",
+    "url": "https://www.adzuna.com/land/ad/6006941838?se=BrNnY8_58RGdMLHS8Wu_gw&utm_medium=api&utm_source=f6273cbd&v=58FEEACB5442914D5AFA38683E75530609461F68",
     "date_posted": "2026-12-16T11:55:44Z",
     "description_snippet": "About Rula Rula is a comprehensive behavioral health solution that works with a network of licensed clinicians to deliver high-quality care to individuals, couples, and families. By taking care of all the new client marketing and administrative heavy-lifting, we allow providers a",
     "source": "Adzuna"
@@ -240,6 +730,16 @@
     "source": "Adzuna"
   },
   {
+    "id": "6006930632",
+    "title": "Licensed Marriage and Family Therapist (LMFT) (No Associates) - Remote",
+    "company": "Rula Health",
+    "location": "Bozeman, Gallatin County",
+    "url": "https://www.adzuna.com/land/ad/6006930632?se=BrNnY8_58RGdMLHS8Wu_gw&utm_medium=api&utm_source=f6273cbd&v=1692FCA646741BF9DFAC0A94F048C26F9386573F",
+    "date_posted": "2026-12-16T11:50:11Z",
+    "description_snippet": "About Rula Rula is a comprehensive behavioral health solution that works with a network of licensed clinicians to deliver high-quality care to individuals, couples, and families. By taking care of all the new client marketing and administrative heavy-lifting, we allow providers a",
+    "source": "Adzuna"
+  },
+  {
     "id": "6006927456",
     "title": "Billing Analyst Consultant (Healthcare)",
     "company": "Eliassen Group",
@@ -270,11 +770,41 @@
     "source": "Adzuna"
   },
   {
+    "id": "6006916331",
+    "title": "Billing Coordinator I (Healthcare Billing Specialist REMOTE)",
+    "company": "Labcorp",
+    "location": "Concord, Merrimack County",
+    "url": "https://www.adzuna.com/land/ad/6006916331?se=kiosZM_58RG_2vU68u3g_w&utm_medium=api&utm_source=f6273cbd&v=BD8F2D6C7C7FB4B58A3E8ED5F8B4C6A44E3E4681",
+    "date_posted": "2026-12-16T11:41:12Z",
+    "description_snippet": "Labcorp is a global leader in diagnostic testing and drug development solutions, helping healthcare providers, researchers, and patients make informed decisions that advance care. Join us in our mission to improve health and improve lives. Labcorp is seeking a U.S. remote Billing",
+    "source": "Adzuna"
+  },
+  {
+    "id": "6006916319",
+    "title": "Associate Data Scientist",
+    "company": "Labcorp",
+    "location": "Concord, Merrimack County",
+    "url": "https://www.adzuna.com/land/ad/6006916319?se=Zt3tZs_58RGnyNp6in2TQg&utm_medium=api&utm_source=f6273cbd&v=F67F89341FC5E0AA381F429C8F92883677E1A68A",
+    "date_posted": "2026-12-16T11:41:12Z",
+    "description_snippet": "Labcorp is seeking a Remote Associate Data Scientist to join our Data Science & Analytics Team Work Schedule: This is a full\u2011time, exempt (salaried) position assigned to a First Shift schedule, with standard business hours from Monday through Friday, 8:00 a.m. to 5:00 p.m. in you",
+    "source": "Adzuna"
+  },
+  {
     "id": "6006916305",
     "title": "Billing Correspondence Coordinator I (Correspondence Billing Specialist REMOTE)",
     "company": "Labcorp",
     "location": "Concord, Merrimack County",
     "url": "https://www.adzuna.com/land/ad/6006916305?se=5EVKF6r58RGwRLJs7vw8Iw&utm_medium=api&utm_source=f6273cbd&v=3103C8F80C9707B408E9457EABB57EF732BFF7C0",
+    "date_posted": "2026-12-16T11:41:11Z",
+    "description_snippet": "Labcorp is a global leader in diagnostic testing and drug development solutions, helping healthcare providers, researchers, and patients make informed decisions that advance care. Join us in our mission to improve health and improve lives. Labcorp is seeking a U.S. remote Billing",
+    "source": "Adzuna"
+  },
+  {
+    "id": "6006916305",
+    "title": "Billing Correspondence Coordinator I (Correspondence Billing Specialist REMOTE)",
+    "company": "Labcorp",
+    "location": "Concord, Merrimack County",
+    "url": "https://www.adzuna.com/land/ad/6006916305?se=kiosZM_58RG_2vU68u3g_w&utm_medium=api&utm_source=f6273cbd&v=3103C8F80C9707B408E9457EABB57EF732BFF7C0",
     "date_posted": "2026-12-16T11:41:11Z",
     "description_snippet": "Labcorp is a global leader in diagnostic testing and drug development solutions, helping healthcare providers, researchers, and patients make informed decisions that advance care. Join us in our mission to improve health and improve lives. Labcorp is seeking a U.S. remote Billing",
     "source": "Adzuna"
@@ -290,6 +820,16 @@
     "source": "Adzuna"
   },
   {
+    "id": "6006910987",
+    "title": "Licensed Independent Mental Health Practitioner (LIMHP) (No Associates) - Remote",
+    "company": "Rula Health",
+    "location": "Omaha, Douglas County",
+    "url": "https://www.adzuna.com/land/ad/6006910987?se=BrNnY8_58RGdMLHS8Wu_gw&utm_medium=api&utm_source=f6273cbd&v=343B2C1F71A50015B879CF80A394D5F5326D4886",
+    "date_posted": "2026-12-16T11:36:29Z",
+    "description_snippet": "About Rula Rula is a comprehensive behavioral health solution that works with a network of licensed clinicians to deliver high-quality care to individuals, couples, and families. By taking care of all the new client marketing and administrative heavy-lifting, we allow providers a",
+    "source": "Adzuna"
+  },
+  {
     "id": "6006909893",
     "title": "Licensed Mental Health Therapist (No Associates) - Remote",
     "company": "Rula Health",
@@ -300,11 +840,31 @@
     "source": "Adzuna"
   },
   {
+    "id": "6006909893",
+    "title": "Licensed Mental Health Therapist (No Associates) - Remote",
+    "company": "Rula Health",
+    "location": "Bozeman, Gallatin County",
+    "url": "https://www.adzuna.com/land/ad/6006909893?se=BrNnY8_58RGdMLHS8Wu_gw&utm_medium=api&utm_source=f6273cbd&v=207D6B21B6C9B3820B4B8DBB8330217AEB52290B",
+    "date_posted": "2026-12-16T11:35:34Z",
+    "description_snippet": "About Rula Rula is a comprehensive behavioral health solution that works with a network of licensed clinicians to deliver high-quality care to individuals, couples, and families. By taking care of all the new client marketing and administrative heavy-lifting, we allow providers a",
+    "source": "Adzuna"
+  },
+  {
     "id": "6006905473",
     "title": "Licensed Marriage and Family Therapist (LMFT) (No Associates) - Remote",
     "company": "Rula Health",
     "location": "Lockwood, Yellowstone County",
     "url": "https://www.adzuna.com/land/ad/6006905473?se=4J6-Fqr58RGPc_XzyBVRNw&utm_medium=api&utm_source=f6273cbd&v=AC8C705720DC92AFDE14F7CDF1FDF7AD49FF8FA8",
+    "date_posted": "2026-12-16T11:30:30Z",
+    "description_snippet": "About Rula Rula is a comprehensive behavioral health solution that works with a network of licensed clinicians to deliver high-quality care to individuals, couples, and families. By taking care of all the new client marketing and administrative heavy-lifting, we allow providers a",
+    "source": "Adzuna"
+  },
+  {
+    "id": "6006905473",
+    "title": "Licensed Marriage and Family Therapist (LMFT) (No Associates) - Remote",
+    "company": "Rula Health",
+    "location": "Lockwood, Yellowstone County",
+    "url": "https://www.adzuna.com/land/ad/6006905473?se=BrNnY8_58RGdMLHS8Wu_gw&utm_medium=api&utm_source=f6273cbd&v=AC8C705720DC92AFDE14F7CDF1FDF7AD49FF8FA8",
     "date_posted": "2026-12-16T11:30:30Z",
     "description_snippet": "About Rula Rula is a comprehensive behavioral health solution that works with a network of licensed clinicians to deliver high-quality care to individuals, couples, and families. By taking care of all the new client marketing and administrative heavy-lifting, we allow providers a",
     "source": "Adzuna"
@@ -360,6 +920,16 @@
     "source": "Adzuna"
   },
   {
+    "id": "6006856743",
+    "title": "Resource Geologist",
+    "company": "Jerritt Canyon",
+    "location": "Elko, Elko County",
+    "url": "https://www.adzuna.com/land/ad/6006856743?se=emcvac_58RGPc_XzyBVRNw&utm_medium=api&utm_source=f6273cbd&v=2A2D14A202A8219E792ABE43A51BF6382AF63C94",
+    "date_posted": "2026-12-16T11:10:36Z",
+    "description_snippet": "Job Description Job Description About Jerritt Canyon The Jerritt Canyon deposit was discovered in 1972, and the first gold production from the property occurred in 1981. The Jerritt Canyon property contains 30,821 hectares of mining claims located in the mining-friendly state of",
+    "source": "Adzuna"
+  },
+  {
     "id": "6006853856",
     "title": "Digital Forensic Analyst I",
     "company": "Contact Government Services, LLC",
@@ -375,6 +945,16 @@
     "company": "Contact Government Services, LLC",
     "location": "Austin, Travis County",
     "url": "https://www.adzuna.com/land/ad/6006853856?se=wP4MGqr58RGnyNp6in2TQg&utm_medium=api&utm_source=f6273cbd&v=C54E29298E8EDDCF3BEF1B4B1C8F6B2E5E066489",
+    "date_posted": "2026-12-16T11:10:01Z",
+    "description_snippet": "Job Description Job Description: Digital Forensic Analyst Employment Type: Full-Time, Mid-Level Department: Forensics CGS is seeking a Digital Forensic Analyst whose primary focus will be on the preservation & collection of mobile device and cloud-stored data. This candidate shou",
+    "source": "Adzuna"
+  },
+  {
+    "id": "6006853856",
+    "title": "Digital Forensic Analyst I",
+    "company": "Contact Government Services, LLC",
+    "location": "Austin, Travis County",
+    "url": "https://www.adzuna.com/land/ad/6006853856?se=tsOxZ8_58RGebu80NCc2_w&utm_medium=api&utm_source=f6273cbd&v=C54E29298E8EDDCF3BEF1B4B1C8F6B2E5E066489",
     "date_posted": "2026-12-16T11:10:01Z",
     "description_snippet": "Job Description Job Description: Digital Forensic Analyst Employment Type: Full-Time, Mid-Level Department: Forensics CGS is seeking a Digital Forensic Analyst whose primary focus will be on the preservation & collection of mobile device and cloud-stored data. This candidate shou",
     "source": "Adzuna"
@@ -400,6 +980,16 @@
     "source": "Adzuna"
   },
   {
+    "id": "6006852252",
+    "title": "Field Support Technician - Robotic Targets (Fort Bliss)",
+    "company": "MVP Robotics",
+    "location": "El Paso, El Paso County",
+    "url": "https://www.adzuna.com/land/ad/6006852252?se=emcvac_58RGPc_XzyBVRNw&utm_medium=api&utm_source=f6273cbd&v=D34C8FE0EF8EF4C94738B5C1545C074064659D9A",
+    "date_posted": "2026-12-16T11:09:43Z",
+    "description_snippet": "Job Description Job Description Field Support Technician \u2013 Robotic Targets Overview MVP Robotics is a cutting-edge engineering firm dedicated to safety and human performance through applied robotics in grueling environments. MVP's robotic tackling dummies have eliminated concussi",
+    "source": "Adzuna"
+  },
+  {
     "id": "6006843182",
     "title": "Field Advantage Field Service Technician - POS & Network Installation",
     "company": "GritHR Solutions, LLC",
@@ -415,6 +1005,16 @@
     "company": "GritHR Solutions, LLC",
     "location": "Columbus, Franklin County",
     "url": "https://www.adzuna.com/land/ad/6006843182?se=nP9MG6r58RGnyNp6in2TQg&utm_medium=api&utm_source=f6273cbd&v=22FCA8570AC1E75D013AB68DCC9DCAD0316C5E68",
+    "date_posted": "2026-12-16T11:08:18Z",
+    "description_snippet": "Job Description Job Description Job Title: Field Service Technician \u2013 POS & Network Installation Job Summary We are seeking a hands-on Field Service Technician to install and upgrade point-of-sale (POS), network, and back-office equipment at retail locations. This role includes s",
+    "source": "Adzuna"
+  },
+  {
+    "id": "6006843182",
+    "title": "Field Advantage Field Service Technician - POS & Network Installation",
+    "company": "GritHR Solutions, LLC",
+    "location": "Columbus, Franklin County",
+    "url": "https://www.adzuna.com/land/ad/6006843182?se=emcvac_58RGPc_XzyBVRNw&utm_medium=api&utm_source=f6273cbd&v=22FCA8570AC1E75D013AB68DCC9DCAD0316C5E68",
     "date_posted": "2026-12-16T11:08:18Z",
     "description_snippet": "Job Description Job Description Job Title: Field Service Technician \u2013 POS & Network Installation Job Summary We are seeking a hands-on Field Service Technician to install and upgrade point-of-sale (POS), network, and back-office equipment at retail locations. This role includes s",
     "source": "Adzuna"
@@ -440,6 +1040,16 @@
     "source": "Adzuna"
   },
   {
+    "id": "6006841754",
+    "title": "Closing Specialist",
+    "company": "Vermont Housing Finance Agency",
+    "location": "Burlington, Chittenden County",
+    "url": "https://www.adzuna.com/land/ad/6006841754?se=rlA4a8_58RGebu80NCc2_w&utm_medium=api&utm_source=f6273cbd&v=532909E5D5981A5005EEFF46B627EE1BDDDD6D9C",
+    "date_posted": "2026-12-16T11:08:04Z",
+    "description_snippet": "Job Description Job Description Description: VHFA is seeking an organized real estate professional to coordinate complex affordable housing transactions and help ensure closings are accurate, complete, and on schedule. At the Vermont Housing Finance Agency (VHFA), we are on a mis",
+    "source": "Adzuna"
+  },
+  {
     "id": "6006623322",
     "title": "CLOUD Forensics Analyst",
     "company": "Tekfortune Inc.",
@@ -460,6 +1070,16 @@
     "source": "Adzuna"
   },
   {
+    "id": "6006623322",
+    "title": "CLOUD Forensics Analyst",
+    "company": "Tekfortune Inc.",
+    "location": "US",
+    "url": "https://www.adzuna.com/land/ad/6006623322?se=QOJiaM_58RGgv71SbF_6Zw&utm_medium=api&utm_source=f6273cbd&v=3DF06686F5927A80059A6BAE58D3CC6200611FA0",
+    "date_posted": "2026-12-16T09:59:09Z",
+    "description_snippet": "CLOUD Forensics Analyst Location: Austin, Texas (Remote) Rate: $50 hour w2 Role Overview We are seeking a Forensics Analyst to support incident response readiness. This role involves conducting forensic investigations to determine the root cause of security incidents. The positio",
+    "source": "Adzuna"
+  },
+  {
     "id": "6006611899",
     "title": "Help Desk Technician Tier 3 (Web Developer)",
     "company": "Chenega MIOS",
@@ -475,6 +1095,16 @@
     "company": "Chenega MIOS",
     "location": "Lorton, Fairfax County",
     "url": "https://www.adzuna.com/land/ad/6006611899?se=nP9MG6r58RGnyNp6in2TQg&utm_medium=api&utm_source=f6273cbd&v=AAAE6C836FB529174B013C7471E246A87EDC1227",
+    "date_posted": "2026-12-16T09:57:20Z",
+    "description_snippet": "Req ID: 48114 Summary Help Desk Technician Tier 3 (Web Developer) Telecommute Are you ready to enhance your skills and build your career in a rapidly evolving business climate? Are you looking for a career where professional development is embedded in your employers core culture?",
+    "source": "Adzuna"
+  },
+  {
+    "id": "6006611899",
+    "title": "Help Desk Technician Tier 3 (Web Developer)",
+    "company": "Chenega MIOS",
+    "location": "Lorton, Fairfax County",
+    "url": "https://www.adzuna.com/land/ad/6006611899?se=emcvac_58RGPc_XzyBVRNw&utm_medium=api&utm_source=f6273cbd&v=AAAE6C836FB529174B013C7471E246A87EDC1227",
     "date_posted": "2026-12-16T09:57:20Z",
     "description_snippet": "Req ID: 48114 Summary Help Desk Technician Tier 3 (Web Developer) Telecommute Are you ready to enhance your skills and build your career in a rapidly evolving business climate? Are you looking for a career where professional development is embedded in your employers core culture?",
     "source": "Adzuna"
@@ -660,6 +1290,16 @@
     "source": "Adzuna"
   },
   {
+    "id": "6006485161",
+    "title": "IT Support Analyst",
+    "company": "Robert Half",
+    "location": "Grayson, Gwinnett County",
+    "url": "https://www.adzuna.com/land/ad/6006485161?se=emcvac_58RGPc_XzyBVRNw&utm_medium=api&utm_source=f6273cbd&v=DD7DAD3ECE44CDA35F2CB45A59629D212E914B83",
+    "date_posted": "2026-12-16T08:34:21Z",
+    "description_snippet": "Description We are looking for an IT Support Analyst to join a team in Lawrenceville, Georgia on a contract basis with the potential to become permanent. In this role, you will deliver day-to-day technical support for employees, helping maintain reliable desktop systems, user acc",
+    "source": "Adzuna"
+  },
+  {
     "id": "6006482480",
     "title": "Client Financial Associate",
     "company": "ManpowerGroup",
@@ -675,6 +1315,16 @@
     "company": "ManpowerGroup",
     "location": "Durham, Durham County",
     "url": "https://www.adzuna.com/land/ad/6006482480?se=_KFTHKr58RGe849CeCczOA&utm_medium=api&utm_source=f6273cbd&v=57D49058475F7331F3EF17CC91A900D5A4563DA2",
+    "date_posted": "2026-12-16T08:33:14Z",
+    "description_snippet": "Client Financial Associate | Remote | $30-$32/Hour Looking for a remote opportunity where your financial expertise, analytical skills, and attention to detail can make an impact? Manpower Healthcare is seeking a detail-oriented Client Financial Associate to support financial repo",
+    "source": "Adzuna"
+  },
+  {
+    "id": "6006482480",
+    "title": "Client Financial Associate",
+    "company": "ManpowerGroup",
+    "location": "Durham, Durham County",
+    "url": "https://www.adzuna.com/land/ad/6006482480?se=IsBzas_58RGnyNp6in2TQg&utm_medium=api&utm_source=f6273cbd&v=57D49058475F7331F3EF17CC91A900D5A4563DA2",
     "date_posted": "2026-12-16T08:33:14Z",
     "description_snippet": "Client Financial Associate | Remote | $30-$32/Hour Looking for a remote opportunity where your financial expertise, analytical skills, and attention to detail can make an impact? Manpower Healthcare is seeking a detail-oriented Client Financial Associate to support financial repo",
     "source": "Adzuna"
@@ -720,6 +1370,26 @@
     "source": "Adzuna"
   },
   {
+    "id": "6006481943",
+    "title": "Billing Coordinator I (Healthcare Billing Specialist REMOTE)",
+    "company": "Labcorp",
+    "location": "Graham, Alamance County",
+    "url": "https://www.adzuna.com/land/ad/6006481943?se=kiosZM_58RG_2vU68u3g_w&utm_medium=api&utm_source=f6273cbd&v=30E70265E87685BB40DE4D411C500FE36D6BC092",
+    "date_posted": "2026-12-16T08:33:05Z",
+    "description_snippet": "Labcorp is a global leader in diagnostic testing and drug development solutions, helping healthcare providers, researchers, and patients make informed decisions that advance care. Join us in our mission to improve health and improve lives. Labcorp is seeking a U.S. remote Billing",
+    "source": "Adzuna"
+  },
+  {
+    "id": "6006481947",
+    "title": "Associate Data Scientist",
+    "company": "Labcorp",
+    "location": "Graham, Alamance County",
+    "url": "https://www.adzuna.com/land/ad/6006481947?se=Zt3tZs_58RGnyNp6in2TQg&utm_medium=api&utm_source=f6273cbd&v=60BDFD36FDA4F51E29B2D0778CFAD20783F3A3C5",
+    "date_posted": "2026-12-16T08:33:05Z",
+    "description_snippet": "Labcorp is seeking a Remote Associate Data Scientist to join our Data Science & Analytics Team Work Schedule: This is a full\u2011time, exempt (salaried) position assigned to a First Shift schedule, with standard business hours from Monday through Friday, 8:00 a.m. to 5:00 p.m. in you",
+    "source": "Adzuna"
+  },
+  {
     "id": "6006478515",
     "title": "Network Deployment Engineer - 100% remote",
     "company": "System One",
@@ -735,6 +1405,16 @@
     "company": "System One",
     "location": "Phoenix, Maricopa County",
     "url": "https://www.adzuna.com/land/ad/6006478515?se=nP9MG6r58RGnyNp6in2TQg&utm_medium=api&utm_source=f6273cbd&v=9430AF14B275DD189A36EE91FF03472990BD1CF3",
+    "date_posted": "2026-12-16T08:31:56Z",
+    "description_snippet": "NETWORK ENGINEER DEPLOYMENT OPERATIONS REMOTE - BUT TRAVEL REQUIRED $50-55/hr W-2 DURATION: 3 MONTHS FEDERAL GOV END CLIENT REQUIRES CITIZENSHIP AND THEY PREFER SOMEONE WHO HAS A CLEARANCE System One is seeking a Network Deployment Engineer to work for a large government contract",
+    "source": "Adzuna"
+  },
+  {
+    "id": "6006478515",
+    "title": "Network Deployment Engineer - 100% remote",
+    "company": "System One",
+    "location": "Phoenix, Maricopa County",
+    "url": "https://www.adzuna.com/land/ad/6006478515?se=emcvac_58RGPc_XzyBVRNw&utm_medium=api&utm_source=f6273cbd&v=9430AF14B275DD189A36EE91FF03472990BD1CF3",
     "date_posted": "2026-12-16T08:31:56Z",
     "description_snippet": "NETWORK ENGINEER DEPLOYMENT OPERATIONS REMOTE - BUT TRAVEL REQUIRED $50-55/hr W-2 DURATION: 3 MONTHS FEDERAL GOV END CLIENT REQUIRES CITIZENSHIP AND THEY PREFER SOMEONE WHO HAS A CLEARANCE System One is seeking a Network Deployment Engineer to work for a large government contract",
     "source": "Adzuna"
@@ -780,6 +1460,16 @@
     "source": "Adzuna"
   },
   {
+    "id": "6006461721",
+    "title": "Level 1 IT Help Desk Technician Phone & Remote Technical Support (Hybrid)",
+    "company": "TEKsystems",
+    "location": "Hamden, New Haven County",
+    "url": "https://www.adzuna.com/land/ad/6006461721?se=emcvac_58RGPc_XzyBVRNw&utm_medium=api&utm_source=f6273cbd&v=FCA612A39EBA4A3360EF09937AE0E01EC3E1F54F",
+    "date_posted": "2026-12-16T08:25:45Z",
+    "description_snippet": "Level 1 IT Help Desk Technician Phone & Remote Technical Support (Hybrid) Location: New Haven, CT Work Arrangement: Hybrid (Onsite and Remote) Schedule: Monday-Friday, 9:00 AM-5:00 PM Employment Type: 13-Week Contract with Potential for Extension Start Date: January 4, 2027 Job D",
+    "source": "Adzuna"
+  },
+  {
     "id": "6006459115",
     "title": "Associate Data Scientist",
     "company": "Labcorp",
@@ -795,6 +1485,16 @@
     "company": "Labcorp",
     "location": "Lansing, Ingham County",
     "url": "https://www.adzuna.com/land/ad/6006459115?se=Zlp_Gar58RGe849CeCczOA&utm_medium=api&utm_source=f6273cbd&v=BA3A12887ADFB30AD8246A269B36889231569504",
+    "date_posted": "2026-12-16T08:25:27Z",
+    "description_snippet": "Labcorp is seeking a Remote Associate Data Scientist to join our Data Science & Analytics Team Work Schedule: This is a full-time, exempt (salaried) position assigned to a First Shift schedule, with standard business hours from Monday through Friday, 8:00 a.m. to 5:00 p.m. in you",
+    "source": "Adzuna"
+  },
+  {
+    "id": "6006459115",
+    "title": "Associate Data Scientist",
+    "company": "Labcorp",
+    "location": "Lansing, Ingham County",
+    "url": "https://www.adzuna.com/land/ad/6006459115?se=Zt3tZs_58RGnyNp6in2TQg&utm_medium=api&utm_source=f6273cbd&v=BA3A12887ADFB30AD8246A269B36889231569504",
     "date_posted": "2026-12-16T08:25:27Z",
     "description_snippet": "Labcorp is seeking a Remote Associate Data Scientist to join our Data Science & Analytics Team Work Schedule: This is a full-time, exempt (salaried) position assigned to a First Shift schedule, with standard business hours from Monday through Friday, 8:00 a.m. to 5:00 p.m. in you",
     "source": "Adzuna"
@@ -830,6 +1530,16 @@
     "source": "Adzuna"
   },
   {
+    "id": "6006456209",
+    "title": "Server HW / FW Validation Engineer",
+    "company": "CTG",
+    "location": "Morrisville, Wake County",
+    "url": "https://www.adzuna.com/land/ad/6006456209?se=Zt3tZs_58RGnyNp6in2TQg&utm_medium=api&utm_source=f6273cbd&v=8E4F513524678F84ECE35289E45A38C588E7570E",
+    "date_posted": "2026-12-16T08:24:38Z",
+    "description_snippet": "CTG is seeking to fill a Server HW / FW Validation Engineer position for our client. Location: Morrisville, NC Duration: 12 months with the possibility for extension Duties:  Execute test plans to validate new server platforms, hardware features, firmware functionality, and syste",
+    "source": "Adzuna"
+  },
+  {
     "id": "6006455380",
     "title": "Billing Analyst (Remote)",
     "company": "Herc Rentals",
@@ -850,6 +1560,16 @@
     "source": "Adzuna"
   },
   {
+    "id": "6006455380",
+    "title": "Billing Analyst (Remote)",
+    "company": "Herc Rentals",
+    "location": "Strathmoor Manor, Jefferson County",
+    "url": "https://www.adzuna.com/land/ad/6006455380?se=3sE7bM_58RGibrMDDdm1XQ&utm_medium=api&utm_source=f6273cbd&v=18173CBF8E14818910BC22B5114B45E99617E5DC",
+    "date_posted": "2026-12-16T08:24:18Z",
+    "description_snippet": "Billing Analyst (Remote) Bonita Springs, FL, USA, 34134 | Louisville, KY, USA, 40223 Employment Status: Full-time Posting Start Date: 12/14/26 If you are currently an employee of Herc Rentals, please apply using this link: _Herc Employee Career Portal (https://performancemanager4",
+    "source": "Adzuna"
+  },
+  {
     "id": "6006454168",
     "title": "Software Engineering Technical Leader (hybrid)",
     "company": "Cisco",
@@ -865,6 +1585,16 @@
     "company": "Cisco",
     "location": "Durham, Durham County",
     "url": "https://www.adzuna.com/land/ad/6006454168?se=wP4MGqr58RGnyNp6in2TQg&utm_medium=api&utm_source=f6273cbd&v=8030645A63A64422B1DDC9C8CA9AD13F4856FDE6",
+    "date_posted": "2026-12-16T08:23:59Z",
+    "description_snippet": "The application window is expected to close on: 12/30/2026 This position is a hybrid role, requiring the employee to work both onsite and remotely. Candidates should be comfortable with a flexible work arrangement that balances in-office collaboration and remote work. Specific on",
+    "source": "Adzuna"
+  },
+  {
+    "id": "6006454168",
+    "title": "Software Engineering Technical Leader (hybrid)",
+    "company": "Cisco",
+    "location": "Durham, Durham County",
+    "url": "https://www.adzuna.com/land/ad/6006454168?se=tsOxZ8_58RGebu80NCc2_w&utm_medium=api&utm_source=f6273cbd&v=8030645A63A64422B1DDC9C8CA9AD13F4856FDE6",
     "date_posted": "2026-12-16T08:23:59Z",
     "description_snippet": "The application window is expected to close on: 12/30/2026 This position is a hybrid role, requiring the employee to work both onsite and remotely. Candidates should be comfortable with a flexible work arrangement that balances in-office collaboration and remote work. Specific on",
     "source": "Adzuna"
@@ -910,6 +1640,26 @@
     "source": "Adzuna"
   },
   {
+    "id": "6006453964",
+    "title": "Payment Cycle Analyst III",
+    "company": "CareSource",
+    "location": "Oakwood, Montgomery County",
+    "url": "https://www.adzuna.com/land/ad/6006453964?se=QOJiaM_58RGgv71SbF_6Zw&utm_medium=api&utm_source=f6273cbd&v=F2D62B0CD7F25F7BC38ABBDD7A692008A5DBCCA5",
+    "date_posted": "2026-12-16T08:23:53Z",
+    "description_snippet": "Payment Cycle Analyst III Apply (https://caresource.wd1.myworkdayjobs.com/en-US/CareSource/job/Remote/Payment-Cycle-Analyst-III\\_R14750/apply) remote type Remote locations Remote time type Full time posted on Posted 3 Days Ago job requisition id R14750 Job Summary: Payment Cycle",
+    "source": "Adzuna"
+  },
+  {
+    "id": "6006453960",
+    "title": "Claims Reimbursement Analyst II (Health Plan Claims & Facets Experience)",
+    "company": "CareSource",
+    "location": "Oakwood, Montgomery County",
+    "url": "https://www.adzuna.com/land/ad/6006453960?se=3sE7bM_58RGibrMDDdm1XQ&utm_medium=api&utm_source=f6273cbd&v=B17FD90BC3568BD797DB17B474DEE98F614BA33E",
+    "date_posted": "2026-12-16T08:23:53Z",
+    "description_snippet": "Claims Reimbursement Analyst II (Health Plan Claims & Facets Experience) Apply (https://caresource.wd1.myworkdayjobs.com/en-US/CareSource/job/Remote/Claims-Reimbursement-Analyst-IIHealth-Plan-ClaimsFacets-Experience-\\_R14160/apply) remote type Remote locations Remote time type Fu",
+    "source": "Adzuna"
+  },
+  {
     "id": "6006449103",
     "title": "Quality Review and Audit Analyst - Remote",
     "company": "The Cigna Group",
@@ -930,6 +1680,16 @@
     "source": "Adzuna"
   },
   {
+    "id": "6006449103",
+    "title": "Quality Review and Audit Analyst - Remote",
+    "company": "The Cigna Group",
+    "location": "Nashville, Davidson County",
+    "url": "https://www.adzuna.com/land/ad/6006449103?se=QOJiaM_58RGgv71SbF_6Zw&utm_medium=api&utm_source=f6273cbd&v=5F52D83862579208AADE9781F2BEE56CE74E48E8",
+    "date_posted": "2026-12-16T08:22:51Z",
+    "description_snippet": "The Risk Adjustment Quality & Review Analyst in IFP brings medical coding and Hierarchical Condition Category expertise to the role, evaluates complex medical conditions, determines compliance of medical documentation, identifies trends, and suggests improvements in data and proc",
+    "source": "Adzuna"
+  },
+  {
     "id": "6006448594",
     "title": "Software Engineering Technical Leader (hybrid)",
     "company": "Cisco",
@@ -945,6 +1705,16 @@
     "company": "Cisco",
     "location": "Atlanta, Fulton County",
     "url": "https://www.adzuna.com/land/ad/6006448594?se=wP4MGqr58RGnyNp6in2TQg&utm_medium=api&utm_source=f6273cbd&v=F232EDB01202A680E6185939DD814F6C94427E17",
+    "date_posted": "2026-12-16T08:22:44Z",
+    "description_snippet": "The application window is expected to close on: 12/30/2026 This position is a hybrid role, requiring the employee to work both onsite and remotely. Candidates should be comfortable with a flexible work arrangement that balances in-office collaboration and remote work. Specific on",
+    "source": "Adzuna"
+  },
+  {
+    "id": "6006448594",
+    "title": "Software Engineering Technical Leader (hybrid)",
+    "company": "Cisco",
+    "location": "Atlanta, Fulton County",
+    "url": "https://www.adzuna.com/land/ad/6006448594?se=tsOxZ8_58RGebu80NCc2_w&utm_medium=api&utm_source=f6273cbd&v=F232EDB01202A680E6185939DD814F6C94427E17",
     "date_posted": "2026-12-16T08:22:44Z",
     "description_snippet": "The application window is expected to close on: 12/30/2026 This position is a hybrid role, requiring the employee to work both onsite and remotely. Candidates should be comfortable with a flexible work arrangement that balances in-office collaboration and remote work. Specific on",
     "source": "Adzuna"
@@ -980,6 +1750,16 @@
     "source": "Adzuna"
   },
   {
+    "id": "6006439307",
+    "title": "Service Coordinator",
+    "company": "Aston Carter",
+    "location": "Marlborough, Middlesex County",
+    "url": "https://www.adzuna.com/land/ad/6006439307?se=BrNnY8_58RGdMLHS8Wu_gw&utm_medium=api&utm_source=f6273cbd&v=9BF8B05670F59925301072EAB23B4A1AB28AC2E6",
+    "date_posted": "2026-12-16T08:21:10Z",
+    "description_snippet": "Job Title: Service Coordinator Job Description The Service Coordinator supports daily field service operations by scheduling Field Service Engineers, coordinating service requests, and ensuring technicians have the information and resources they need to work efficiently. This rol",
+    "source": "Adzuna"
+  },
+  {
     "id": "6006434606",
     "title": "Devsecops Engineer",
     "company": "Actalent",
@@ -1000,6 +1780,16 @@
     "source": "Adzuna"
   },
   {
+    "id": "6006434606",
+    "title": "Devsecops Engineer",
+    "company": "Actalent",
+    "location": "Wilmington, Middlesex County",
+    "url": "https://www.adzuna.com/land/ad/6006434606?se=emcvac_58RGPc_XzyBVRNw&utm_medium=api&utm_source=f6273cbd&v=9987BE963DD27B0A8B3F8093A042E0C262D9D8A4",
+    "date_posted": "2026-12-16T08:20:39Z",
+    "description_snippet": "Job Title: DevSecOps Engineer Job Description The DevSecOps Engineer will design, implement, and maintain robust security controls across AWS cloud environments that support connected medical devices, Software as a Medical Device (SaMD), and digital health solutions. This role in",
+    "source": "Adzuna"
+  },
+  {
     "id": "6006433279",
     "title": "Salesforce Admin",
     "company": "Cognizant",
@@ -1015,6 +1805,16 @@
     "company": "Cognizant",
     "location": "Vigus, Saint Louis County",
     "url": "https://www.adzuna.com/land/ad/6006433279?se=Zlp_Gar58RGe849CeCczOA&utm_medium=api&utm_source=f6273cbd&v=47FB388692CB1A66A7C73F3F501E6CA0D7656653",
+    "date_posted": "2026-12-16T08:20:30Z",
+    "description_snippet": "About the role As a Salesforce Administrator, you will play a key role in supporting, enhancing, and optimizing the Salesforce platform across the organization. You will work closely with business stakeholders, end users, and technical teams to deliver scalable solutions, improve",
+    "source": "Adzuna"
+  },
+  {
+    "id": "6006433279",
+    "title": "Salesforce Admin",
+    "company": "Cognizant",
+    "location": "Vigus, Saint Louis County",
+    "url": "https://www.adzuna.com/land/ad/6006433279?se=Zt3tZs_58RGnyNp6in2TQg&utm_medium=api&utm_source=f6273cbd&v=47FB388692CB1A66A7C73F3F501E6CA0D7656653",
     "date_posted": "2026-12-16T08:20:30Z",
     "description_snippet": "About the role As a Salesforce Administrator, you will play a key role in supporting, enhancing, and optimizing the Salesforce platform across the organization. You will work closely with business stakeholders, end users, and technical teams to deliver scalable solutions, improve",
     "source": "Adzuna"
@@ -1050,6 +1850,16 @@
     "source": "Adzuna"
   },
   {
+    "id": "6006429673",
+    "title": "Application Development, Lead Analyst - CuraScript SD - Remote",
+    "company": "The Cigna Group",
+    "location": "Bloomfield, Hartford County",
+    "url": "https://www.adzuna.com/land/ad/6006429673?se=QOJiaM_58RGgv71SbF_6Zw&utm_medium=api&utm_source=f6273cbd&v=9AE03B975391CD0691C60C58F66F69E6CD220435",
+    "date_posted": "2026-12-16T08:19:45Z",
+    "description_snippet": "CuraScript SD by Evernorth is seeking a detail-oriented and analytical Application Development Lead Analyst to join its Business Process Automation & Integrations team within Data & Analytics. The Lead Analyst will develop and support automation and integration solutions that str",
+    "source": "Adzuna"
+  },
+  {
     "id": "6006426729",
     "title": "Accounting Associate",
     "company": "Aston Carter",
@@ -1075,6 +1885,16 @@
     "company": "Cisco",
     "location": "Eldorado Springs, Boulder County",
     "url": "https://www.adzuna.com/land/ad/6006415428?se=wP4MGqr58RGnyNp6in2TQg&utm_medium=api&utm_source=f6273cbd&v=18B74F36781C8437E68C6DFA7424C459ECFE0F96",
+    "date_posted": "2026-12-16T08:16:01Z",
+    "description_snippet": "The application window is expected to close on: 12/30/2026 This position is a hybrid role, requiring the employee to work both onsite and remotely. Candidates should be comfortable with a flexible work arrangement that balances in-office collaboration and remote work. Specific on",
+    "source": "Adzuna"
+  },
+  {
+    "id": "6006415428",
+    "title": "Software Engineering Technical Leader (hybrid)",
+    "company": "Cisco",
+    "location": "Eldorado Springs, Boulder County",
+    "url": "https://www.adzuna.com/land/ad/6006415428?se=tsOxZ8_58RGebu80NCc2_w&utm_medium=api&utm_source=f6273cbd&v=18B74F36781C8437E68C6DFA7424C459ECFE0F96",
     "date_posted": "2026-12-16T08:16:01Z",
     "description_snippet": "The application window is expected to close on: 12/30/2026 This position is a hybrid role, requiring the employee to work both onsite and remotely. Candidates should be comfortable with a flexible work arrangement that balances in-office collaboration and remote work. Specific on",
     "source": "Adzuna"
@@ -1215,6 +2035,16 @@
     "company": "Robert Half",
     "location": "Pico Heights, Los Angeles County",
     "url": "https://www.adzuna.com/land/ad/6006396286?se=NEeEHar58RGe849CeCczOA&utm_medium=api&utm_source=f6273cbd&v=FC5A7CBCAA6E4D014BE6147305731FD4C49AF7EB",
+    "date_posted": "2026-12-16T08:06:46Z",
+    "description_snippet": "Description We are looking for a remote Payroll Analyst to support accurate and timely payroll operations for a media company in West LA. This three week contract position is ideal for someone who brings strong knowledge of end-to-end payroll processing, can manage complex multi-",
+    "source": "Adzuna"
+  },
+  {
+    "id": "6006396286",
+    "title": "Payroll Analyst",
+    "company": "Robert Half",
+    "location": "Pico Heights, Los Angeles County",
+    "url": "https://www.adzuna.com/land/ad/6006396286?se=3sE7bM_58RGibrMDDdm1XQ&utm_medium=api&utm_source=f6273cbd&v=FC5A7CBCAA6E4D014BE6147305731FD4C49AF7EB",
     "date_posted": "2026-12-16T08:06:46Z",
     "description_snippet": "Description We are looking for a remote Payroll Analyst to support accurate and timely payroll operations for a media company in West LA. This three week contract position is ideal for someone who brings strong knowledge of end-to-end payroll processing, can manage complex multi-",
     "source": "Adzuna"
@@ -1415,6 +2245,16 @@
     "company": "NEWRANGE COPPER NICKEL LLC",
     "location": "Hoyt Lakes, Saint Louis County",
     "url": "https://www.adzuna.com/land/ad/6006252845?se=rI8sHqr58RGwRLJs7vw8Iw&utm_medium=api&utm_source=f6273cbd&v=B1EFF06B2C3B5ECB2301ADC90AE3A87D09656C7A",
+    "date_posted": "2026-12-16T06:35:14Z",
+    "description_snippet": "Job Description Job Description Environmental Intern-Paid \\n NewRange Copper Nickel is searching for highly motivated and committed individuals for our seasonal/temporary paid Environmental Internship position. Reporting to the Environmental Specialist, this position will provide",
+    "source": "Adzuna"
+  },
+  {
+    "id": "6006252845",
+    "title": "Environmental Intern",
+    "company": "NEWRANGE COPPER NICKEL LLC",
+    "location": "Hoyt Lakes, Saint Louis County",
+    "url": "https://www.adzuna.com/land/ad/6006252845?se=EGMIbc_58RG_2vU68u3g_w&utm_medium=api&utm_source=f6273cbd&v=B1EFF06B2C3B5ECB2301ADC90AE3A87D09656C7A",
     "date_posted": "2026-12-16T06:35:14Z",
     "description_snippet": "Job Description Job Description Environmental Intern-Paid \\n NewRange Copper Nickel is searching for highly motivated and committed individuals for our seasonal/temporary paid Environmental Internship position. Reporting to the Environmental Specialist, this position will provide",
     "source": "Adzuna"
@@ -1890,6 +2730,16 @@
     "source": "Adzuna"
   },
   {
+    "id": "6006096359",
+    "title": "Cybersecurity Ops Analyst",
+    "company": "SAIC",
+    "location": "Panama City, Bay County",
+    "url": "https://www.adzuna.com/land/ad/6006096359?se=QOJiaM_58RGgv71SbF_6Zw&utm_medium=api&utm_source=f6273cbd&v=C669F9F69D79267016BF10E4ADAAD0D7C5FBD8E5",
+    "date_posted": "2026-12-16T04:02:47Z",
+    "description_snippet": "Job ID: 2620032 Location: Panama City Beach, FL, US Date Posted: 2026-12-14 Category: Cyber Subcategory: Cybersecurity Ops Schedule: Full-Time Shift: Day Job Travel: Yes - 10% of the time Minimum Clearance Required: Interim_Secret Clearance Level Must Be Able to Obtain: Secret Po",
+    "source": "Adzuna"
+  },
+  {
     "id": "6006094222",
     "title": "Associate OT Security Analyst (US)",
     "company": "Dragos",
@@ -2215,6 +3065,16 @@
     "company": "Vailexa Technology LLC",
     "location": "Plano, Collin County",
     "url": "https://www.adzuna.com/land/ad/6005980563?se=wP4MGqr58RGnyNp6in2TQg&utm_medium=api&utm_source=f6273cbd&v=4329CFA97DE7181F329C163AE8706EDE412B4BEA",
+    "date_posted": "2026-12-16T02:05:15Z",
+    "description_snippet": "Position Overview: Client is seeking a hands-on Systems Administrator to support data center hardware operations in Boise, Idaho. In this role, you will be responsible for managing the physical hardware lifecycle across multiple data centers, including server installation, config",
+    "source": "Adzuna"
+  },
+  {
+    "id": "6005980563",
+    "title": "Systems Administrator",
+    "company": "Vailexa Technology LLC",
+    "location": "Plano, Collin County",
+    "url": "https://www.adzuna.com/land/ad/6005980563?se=tsOxZ8_58RGebu80NCc2_w&utm_medium=api&utm_source=f6273cbd&v=4329CFA97DE7181F329C163AE8706EDE412B4BEA",
     "date_posted": "2026-12-16T02:05:15Z",
     "description_snippet": "Position Overview: Client is seeking a hands-on Systems Administrator to support data center hardware operations in Boise, Idaho. In this role, you will be responsible for managing the physical hardware lifecycle across multiple data centers, including server installation, config",
     "source": "Adzuna"
@@ -2580,6 +3440,16 @@
     "source": "Adzuna"
   },
   {
+    "id": "6005752509",
+    "title": "Security Field Supervisor",
+    "company": "Allied Universal",
+    "location": "Syracuse, Onondaga County",
+    "url": "https://www.adzuna.com/land/ad/6005752509?se=ZI86Zc_58RGgv71SbF_6Zw&utm_medium=api&utm_source=f6273cbd&v=A379D4EAD4C55827ADC551F50C46EAEB49B76F7B",
+    "date_posted": "2026-12-15T23:02:19Z",
+    "description_snippet": "Job Description Job Description Overview Company Overview: Allied Universal\u00ae, North America\u2019s leading security and facility services company, offers rewarding careers that provide you a sense of purpose. While working in a dynamic, welcoming, and collaborative workplace, you will",
+    "source": "Adzuna"
+  },
+  {
     "id": "6005744917",
     "title": "Field Supervisor",
     "company": "Allied Universal",
@@ -2620,6 +3490,16 @@
     "source": "Adzuna"
   },
   {
+    "id": "6005739517",
+    "title": "Community Engagement Coordinator",
+    "company": "Crossroads Pregnancy Resource Center",
+    "location": "Thibodaux, Lafourche Parish",
+    "url": "https://www.adzuna.com/land/ad/6005739517?se=kiosZM_58RG_2vU68u3g_w&utm_medium=api&utm_source=f6273cbd&v=2E69EB0DE90E679EC02D8E5DD513D71793C4F9A5",
+    "date_posted": "2026-12-15T22:59:29Z",
+    "description_snippet": "Job Description Job Description Community Engagement Coordinator Crossroads Pregnancy Resource Center Job Title Community Engagement Coordinator Reports To Executive Director Classification Part-Time, Non-Exempt (Hourly) Time Commitment As outlined in the hiring agreement Ministr",
+    "source": "Adzuna"
+  },
+  {
     "id": "6005730239",
     "title": "Executive/Personal Assistant to CEO",
     "company": "Oram Cybersecurity Advisors",
@@ -2650,6 +3530,16 @@
     "source": "Adzuna"
   },
   {
+    "id": "6005730239",
+    "title": "Executive/Personal Assistant to CEO",
+    "company": "Oram Cybersecurity Advisors",
+    "location": "Needham, Norfolk County",
+    "url": "https://www.adzuna.com/land/ad/6005730239?se=ZI86Zc_58RGgv71SbF_6Zw&utm_medium=api&utm_source=f6273cbd&v=D5123A037B9D75E5F94A1F35FC36F6BC1B687BBA",
+    "date_posted": "2026-12-15T22:57:34Z",
+    "description_snippet": "Job Description Job Description Overview: A growing Managed Service Provider is seeking a highly organized and proactive Executive & Personal Assistant to provide comprehensive support to the CEO. This role combines the traditional functions of an Executive Assistant with those o",
+    "source": "Adzuna"
+  },
+  {
     "id": "6005679125",
     "title": "Customer Support Administrator (IT Specialist) / Installer",
     "company": "GovCIO",
@@ -2675,6 +3565,16 @@
     "company": "GovCIO",
     "location": "Fort Bliss, El Paso County",
     "url": "https://www.adzuna.com/land/ad/6005679125?se=wP4MGqr58RGnyNp6in2TQg&utm_medium=api&utm_source=f6273cbd&v=E7281824513FF795294671E07C95645EB751E48D",
+    "date_posted": "2026-12-15T22:00:38Z",
+    "description_snippet": "GovCIO seeks a Customer Support Administrator (IT Specialist) / Installer with an active Secret clearance to primarily travel to Government sites to install network equipment (routers, switches, Wi-Fi access points) and provide on-site user support when not traveling. Candidates",
+    "source": "Adzuna"
+  },
+  {
+    "id": "6005679125",
+    "title": "Customer Support Administrator (IT Specialist) / Installer",
+    "company": "GovCIO",
+    "location": "Fort Bliss, El Paso County",
+    "url": "https://www.adzuna.com/land/ad/6005679125?se=tsOxZ8_58RGebu80NCc2_w&utm_medium=api&utm_source=f6273cbd&v=E7281824513FF795294671E07C95645EB751E48D",
     "date_posted": "2026-12-15T22:00:38Z",
     "description_snippet": "GovCIO seeks a Customer Support Administrator (IT Specialist) / Installer with an active Secret clearance to primarily travel to Government sites to install network equipment (routers, switches, Wi-Fi access points) and provide on-site user support when not traveling. Candidates",
     "source": "Adzuna"
@@ -2715,6 +3615,16 @@
     "company": "GovCIO",
     "location": "Bonaventure, Broward County",
     "url": "https://www.adzuna.com/land/ad/6005678352?se=wP4MGqr58RGnyNp6in2TQg&utm_medium=api&utm_source=f6273cbd&v=4C856076B132CAEAFC55FDDCE889CF0D0FBCFEFD",
+    "date_posted": "2026-12-15T21:55:43Z",
+    "description_snippet": "GovCIO seeks a Customer Support Administrator (IT Specialist) / Installer with an active Secret clearance to primarily travel to Government sites to install network equipment (routers, switches, Wi-Fi access points) and provide on-site user support when not traveling. Candidates",
+    "source": "Adzuna"
+  },
+  {
+    "id": "6005678352",
+    "title": "Customer Support Administrator (IT Specialist) / Installer",
+    "company": "GovCIO",
+    "location": "Bonaventure, Broward County",
+    "url": "https://www.adzuna.com/land/ad/6005678352?se=tsOxZ8_58RGebu80NCc2_w&utm_medium=api&utm_source=f6273cbd&v=4C856076B132CAEAFC55FDDCE889CF0D0FBCFEFD",
     "date_posted": "2026-12-15T21:55:43Z",
     "description_snippet": "GovCIO seeks a Customer Support Administrator (IT Specialist) / Installer with an active Secret clearance to primarily travel to Government sites to install network equipment (routers, switches, Wi-Fi access points) and provide on-site user support when not traveling. Candidates",
     "source": "Adzuna"
@@ -3050,6 +3960,16 @@
     "source": "Adzuna"
   },
   {
+    "id": "6005573949",
+    "title": "VTC Specialist",
+    "company": "Apex Systems",
+    "location": "Mount Weather, Clarke County",
+    "url": "https://www.adzuna.com/land/ad/6005573949?se=tsOxZ8_58RGebu80NCc2_w&utm_medium=api&utm_source=f6273cbd&v=7475DA1FBCA405657BBD5A5419EAE14C4E447CFC",
+    "date_posted": "2026-12-15T20:02:17Z",
+    "description_snippet": "Job: 3054654 Job Description: VTC Specialist Location: Mount Weather, Virginia (Onsite) If you are interested, please email me your resume at Location: Mount Weather, VA 20135 Work Arrangement: 100% On-Site Compensation: $25-$30/hour Employment Type: Full-Time Schedule: On-site s",
+    "source": "Adzuna"
+  },
+  {
     "id": "6005573129",
     "title": "Junior GIS Analyst",
     "company": "IKCON TECHNOLOGIES Inc.",
@@ -3160,6 +4080,16 @@
     "source": "Adzuna"
   },
   {
+    "id": "6005503670",
+    "title": "Junior Anayst",
+    "company": "CFS",
+    "location": "West Hartford, Hartford County",
+    "url": "https://www.adzuna.com/land/ad/6005503670?se=3sE7bM_58RGibrMDDdm1XQ&utm_medium=api&utm_source=f6273cbd&v=94CFA474A14BCD7701F9C2E3CF660BAF6FAD28F3",
+    "date_posted": "2026-12-15T17:57:16Z",
+    "description_snippet": "Junior Analyst Remote | Project-Based Opportunity We are partnering with an organization to identify a detail-oriented Junior Analyst to support a project focused on compliance evaluations, market research, and data analysis. This is an excellent opportunity for an analytical pro",
+    "source": "Adzuna"
+  },
+  {
     "id": "6005501821",
     "title": "Billing Analyst Consultant (Healthcare)",
     "company": "Eliassen Group",
@@ -3185,6 +4115,16 @@
     "company": "Eliassen Group",
     "location": "US",
     "url": "https://www.adzuna.com/land/ad/6005501821?se=NEeEHar58RGe849CeCczOA&utm_medium=api&utm_source=f6273cbd&v=0953DF4E7986B034824C6182CC364BD8A7090530",
+    "date_posted": "2026-12-15T17:55:34Z",
+    "description_snippet": "Description: Remote Our client seeks a Billing Analyst responsible for expert management of healthcare billing processing, claim adjustments and resubmissions, adherence to current healthcare industry regulations and policies, and compliance with insurance procedures and allotted",
+    "source": "Adzuna"
+  },
+  {
+    "id": "6005501821",
+    "title": "Billing Analyst Consultant (Healthcare)",
+    "company": "Eliassen Group",
+    "location": "US",
+    "url": "https://www.adzuna.com/land/ad/6005501821?se=3sE7bM_58RGibrMDDdm1XQ&utm_medium=api&utm_source=f6273cbd&v=0953DF4E7986B034824C6182CC364BD8A7090530",
     "date_posted": "2026-12-15T17:55:34Z",
     "description_snippet": "Description: Remote Our client seeks a Billing Analyst responsible for expert management of healthcare billing processing, claim adjustments and resubmissions, adherence to current healthcare industry regulations and policies, and compliance with insurance procedures and allotted",
     "source": "Adzuna"
@@ -3280,6 +4220,16 @@
     "source": "Adzuna"
   },
   {
+    "id": "6005411227",
+    "title": "Cisco Meraki Deployment Engineer",
+    "company": "Mars Technominds Inc",
+    "location": "US",
+    "url": "https://www.adzuna.com/land/ad/6005411227?se=tsOxZ8_58RGebu80NCc2_w&utm_medium=api&utm_source=f6273cbd&v=06B98C5A516DB72BCD563856593E6BFE68DE8D4A",
+    "date_posted": "2026-12-15T15:58:16Z",
+    "description_snippet": "Job Title: Cisco Meraki Deployment Engineer (2 Openings) Duration: Initial 6-month engagement, with potential extension Location: 100% Remote Schedule: Monday through Thursday, overnight shifts Seeking two Cisco Meraki Network Deployment Support Engineers to support a large-scale",
+    "source": "Adzuna"
+  },
+  {
     "id": "6005411120",
     "title": "QA Analyst - Remote",
     "company": "The Dignify Solutions, LLC",
@@ -3305,6 +4255,16 @@
     "company": "The Dignify Solutions, LLC",
     "location": "US",
     "url": "https://www.adzuna.com/land/ad/6005411120?se=NEeEHar58RGe849CeCczOA&utm_medium=api&utm_source=f6273cbd&v=A276B80AE5D920D76B0B717C88EF60CE0CA00E1B",
+    "date_posted": "2026-12-15T15:58:03Z",
+    "description_snippet": "Minimum 5 years of Healthcare/MMIS experience with strong knowledge of Medicaid and Medicare . Expertise in Claims Processing & Adjudication for Part A, Part B, TPL, COB, and LTC . Strong understanding of 837P/837I EDI transactions and end-to-end claims lifecycle. Experience vali",
+    "source": "Adzuna"
+  },
+  {
+    "id": "6005411120",
+    "title": "QA Analyst - Remote",
+    "company": "The Dignify Solutions, LLC",
+    "location": "US",
+    "url": "https://www.adzuna.com/land/ad/6005411120?se=3sE7bM_58RGibrMDDdm1XQ&utm_medium=api&utm_source=f6273cbd&v=A276B80AE5D920D76B0B717C88EF60CE0CA00E1B",
     "date_posted": "2026-12-15T15:58:03Z",
     "description_snippet": "Minimum 5 years of Healthcare/MMIS experience with strong knowledge of Medicaid and Medicare . Expertise in Claims Processing & Adjudication for Part A, Part B, TPL, COB, and LTC . Strong understanding of 837P/837I EDI transactions and end-to-end claims lifecycle. Experience vali",
     "source": "Adzuna"
@@ -3520,6 +4480,16 @@
     "source": "Adzuna"
   },
   {
+    "id": "6005269375",
+    "title": "Project Coordinator",
+    "company": "System One",
+    "location": "US",
+    "url": "https://www.adzuna.com/land/ad/6005269375?se=tsOxZ8_58RGebu80NCc2_w&utm_medium=api&utm_source=f6273cbd&v=AEF42569BDD58E568E241555018C65A20CD58581",
+    "date_posted": "2026-12-15T11:59:43Z",
+    "description_snippet": "Project Coordinator 100% REMOTE ship is required We are seeking a Sr. Project Coordinator/ Supervisor to join our Project Management Office (PMO) to support and manage projects directly related to the execution of Federal Partner agency mission activities. This role will provide",
+    "source": "Adzuna"
+  },
+  {
     "id": "6005269192",
     "title": "Hiring SAP HANA XSA Development Analyst | 100% Remote",
     "company": "INTELLIPLACERS, LLC",
@@ -3660,6 +4630,16 @@
     "source": "Adzuna"
   },
   {
+    "id": "6005238060",
+    "title": "Security Field Supervisor",
+    "company": "Allied Universal",
+    "location": "Portland, Multnomah County",
+    "url": "https://www.adzuna.com/land/ad/6005238060?se=ZI86Zc_58RGgv71SbF_6Zw&utm_medium=api&utm_source=f6273cbd&v=381AB98D96E48A36538D305EC3DF5272F5F85082",
+    "date_posted": "2026-12-15T11:18:26Z",
+    "description_snippet": "Job Description Job Description Overview Company Overview: Allied Universal\u00ae, North America\u2019s leading security and facility services company, offers rewarding careers that provide you a sense of purpose. While working in a dynamic, welcoming, and collaborative workplace, you will",
+    "source": "Adzuna"
+  },
+  {
     "id": "6005187766",
     "title": "Office assistant",
     "company": "Exterprise Recruiting",
@@ -3705,6 +4685,16 @@
     "company": "Computer Merchant, Ltd., The",
     "location": "Irving, Dallas",
     "url": "https://www.adzuna.com/land/ad/6005154896?se=NEeEHar58RGe849CeCczOA&utm_medium=api&utm_source=f6273cbd&v=59E63B5B48386ED36D5418BC88657D5A7DE5861F",
+    "date_posted": "2026-12-15T09:59:21Z",
+    "description_snippet": "JOB TITLE: Associate Professional, Business Analyst JOB LOCATION: Remote WAGE RANGE: $30hr to $35hr w2 JOB NUMBER: 26-01320 REQUIRED EXPERIENCE: Bachelor's degree in Business, Healthcare Administration, Finance, or a related field; OR 3-5 years of experience in medical claims pos",
+    "source": "Adzuna"
+  },
+  {
+    "id": "6005154896",
+    "title": "Business Systems Analyst",
+    "company": "Computer Merchant, Ltd., The",
+    "location": "Irving, Dallas",
+    "url": "https://www.adzuna.com/land/ad/6005154896?se=3sE7bM_58RGibrMDDdm1XQ&utm_medium=api&utm_source=f6273cbd&v=59E63B5B48386ED36D5418BC88657D5A7DE5861F",
     "date_posted": "2026-12-15T09:59:21Z",
     "description_snippet": "JOB TITLE: Associate Professional, Business Analyst JOB LOCATION: Remote WAGE RANGE: $30hr to $35hr w2 JOB NUMBER: 26-01320 REQUIRED EXPERIENCE: Bachelor's degree in Business, Healthcare Administration, Finance, or a related field; OR 3-5 years of experience in medical claims pos",
     "source": "Adzuna"
@@ -3897,6 +4887,16 @@
     "url": "https://www.adzuna.com/details/6005095594?utm_medium=api&utm_source=f6273cbd",
     "date_posted": "2026-12-15T08:25:14Z",
     "description_snippet": "Job Title: Billing Coordinator Location: 100% Remote (US-Based) About the Role: Paydex Technologies is seeking a 100% remote Billing Coordinator based in the United States. In this customer invoicing, account administration, and financial operations support role, you will manage",
+    "source": "Adzuna"
+  },
+  {
+    "id": "6005044661",
+    "title": "Client Financial Associate",
+    "company": "Randstad",
+    "location": "Boston, Thomas County",
+    "url": "https://www.adzuna.com/land/ad/6005044661?se=IsBzas_58RGnyNp6in2TQg&utm_medium=api&utm_source=f6273cbd&v=81853F4F24326A9C7B92D9520266914ECB0A8D43",
+    "date_posted": "2026-12-15T08:00:51Z",
+    "description_snippet": "Job Description Job Description Randstad, in partnership with our client, is looking for a detail-oriented, analytical Client Financial Associate to join a collaborative, supportive finance team! If you love solving puzzles with data, thriving in a fully remote environment, and b",
     "source": "Adzuna"
   },
   {
@@ -5230,6 +6230,16 @@
     "source": "Adzuna"
   },
   {
+    "id": "6003980817",
+    "title": "100% REMOTE - Budget Analyst",
+    "company": "STEPS TALENT, LLC",
+    "location": "US",
+    "url": "https://www.adzuna.com/land/ad/6003980817?se=3sE7bM_58RGibrMDDdm1XQ&utm_medium=api&utm_source=f6273cbd&v=BED2976DCD6758F4F9F07286720012D31317981D",
+    "date_posted": "2026-12-14T13:57:50Z",
+    "description_snippet": "Position: Budget Analyst Location: 100% REMOTE Duration: 9 Months (Extension Possible) Skills/Experience Needed: Experience in budget analysis, financial reporting, or federal funds and grants management, preferably in a government or healthcare finance setting. Familiarity with",
+    "source": "Adzuna"
+  },
+  {
     "id": "6003980790",
     "title": "Retail POS Reconciliation Business/Data Analyst",
     "company": "Altitude Technology Solutions Inc",
@@ -5885,6 +6895,16 @@
     "company": "Jobot",
     "location": "Capitol Heights, Prince George's County",
     "url": "https://www.adzuna.com/land/ad/6003455941?se=rI8sHqr58RGwRLJs7vw8Iw&utm_medium=api&utm_source=f6273cbd&v=D47401FD6C4A0B20B939E0E2ACB91F2BB2A786C0",
+    "date_posted": "2026-12-14T03:41:07Z",
+    "description_snippet": "Fractional CFO/Interim CFO  Commercial Real Estate  Part Time Engagement for 1-3 Years  Washington DC This Jobot Job is hosted by: Anne-Laure McGrory Are you a fit? Easy Apply now by clicking the \"Quick Apply\" button and sending us your resume. Salary: $175 - $250 per hour A bit",
+    "source": "Adzuna"
+  },
+  {
+    "id": "6003455941",
+    "title": "Fractional CFO/Interim CFO",
+    "company": "Jobot",
+    "location": "Capitol Heights, Prince George's County",
+    "url": "https://www.adzuna.com/land/ad/6003455941?se=EGMIbc_58RG_2vU68u3g_w&utm_medium=api&utm_source=f6273cbd&v=D47401FD6C4A0B20B939E0E2ACB91F2BB2A786C0",
     "date_posted": "2026-12-14T03:41:07Z",
     "description_snippet": "Fractional CFO/Interim CFO  Commercial Real Estate  Part Time Engagement for 1-3 Years  Washington DC This Jobot Job is hosted by: Anne-Laure McGrory Are you a fit? Easy Apply now by clicking the \"Quick Apply\" button and sending us your resume. Salary: $175 - $250 per hour A bit",
     "source": "Adzuna"
@@ -7840,6 +8860,16 @@
     "source": "Adzuna"
   },
   {
+    "id": "6002600621",
+    "title": "Admin II Operations (Remote near McAllen, TX)",
+    "company": "Maximus",
+    "location": "Grandview Heights, Franklin County",
+    "url": "https://www.adzuna.com/land/ad/6002600621?se=ZI86Zc_58RGgv71SbF_6Zw&utm_medium=api&utm_source=f6273cbd&v=464FD36113CD0CD6FEFD764915806A0961130907",
+    "date_posted": "2026-12-13T08:33:26Z",
+    "description_snippet": "Maximus is seeking an Eligibility Verification Specialist to support the U.S. Office of Personnel Management's (OPM) FEHB Protection Act Compliance and Verification Program. This Admin II Operations position performs detailed reviews of enrollee-submitted documentation supporting",
+    "source": "Adzuna"
+  },
+  {
     "id": "6002600369",
     "title": "Specialist, IT Business Analyst",
     "company": "Southern Company",
@@ -7880,6 +8910,16 @@
     "source": "Adzuna"
   },
   {
+    "id": "6002598210",
+    "title": "Admin II Operations (Remote near McAllen, TX)",
+    "company": "Maximus",
+    "location": "Five Points, Wake County",
+    "url": "https://www.adzuna.com/land/ad/6002598210?se=ZI86Zc_58RGgv71SbF_6Zw&utm_medium=api&utm_source=f6273cbd&v=6CE64905AF9D56E4D9B033680A6FF38ABECA8156",
+    "date_posted": "2026-12-13T08:32:05Z",
+    "description_snippet": "Maximus is seeking an Eligibility Verification Specialist to support the U.S. Office of Personnel Management's (OPM) FEHB Protection Act Compliance and Verification Program. This Admin II Operations position performs detailed reviews of enrollee-submitted documentation supporting",
+    "source": "Adzuna"
+  },
+  {
     "id": "6002597991",
     "title": "Data Analyst 2 - Remote",
     "company": "UnitedHealth Group",
@@ -7910,11 +8950,31 @@
     "source": "Adzuna"
   },
   {
+    "id": "6002595813",
+    "title": "Admin II Operations (Remote near McAllen, TX)",
+    "company": "Maximus",
+    "location": "Atlanta, Fulton County",
+    "url": "https://www.adzuna.com/land/ad/6002595813?se=ZI86Zc_58RGgv71SbF_6Zw&utm_medium=api&utm_source=f6273cbd&v=85FC1E97F1BADE4A28E559CF41487591D9502786",
+    "date_posted": "2026-12-13T08:31:01Z",
+    "description_snippet": "Maximus is seeking an Eligibility Verification Specialist to support the U.S. Office of Personnel Management's (OPM) FEHB Protection Act Compliance and Verification Program. This Admin II Operations position performs detailed reviews of enrollee-submitted documentation supporting",
+    "source": "Adzuna"
+  },
+  {
     "id": "6002594820",
     "title": "Admin II Operations (Remote near McAllen, TX)",
     "company": "Maximus",
     "location": "Nashville, Davidson County",
     "url": "https://www.adzuna.com/land/ad/6002594820?se=pEhJvTX38RG8h5PdjmeZVQ&utm_medium=api&utm_source=f6273cbd&v=340F649D6A2CAAC44BBD13220C0A431A755AF3D2",
+    "date_posted": "2026-12-13T08:30:27Z",
+    "description_snippet": "Maximus is seeking an Eligibility Verification Specialist to support the U.S. Office of Personnel Management's (OPM) FEHB Protection Act Compliance and Verification Program. This Admin II Operations position performs detailed reviews of enrollee-submitted documentation supporting",
+    "source": "Adzuna"
+  },
+  {
+    "id": "6002594820",
+    "title": "Admin II Operations (Remote near McAllen, TX)",
+    "company": "Maximus",
+    "location": "Nashville, Davidson County",
+    "url": "https://www.adzuna.com/land/ad/6002594820?se=ZI86Zc_58RGgv71SbF_6Zw&utm_medium=api&utm_source=f6273cbd&v=340F649D6A2CAAC44BBD13220C0A431A755AF3D2",
     "date_posted": "2026-12-13T08:30:27Z",
     "description_snippet": "Maximus is seeking an Eligibility Verification Specialist to support the U.S. Office of Personnel Management's (OPM) FEHB Protection Act Compliance and Verification Program. This Admin II Operations position performs detailed reviews of enrollee-submitted documentation supporting",
     "source": "Adzuna"
@@ -7930,6 +8990,16 @@
     "source": "Adzuna"
   },
   {
+    "id": "6002592594",
+    "title": "Admin II Operations (Remote near McAllen, TX)",
+    "company": "Maximus",
+    "location": "Boston, Suffolk County",
+    "url": "https://www.adzuna.com/land/ad/6002592594?se=ZI86Zc_58RGgv71SbF_6Zw&utm_medium=api&utm_source=f6273cbd&v=4ECE437643B40BE7635F72CC1F3C6F243F4233A8",
+    "date_posted": "2026-12-13T08:29:41Z",
+    "description_snippet": "Maximus is seeking an Eligibility Verification Specialist to support the U.S. Office of Personnel Management's (OPM) FEHB Protection Act Compliance and Verification Program. This Admin II Operations position performs detailed reviews of enrollee-submitted documentation supporting",
+    "source": "Adzuna"
+  },
+  {
     "id": "6002591129",
     "title": "Admin II Operations (Remote near McAllen, TX)",
     "company": "Maximus",
@@ -7940,11 +9010,31 @@
     "source": "Adzuna"
   },
   {
+    "id": "6002591129",
+    "title": "Admin II Operations (Remote near McAllen, TX)",
+    "company": "Maximus",
+    "location": "Uptown, Marion County",
+    "url": "https://www.adzuna.com/land/ad/6002591129?se=ZI86Zc_58RGgv71SbF_6Zw&utm_medium=api&utm_source=f6273cbd&v=39CB1F4BE0ECA33B443743C3C30969D3672A642B",
+    "date_posted": "2026-12-13T08:28:58Z",
+    "description_snippet": "Maximus is seeking an Eligibility Verification Specialist to support the U.S. Office of Personnel Management's (OPM) FEHB Protection Act Compliance and Verification Program. This Admin II Operations position performs detailed reviews of enrollee-submitted documentation supporting",
+    "source": "Adzuna"
+  },
+  {
     "id": "6002590756",
     "title": "Admin II Operations (Remote near McAllen, TX)",
     "company": "Maximus",
     "location": "Tumwater, Thurston County",
     "url": "https://www.adzuna.com/land/ad/6002590756?se=pEhJvTX38RG8h5PdjmeZVQ&utm_medium=api&utm_source=f6273cbd&v=328BB4EA891FB1785EE0661FB3E6DB42A8393E70",
+    "date_posted": "2026-12-13T08:28:48Z",
+    "description_snippet": "Maximus is seeking an Eligibility Verification Specialist to support the U.S. Office of Personnel Management's (OPM) FEHB Protection Act Compliance and Verification Program. This Admin II Operations position performs detailed reviews of enrollee-submitted documentation supporting",
+    "source": "Adzuna"
+  },
+  {
+    "id": "6002590756",
+    "title": "Admin II Operations (Remote near McAllen, TX)",
+    "company": "Maximus",
+    "location": "Tumwater, Thurston County",
+    "url": "https://www.adzuna.com/land/ad/6002590756?se=ZI86Zc_58RGgv71SbF_6Zw&utm_medium=api&utm_source=f6273cbd&v=328BB4EA891FB1785EE0661FB3E6DB42A8393E70",
     "date_posted": "2026-12-13T08:28:48Z",
     "description_snippet": "Maximus is seeking an Eligibility Verification Specialist to support the U.S. Office of Personnel Management's (OPM) FEHB Protection Act Compliance and Verification Program. This Admin II Operations position performs detailed reviews of enrollee-submitted documentation supporting",
     "source": "Adzuna"
@@ -7970,6 +9060,16 @@
     "source": "Adzuna"
   },
   {
+    "id": "6002589731",
+    "title": "Admin II Operations (Remote near McAllen, TX)",
+    "company": "Maximus",
+    "location": "Lansing, Ingham County",
+    "url": "https://www.adzuna.com/land/ad/6002589731?se=ZI86Zc_58RGgv71SbF_6Zw&utm_medium=api&utm_source=f6273cbd&v=0C9CFF5631883B3C8D13404BBA3D1105240B66C3",
+    "date_posted": "2026-12-13T08:28:09Z",
+    "description_snippet": "Maximus is seeking an Eligibility Verification Specialist to support the U.S. Office of Personnel Management's (OPM) FEHB Protection Act Compliance and Verification Program. This Admin II Operations position performs detailed reviews of enrollee-submitted documentation supporting",
+    "source": "Adzuna"
+  },
+  {
     "id": "6002588886",
     "title": "Admin II Operations (Remote near McAllen, TX)",
     "company": "Maximus",
@@ -7980,11 +9080,31 @@
     "source": "Adzuna"
   },
   {
+    "id": "6002588886",
+    "title": "Admin II Operations (Remote near McAllen, TX)",
+    "company": "Maximus",
+    "location": "Trenton, Mercer County",
+    "url": "https://www.adzuna.com/land/ad/6002588886?se=ZI86Zc_58RGgv71SbF_6Zw&utm_medium=api&utm_source=f6273cbd&v=AD33A81E0106DE78478A71BB50E1EE58FFD04432",
+    "date_posted": "2026-12-13T08:27:41Z",
+    "description_snippet": "Maximus is seeking an Eligibility Verification Specialist to support the U.S. Office of Personnel Management's (OPM) FEHB Protection Act Compliance and Verification Program. This Admin II Operations position performs detailed reviews of enrollee-submitted documentation supporting",
+    "source": "Adzuna"
+  },
+  {
     "id": "6002588668",
     "title": "Admin II Operations (Remote near McAllen, TX)",
     "company": "Maximus",
     "location": "Edgewood, Richland County",
     "url": "https://www.adzuna.com/land/ad/6002588668?se=pEhJvTX38RG8h5PdjmeZVQ&utm_medium=api&utm_source=f6273cbd&v=DCF1D31A0AE6D9586DE15EF9C2D765992284992C",
+    "date_posted": "2026-12-13T08:27:35Z",
+    "description_snippet": "Maximus is seeking an Eligibility Verification Specialist to support the U.S. Office of Personnel Management's (OPM) FEHB Protection Act Compliance and Verification Program. This Admin II Operations position performs detailed reviews of enrollee-submitted documentation supporting",
+    "source": "Adzuna"
+  },
+  {
+    "id": "6002588668",
+    "title": "Admin II Operations (Remote near McAllen, TX)",
+    "company": "Maximus",
+    "location": "Edgewood, Richland County",
+    "url": "https://www.adzuna.com/land/ad/6002588668?se=ZI86Zc_58RGgv71SbF_6Zw&utm_medium=api&utm_source=f6273cbd&v=DCF1D31A0AE6D9586DE15EF9C2D765992284992C",
     "date_posted": "2026-12-13T08:27:35Z",
     "description_snippet": "Maximus is seeking an Eligibility Verification Specialist to support the U.S. Office of Personnel Management's (OPM) FEHB Protection Act Compliance and Verification Program. This Admin II Operations position performs detailed reviews of enrollee-submitted documentation supporting",
     "source": "Adzuna"
@@ -8060,6 +9180,16 @@
     "source": "Adzuna"
   },
   {
+    "id": "6002585513",
+    "title": "Admin II Operations (Remote near McAllen, TX)",
+    "company": "Maximus",
+    "location": "Madison, Dane County",
+    "url": "https://www.adzuna.com/land/ad/6002585513?se=ZI86Zc_58RGgv71SbF_6Zw&utm_medium=api&utm_source=f6273cbd&v=54F2483FF8FCF09336459815EF421B9A9F1339B4",
+    "date_posted": "2026-12-13T08:26:21Z",
+    "description_snippet": "Maximus is seeking an Eligibility Verification Specialist to support the U.S. Office of Personnel Management's (OPM) FEHB Protection Act Compliance and Verification Program. This Admin II Operations position performs detailed reviews of enrollee-submitted documentation supporting",
+    "source": "Adzuna"
+  },
+  {
     "id": "6002584589",
     "title": "Remote Benefits Intake Coordinator",
     "company": "AO Garcia Agency",
@@ -8075,6 +9205,16 @@
     "company": "Maximus",
     "location": "Frankfort, Franklin County",
     "url": "https://www.adzuna.com/land/ad/6002584377?se=pEhJvTX38RG8h5PdjmeZVQ&utm_medium=api&utm_source=f6273cbd&v=9C6FA8C86BCE330F61DBBB34213D821F8642A804",
+    "date_posted": "2026-12-13T08:26:02Z",
+    "description_snippet": "Maximus is seeking an Eligibility Verification Specialist to support the U.S. Office of Personnel Management's (OPM) FEHB Protection Act Compliance and Verification Program. This Admin II Operations position performs detailed reviews of enrollee-submitted documentation supporting",
+    "source": "Adzuna"
+  },
+  {
+    "id": "6002584377",
+    "title": "Admin II Operations (Remote near McAllen, TX)",
+    "company": "Maximus",
+    "location": "Frankfort, Franklin County",
+    "url": "https://www.adzuna.com/land/ad/6002584377?se=ZI86Zc_58RGgv71SbF_6Zw&utm_medium=api&utm_source=f6273cbd&v=9C6FA8C86BCE330F61DBBB34213D821F8642A804",
     "date_posted": "2026-12-13T08:26:02Z",
     "description_snippet": "Maximus is seeking an Eligibility Verification Specialist to support the U.S. Office of Personnel Management's (OPM) FEHB Protection Act Compliance and Verification Program. This Admin II Operations position performs detailed reviews of enrollee-submitted documentation supporting",
     "source": "Adzuna"
@@ -8130,6 +9270,16 @@
     "source": "Adzuna"
   },
   {
+    "id": "6002583763",
+    "title": "Admin II Operations (Remote near McAllen, TX)",
+    "company": "Maximus",
+    "location": "Cedar, Cole County",
+    "url": "https://www.adzuna.com/land/ad/6002583763?se=ZI86Zc_58RGgv71SbF_6Zw&utm_medium=api&utm_source=f6273cbd&v=D624B9D2830CCED7C4D1F302DC446D18C4702D95",
+    "date_posted": "2026-12-13T08:25:44Z",
+    "description_snippet": "Maximus is seeking an Eligibility Verification Specialist to support the U.S. Office of Personnel Management's (OPM) FEHB Protection Act Compliance and Verification Program. This Admin II Operations position performs detailed reviews of enrollee-submitted documentation supporting",
+    "source": "Adzuna"
+  },
+  {
     "id": "6002583665",
     "title": "Military Operations Expert Korea Experience - Remote",
     "company": "YO AI Labs",
@@ -8155,6 +9305,16 @@
     "company": "Maximus",
     "location": "Annapolis, Anne Arundel County",
     "url": "https://www.adzuna.com/land/ad/6002583515?se=pEhJvTX38RG8h5PdjmeZVQ&utm_medium=api&utm_source=f6273cbd&v=808072F5A6F2F25C0154EA9C887F8FE2C56BCC31",
+    "date_posted": "2026-12-13T08:25:41Z",
+    "description_snippet": "Maximus is seeking an Eligibility Verification Specialist to support the U.S. Office of Personnel Management's (OPM) FEHB Protection Act Compliance and Verification Program. This Admin II Operations position performs detailed reviews of enrollee-submitted documentation supporting",
+    "source": "Adzuna"
+  },
+  {
+    "id": "6002583515",
+    "title": "Admin II Operations (Remote near McAllen, TX)",
+    "company": "Maximus",
+    "location": "Annapolis, Anne Arundel County",
+    "url": "https://www.adzuna.com/land/ad/6002583515?se=ZI86Zc_58RGgv71SbF_6Zw&utm_medium=api&utm_source=f6273cbd&v=808072F5A6F2F25C0154EA9C887F8FE2C56BCC31",
     "date_posted": "2026-12-13T08:25:41Z",
     "description_snippet": "Maximus is seeking an Eligibility Verification Specialist to support the U.S. Office of Personnel Management's (OPM) FEHB Protection Act Compliance and Verification Program. This Admin II Operations position performs detailed reviews of enrollee-submitted documentation supporting",
     "source": "Adzuna"
@@ -8200,11 +9360,41 @@
     "source": "Adzuna"
   },
   {
+    "id": "6002582754",
+    "title": "Admin II Operations (Remote near McAllen, TX)",
+    "company": "Maximus",
+    "location": "Saint Paul, Ramsey County",
+    "url": "https://www.adzuna.com/land/ad/6002582754?se=ZI86Zc_58RGgv71SbF_6Zw&utm_medium=api&utm_source=f6273cbd&v=59AE9114FD2F1066F5316BFA49D2FD4EB865CAC7",
+    "date_posted": "2026-12-13T08:25:19Z",
+    "description_snippet": "Maximus is seeking an Eligibility Verification Specialist to support the U.S. Office of Personnel Management's (OPM) FEHB Protection Act Compliance and Verification Program. This Admin II Operations position performs detailed reviews of enrollee-submitted documentation supporting",
+    "source": "Adzuna"
+  },
+  {
+    "id": "6002582727",
+    "title": "Admin II Operations (Remote near McAllen, TX)",
+    "company": "Maximus",
+    "location": "Phoenix, Maricopa County",
+    "url": "https://www.adzuna.com/land/ad/6002582727?se=ZI86Zc_58RGgv71SbF_6Zw&utm_medium=api&utm_source=f6273cbd&v=A67C5873FDBE186E95FDE1667E538B9D874C4CB5",
+    "date_posted": "2026-12-13T08:25:19Z",
+    "description_snippet": "Maximus is seeking an Eligibility Verification Specialist to support the U.S. Office of Personnel Management's (OPM) FEHB Protection Act Compliance and Verification Program. This Admin II Operations position performs detailed reviews of enrollee-submitted documentation supporting",
+    "source": "Adzuna"
+  },
+  {
     "id": "6002580826",
     "title": "Admin II Operations (Remote near McAllen, TX)",
     "company": "Maximus",
     "location": "Chisolm, Montgomery County",
     "url": "https://www.adzuna.com/land/ad/6002580826?se=pEhJvTX38RG8h5PdjmeZVQ&utm_medium=api&utm_source=f6273cbd&v=98BD0526160A744A579BF7CD7F243825860CAACC",
+    "date_posted": "2026-12-13T08:24:45Z",
+    "description_snippet": "Maximus is seeking an Eligibility Verification Specialist to support the U.S. Office of Personnel Management's (OPM) FEHB Protection Act Compliance and Verification Program. This Admin II Operations position performs detailed reviews of enrollee-submitted documentation supporting",
+    "source": "Adzuna"
+  },
+  {
+    "id": "6002580826",
+    "title": "Admin II Operations (Remote near McAllen, TX)",
+    "company": "Maximus",
+    "location": "Chisolm, Montgomery County",
+    "url": "https://www.adzuna.com/land/ad/6002580826?se=ZI86Zc_58RGgv71SbF_6Zw&utm_medium=api&utm_source=f6273cbd&v=98BD0526160A744A579BF7CD7F243825860CAACC",
     "date_posted": "2026-12-13T08:24:45Z",
     "description_snippet": "Maximus is seeking an Eligibility Verification Specialist to support the U.S. Office of Personnel Management's (OPM) FEHB Protection Act Compliance and Verification Program. This Admin II Operations position performs detailed reviews of enrollee-submitted documentation supporting",
     "source": "Adzuna"
@@ -8230,6 +9420,16 @@
     "source": "Adzuna"
   },
   {
+    "id": "6002579387",
+    "title": "Admin II Operations (Remote near McAllen, TX)",
+    "company": "Maximus",
+    "location": "Bonnie, Utah County",
+    "url": "https://www.adzuna.com/land/ad/6002579387?se=ZI86Zc_58RGgv71SbF_6Zw&utm_medium=api&utm_source=f6273cbd&v=B04D8D538CB29AD4E38ACF3F137976B0102FE91A",
+    "date_posted": "2026-12-13T08:24:22Z",
+    "description_snippet": "Maximus is seeking an Eligibility Verification Specialist to support the U.S. Office of Personnel Management's (OPM) FEHB Protection Act Compliance and Verification Program. This Admin II Operations position performs detailed reviews of enrollee-submitted documentation supporting",
+    "source": "Adzuna"
+  },
+  {
     "id": "6002579007",
     "title": "Admin II Operations (Remote near McAllen, TX)",
     "company": "Maximus",
@@ -8250,11 +9450,31 @@
     "source": "Adzuna"
   },
   {
+    "id": "6002578882",
+    "title": "Admin II Operations (Remote near McAllen, TX)",
+    "company": "Maximus",
+    "location": "Baton Rouge, East Baton Rouge Parish",
+    "url": "https://www.adzuna.com/land/ad/6002578882?se=ZI86Zc_58RGgv71SbF_6Zw&utm_medium=api&utm_source=f6273cbd&v=495BBA1A7F668CAE66E69F35A6C2505A0FE1C676",
+    "date_posted": "2026-12-13T08:24:13Z",
+    "description_snippet": "Maximus is seeking an Eligibility Verification Specialist to support the U.S. Office of Personnel Management's (OPM) FEHB Protection Act Compliance and Verification Program. This Admin II Operations position performs detailed reviews of enrollee-submitted documentation supporting",
+    "source": "Adzuna"
+  },
+  {
     "id": "6002578564",
     "title": "Admin II Operations (Remote near McAllen, TX)",
     "company": "Maximus",
     "location": "Salem, Marion County",
     "url": "https://www.adzuna.com/land/ad/6002578564?se=pEhJvTX38RG8h5PdjmeZVQ&utm_medium=api&utm_source=f6273cbd&v=15E2FD316FC1132AFB1F4804A314FEB9527DC8C6",
+    "date_posted": "2026-12-13T08:24:10Z",
+    "description_snippet": "Maximus is seeking an Eligibility Verification Specialist to support the U.S. Office of Personnel Management's (OPM) FEHB Protection Act Compliance and Verification Program. This Admin II Operations position performs detailed reviews of enrollee-submitted documentation supporting",
+    "source": "Adzuna"
+  },
+  {
+    "id": "6002578564",
+    "title": "Admin II Operations (Remote near McAllen, TX)",
+    "company": "Maximus",
+    "location": "Salem, Marion County",
+    "url": "https://www.adzuna.com/land/ad/6002578564?se=ZI86Zc_58RGgv71SbF_6Zw&utm_medium=api&utm_source=f6273cbd&v=15E2FD316FC1132AFB1F4804A314FEB9527DC8C6",
     "date_posted": "2026-12-13T08:24:10Z",
     "description_snippet": "Maximus is seeking an Eligibility Verification Specialist to support the U.S. Office of Personnel Management's (OPM) FEHB Protection Act Compliance and Verification Program. This Admin II Operations position performs detailed reviews of enrollee-submitted documentation supporting",
     "source": "Adzuna"
@@ -8270,11 +9490,31 @@
     "source": "Adzuna"
   },
   {
+    "id": "6002577165",
+    "title": "Admin II Operations (Remote near McAllen, TX)",
+    "company": "Maximus",
+    "location": "Oklahoma City, Oklahoma County",
+    "url": "https://www.adzuna.com/land/ad/6002577165?se=ZI86Zc_58RGgv71SbF_6Zw&utm_medium=api&utm_source=f6273cbd&v=34EE6E58C7B000762528C9643C03C4DD8157B2E3",
+    "date_posted": "2026-12-13T08:23:42Z",
+    "description_snippet": "Maximus is seeking an Eligibility Verification Specialist to support the U.S. Office of Personnel Management's (OPM) FEHB Protection Act Compliance and Verification Program. This Admin II Operations position performs detailed reviews of enrollee-submitted documentation supporting",
+    "source": "Adzuna"
+  },
+  {
     "id": "6002576914",
     "title": "Admin II Operations (Remote near McAllen, TX)",
     "company": "Maximus",
     "location": "Topeka, Shawnee County",
     "url": "https://www.adzuna.com/land/ad/6002576914?se=pEhJvTX38RG8h5PdjmeZVQ&utm_medium=api&utm_source=f6273cbd&v=745A78E3435B45AFFE5B244951DE03799CB36354",
+    "date_posted": "2026-12-13T08:23:37Z",
+    "description_snippet": "Maximus is seeking an Eligibility Verification Specialist to support the U.S. Office of Personnel Management's (OPM) FEHB Protection Act Compliance and Verification Program. This Admin II Operations position performs detailed reviews of enrollee-submitted documentation supporting",
+    "source": "Adzuna"
+  },
+  {
+    "id": "6002576914",
+    "title": "Admin II Operations (Remote near McAllen, TX)",
+    "company": "Maximus",
+    "location": "Topeka, Shawnee County",
+    "url": "https://www.adzuna.com/land/ad/6002576914?se=ZI86Zc_58RGgv71SbF_6Zw&utm_medium=api&utm_source=f6273cbd&v=745A78E3435B45AFFE5B244951DE03799CB36354",
     "date_posted": "2026-12-13T08:23:37Z",
     "description_snippet": "Maximus is seeking an Eligibility Verification Specialist to support the U.S. Office of Personnel Management's (OPM) FEHB Protection Act Compliance and Verification Program. This Admin II Operations position performs detailed reviews of enrollee-submitted documentation supporting",
     "source": "Adzuna"
@@ -8300,6 +9540,16 @@
     "source": "Adzuna"
   },
   {
+    "id": "6002575547",
+    "title": "Admin II Operations (Remote near McAllen, TX)",
+    "company": "Maximus",
+    "location": "Jackson, Hinds County",
+    "url": "https://www.adzuna.com/land/ad/6002575547?se=ZI86Zc_58RGgv71SbF_6Zw&utm_medium=api&utm_source=f6273cbd&v=16A17C0A2593B711498CAAC7C8EEBD16E8F18A52",
+    "date_posted": "2026-12-13T08:23:15Z",
+    "description_snippet": "Maximus is seeking an Eligibility Verification Specialist to support the U.S. Office of Personnel Management's (OPM) FEHB Protection Act Compliance and Verification Program. This Admin II Operations position performs detailed reviews of enrollee-submitted documentation supporting",
+    "source": "Adzuna"
+  },
+  {
     "id": "6002574682",
     "title": "Admin II Operations (Remote near McAllen, TX)",
     "company": "Maximus",
@@ -8310,11 +9560,31 @@
     "source": "Adzuna"
   },
   {
+    "id": "6002574682",
+    "title": "Admin II Operations (Remote near McAllen, TX)",
+    "company": "Maximus",
+    "location": "La Cienga, Santa Fe County",
+    "url": "https://www.adzuna.com/land/ad/6002574682?se=ZI86Zc_58RGgv71SbF_6Zw&utm_medium=api&utm_source=f6273cbd&v=7E72265E559D6BED7CA8D1141B0B9256E8F0E8C7",
+    "date_posted": "2026-12-13T08:23:01Z",
+    "description_snippet": "Maximus is seeking an Eligibility Verification Specialist to support the U.S. Office of Personnel Management's (OPM) FEHB Protection Act Compliance and Verification Program. This Admin II Operations position performs detailed reviews of enrollee-submitted documentation supporting",
+    "source": "Adzuna"
+  },
+  {
     "id": "6002574492",
     "title": "Admin II Operations (Remote near McAllen, TX)",
     "company": "Maximus",
     "location": "Carson Mall, Carson City",
     "url": "https://www.adzuna.com/land/ad/6002574492?se=pEhJvTX38RG8h5PdjmeZVQ&utm_medium=api&utm_source=f6273cbd&v=726F1303071DA984045CBB5A40807C7A16ABDFB9",
+    "date_posted": "2026-12-13T08:22:57Z",
+    "description_snippet": "Maximus is seeking an Eligibility Verification Specialist to support the U.S. Office of Personnel Management's (OPM) FEHB Protection Act Compliance and Verification Program. This Admin II Operations position performs detailed reviews of enrollee-submitted documentation supporting",
+    "source": "Adzuna"
+  },
+  {
+    "id": "6002574492",
+    "title": "Admin II Operations (Remote near McAllen, TX)",
+    "company": "Maximus",
+    "location": "Carson Mall, Carson City",
+    "url": "https://www.adzuna.com/land/ad/6002574492?se=ZI86Zc_58RGgv71SbF_6Zw&utm_medium=api&utm_source=f6273cbd&v=726F1303071DA984045CBB5A40807C7A16ABDFB9",
     "date_posted": "2026-12-13T08:22:57Z",
     "description_snippet": "Maximus is seeking an Eligibility Verification Specialist to support the U.S. Office of Personnel Management's (OPM) FEHB Protection Act Compliance and Verification Program. This Admin II Operations position performs detailed reviews of enrollee-submitted documentation supporting",
     "source": "Adzuna"
@@ -11470,6 +12740,16 @@
     "source": "Adzuna"
   },
   {
+    "id": "6001243698",
+    "title": "Entry Level Business Systems Administrator - Hybrid/Remote",
+    "company": "Intralox",
+    "location": "Harmans, Anne Arundel County",
+    "url": "https://www.adzuna.com/land/ad/6001243698?se=jkuUZs_58RGebu80NCc2_w&utm_medium=api&utm_source=f6273cbd&v=2901CEA14CB6AF5A1E614CDE10CF4263D3B0D8BE",
+    "date_posted": "2026-12-12T08:20:29Z",
+    "description_snippet": "Entry Level Business Systems Administrator - Hybrid/Remote Apply now (https://jobs.laitram.com/en\\_US/JobsLaitram/ApplicationMethods?jobId=8697) Location US - Remote Job Category Information Technology Division Laitram Machinery Job Description (General Summary) Laitram Machinery",
+    "source": "Adzuna"
+  },
+  {
     "id": "6001243548",
     "title": "Database Engineer (Remote)",
     "company": "GovCIO",
@@ -11705,6 +12985,16 @@
     "company": "Aston Carter",
     "location": "Glendale, Denver",
     "url": "https://www.adzuna.com/land/ad/6001216879?se=rI8sHqr58RGwRLJs7vw8Iw&utm_medium=api&utm_source=f6273cbd&v=70974152641E15CC44A04E1A9FCB3B643C690AB8",
+    "date_posted": "2026-12-12T08:14:35Z",
+    "description_snippet": "Job Title: Senior Accounts Receivable AnalystJob Description The Senior Accounts Receivable Analyst manages and analyzes customer accounts receivable activity to support timely cash collection, accurate account balances, and effective resolution of customer issues. This role perf",
+    "source": "Adzuna"
+  },
+  {
+    "id": "6001216879",
+    "title": "Accounts Receivable Analyst",
+    "company": "Aston Carter",
+    "location": "Glendale, Denver",
+    "url": "https://www.adzuna.com/land/ad/6001216879?se=EGMIbc_58RG_2vU68u3g_w&utm_medium=api&utm_source=f6273cbd&v=70974152641E15CC44A04E1A9FCB3B643C690AB8",
     "date_posted": "2026-12-12T08:14:35Z",
     "description_snippet": "Job Title: Senior Accounts Receivable AnalystJob Description The Senior Accounts Receivable Analyst manages and analyzes customer accounts receivable activity to support timely cash collection, accurate account balances, and effective resolution of customer issues. This role perf",
     "source": "Adzuna"
@@ -12850,6 +14140,16 @@
     "source": "Adzuna"
   },
   {
+    "id": "6000037614",
+    "title": "APD/Budget Analyst",
+    "company": "Innosoul inc",
+    "location": "US",
+    "url": "https://www.adzuna.com/land/ad/6000037614?se=3sE7bM_58RGibrMDDdm1XQ&utm_medium=api&utm_source=f6273cbd&v=E9E5B555E6F672757ED01EBEDA78DFFFED76A347",
+    "date_posted": "2026-12-11T13:40:58Z",
+    "description_snippet": "Job ID: NC-810939 Remote Govt APD/Budget Analyst with Financial reporting, grants, Contracts, MS Project, and MMIS/healthcare experience Location: Raleigh, NC (NCDHHS-HB) Duration: 12 Months Skills: Experience in budget analysis, accounting, or financial reporting, preferably in",
+    "source": "Adzuna"
+  },
+  {
     "id": "6000037487",
     "title": "FOIA Analyst",
     "company": "Innoppl, Inc",
@@ -13440,6 +14740,16 @@
     "source": "Adzuna"
   },
   {
+    "id": "5999729278",
+    "title": "Remote Business Analyst / Administrator",
+    "company": "Insight Global",
+    "location": "Talcott Village, Hartford County",
+    "url": "https://www.adzuna.com/land/ad/5999729278?se=jkuUZs_58RGebu80NCc2_w&utm_medium=api&utm_source=f6273cbd&v=BAEE856F1CD250249CD321B85502B03FD7429CCC",
+    "date_posted": "2026-12-11T08:20:07Z",
+    "description_snippet": "Job Description Insight Global is seeking a remote Business Analyst/Admin to join a large healthcare client. This person will be responsible for supporting employees who use an enterprise software system while also acting as a Business Analyst. On a daily basis, they will trouble",
+    "source": "Adzuna"
+  },
+  {
     "id": "5999728996",
     "title": "Principal, Strategic Initiatives & Executive Operations",
     "company": "Humana",
@@ -13585,6 +14895,16 @@
     "company": "HD Supply",
     "location": "Santee, San Diego County",
     "url": "https://www.adzuna.com/land/ad/5999691167?se=_KFTHKr58RGe849CeCczOA&utm_medium=api&utm_source=f6273cbd&v=0558EBE7210632722A32E74299065CCC7A65D6DF",
+    "date_posted": "2026-12-11T08:02:17Z",
+    "description_snippet": "Job Summary Responsible for responding to online order and service activities for e-Business customers. Assist customers with product selection, answer basic questions, and may suggest various product options that are available. Document customer problems and input tickets for re",
+    "source": "Adzuna"
+  },
+  {
+    "id": "5999691167",
+    "title": "E-Business Customer Care Associate (Non-Remote)",
+    "company": "HD Supply",
+    "location": "Santee, San Diego County",
+    "url": "https://www.adzuna.com/land/ad/5999691167?se=IsBzas_58RGnyNp6in2TQg&utm_medium=api&utm_source=f6273cbd&v=0558EBE7210632722A32E74299065CCC7A65D6DF",
     "date_posted": "2026-12-11T08:02:17Z",
     "description_snippet": "Job Summary Responsible for responding to online order and service activities for e-Business customers. Assist customers with product selection, answer basic questions, and may suggest various product options that are available. Document customer problems and input tickets for re",
     "source": "Adzuna"
@@ -15150,6 +16470,16 @@
     "source": "Adzuna"
   },
   {
+    "id": "5998548332",
+    "title": "KYC Analyst",
+    "company": "System One",
+    "location": "US",
+    "url": "https://www.adzuna.com/land/ad/5998548332?se=3sE7bM_58RGibrMDDdm1XQ&utm_medium=api&utm_source=f6273cbd&v=1C00AF0D0545BA81F1A5CAFE35AFFB79B9B8E789",
+    "date_posted": "2026-12-10T17:40:33Z",
+    "description_snippet": "Job Title: KYC Analyst Type: Contract Model: Remote Pay: 40.00/hr W2 Responsibilities Perform Customer Due Diligence (CDD), Simplified Due Diligence (SDD), and business onboarding reviews in accordance with the organization's policies and regulatory requirements. Analyze member a",
+    "source": "Adzuna"
+  },
+  {
     "id": "5998545188",
     "title": "Financial Analyst",
     "company": "EXPRESSBILLPAY LLC",
@@ -15235,6 +16565,16 @@
     "company": "Apex Systems",
     "location": "Home, Pierce County",
     "url": "https://www.adzuna.com/land/ad/5998542788?se=_KFTHKr58RGe849CeCczOA&utm_medium=api&utm_source=f6273cbd&v=AC9FE10A92080A4A31490222FAA53BCFFCBE9A61",
+    "date_posted": "2026-12-10T17:37:08Z",
+    "description_snippet": "Job: 3061784 Job Description: Location: 100% Remote Job Summary The Project Associate III will provide day-to-day operational leadership and oversight of Project Associate I resources supporting the Foreign Pole Transfer (FPT) program. This role is responsible for coordinating da",
+    "source": "Adzuna"
+  },
+  {
+    "id": "5998542788",
+    "title": "Project Associate III",
+    "company": "Apex Systems",
+    "location": "Home, Pierce County",
+    "url": "https://www.adzuna.com/land/ad/5998542788?se=IsBzas_58RGnyNp6in2TQg&utm_medium=api&utm_source=f6273cbd&v=AC9FE10A92080A4A31490222FAA53BCFFCBE9A61",
     "date_posted": "2026-12-10T17:37:08Z",
     "description_snippet": "Job: 3061784 Job Description: Location: 100% Remote Job Summary The Project Associate III will provide day-to-day operational leadership and oversight of Project Associate I resources supporting the Foreign Pole Transfer (FPT) program. This role is responsible for coordinating da",
     "source": "Adzuna"
@@ -18020,6 +19360,16 @@
     "source": "Adzuna"
   },
   {
+    "id": "5996995443",
+    "title": "Project Management Office Analyst",
+    "company": "Orchard",
+    "location": "Crystal, Arlington County",
+    "url": "https://www.adzuna.com/land/ad/5996995443?se=JH3iZM_58RGJoN_Hs_XFPg&utm_medium=api&utm_source=f6273cbd&v=214B22A4394ED6FF6AA52B44609F7CF49E8F4367",
+    "date_posted": "2026-12-10T00:31:26Z",
+    "description_snippet": "Project Management Office (PMO) Analyst Remote within the Metro DC Area (some visits to the Pentagon) Must be a U.S. Citizen with an active or interim Secret Clearance @Orchard LLC is looking to identify a detail-oriented, organized, and proactive PMO Analyst to support our clien",
+    "source": "Adzuna"
+  },
+  {
     "id": "5996977196",
     "title": "ROC Operator",
     "company": "Atlantica",
@@ -18565,6 +19915,16 @@
     "company": "CFS",
     "location": "Wayzata, Hennepin County",
     "url": "https://www.adzuna.com/land/ad/5996473303?se=5h3tHKr58RGwRLJs7vw8Iw&utm_medium=api&utm_source=f6273cbd&v=C92069B41782B001A725970E3ED455C8A1B864B3",
+    "date_posted": "2026-12-09T15:34:52Z",
+    "description_snippet": "Part-Time Accounting Clerk Location: Plymouth, MN Work Arrangement: Hybrid \u2013 1-2 days in office per week Employment Type: Part-Time, 25\u201330 Hours per Week Compensation: $22.00\u2013$27.00 per Hour, Depending on Qualifications (DOQ) Reports To: CFO Position Summary We are seeking a deta",
+    "source": "Adzuna"
+  },
+  {
+    "id": "5996473303",
+    "title": "Accounting Clerk",
+    "company": "CFS",
+    "location": "Wayzata, Hennepin County",
+    "url": "https://www.adzuna.com/land/ad/5996473303?se=rlA4a8_58RGebu80NCc2_w&utm_medium=api&utm_source=f6273cbd&v=C92069B41782B001A725970E3ED455C8A1B864B3",
     "date_posted": "2026-12-09T15:34:52Z",
     "description_snippet": "Part-Time Accounting Clerk Location: Plymouth, MN Work Arrangement: Hybrid \u2013 1-2 days in office per week Employment Type: Part-Time, 25\u201330 Hours per Week Compensation: $22.00\u2013$27.00 per Hour, Depending on Qualifications (DOQ) Reports To: CFO Position Summary We are seeking a deta",
     "source": "Adzuna"
@@ -33240,6 +34600,16 @@
     "source": "Adzuna"
   },
   {
+    "id": "5992390468",
+    "title": "Facility Coordinator",
+    "company": "Fortive Corporation",
+    "location": "Conestee, Greenville County",
+    "url": "https://www.adzuna.com/land/ad/5992390468?se=Mr8WY8_58RGgv71SbF_6Zw&utm_medium=api&utm_source=f6273cbd&v=896B1A11966E9EEFB3CE8D8B612D671BD692A0D9",
+    "date_posted": "2026-12-06T08:20:37Z",
+    "description_snippet": "ServiceChannel is the leading cloud-based service automation platform for facilities management. We offer a single platform to source, procure, manage and pay for repair and maintenance services from commercial contractors. ServiceChannel is well established, but even after almos",
+    "source": "Adzuna"
+  },
+  {
     "id": "5992390350",
     "title": "Clinical Help Desk Administrative Coordinator - Remote",
     "company": "Maximus",
@@ -36965,6 +38335,16 @@
     "company": "Bright Intelli LLC",
     "location": "US",
     "url": "https://www.adzuna.com/land/ad/5991307958?se=snixGKr58RGwRLJs7vw8Iw&utm_medium=api&utm_source=f6273cbd&v=9756ED77DFD530EED15F7541C321B09B78B9D37F",
+    "date_posted": "2026-12-05T11:22:29Z",
+    "description_snippet": "100% Remote Junior / Entry-Level Customer Service Technician to support users with technical issues and system-related questions. Prior experience using Salesforce CRM is required. This role is ideal for individuals beginning their careers in technical support who are patient, cl",
+    "source": "Adzuna"
+  },
+  {
+    "id": "5991307958",
+    "title": "REMOTE - Customer Service with Salesforce",
+    "company": "Bright Intelli LLC",
+    "location": "US",
+    "url": "https://www.adzuna.com/land/ad/5991307958?se=SpnlZc_58RGJoN_Hs_XFPg&utm_medium=api&utm_source=f6273cbd&v=9756ED77DFD530EED15F7541C321B09B78B9D37F",
     "date_posted": "2026-12-05T11:22:29Z",
     "description_snippet": "100% Remote Junior / Entry-Level Customer Service Technician to support users with technical issues and system-related questions. Prior experience using Salesforce CRM is required. This role is ideal for individuals beginning their careers in technical support who are patient, cl",
     "source": "Adzuna"
@@ -42005,6 +43385,16 @@
     "company": "BCforward",
     "location": "US",
     "url": "https://www.adzuna.com/land/ad/5989970127?se=5h3tHKr58RGwRLJs7vw8Iw&utm_medium=api&utm_source=f6273cbd&v=1A2448AE98C18E64CF65CA489908E6DD02278D2D",
+    "date_posted": "2026-12-04T15:15:04Z",
+    "description_snippet": "Job Title: Operations Coordinator II Location: Remote, USA Duration: Contract - 12 months Pay Range: $32/hr - $36/hr (W2) Job ID: 412649 About BCforward BCforward is a leading global IT consulting and workforce solutions firm providing services and support to Fortune 500 and gove",
+    "source": "Adzuna"
+  },
+  {
+    "id": "5989970127",
+    "title": "Operations Coordinator II",
+    "company": "BCforward",
+    "location": "US",
+    "url": "https://www.adzuna.com/land/ad/5989970127?se=rlA4a8_58RGebu80NCc2_w&utm_medium=api&utm_source=f6273cbd&v=1A2448AE98C18E64CF65CA489908E6DD02278D2D",
     "date_posted": "2026-12-04T15:15:04Z",
     "description_snippet": "Job Title: Operations Coordinator II Location: Remote, USA Duration: Contract - 12 months Pay Range: $32/hr - $36/hr (W2) Job ID: 412649 About BCforward BCforward is a leading global IT consulting and workforce solutions firm providing services and support to Fortune 500 and gove",
     "source": "Adzuna"
@@ -55470,6 +56860,16 @@
     "source": "Adzuna"
   },
   {
+    "id": "5982512741",
+    "title": "Appeals Specialist / Coordinator (Legal)",
+    "company": "Jobot",
+    "location": "Flatbush, Brooklyn",
+    "url": "https://www.adzuna.com/land/ad/5982512741?se=rlA4a8_58RGebu80NCc2_w&utm_medium=api&utm_source=f6273cbd&v=F7AD821FD19A6BF0AA3F2321AE501B0BF3FAD70E",
+    "date_posted": "2026-11-29T04:28:45Z",
+    "description_snippet": "Reputable, well established and growing Law Firm with tons of opportunity! We are currently seeking multiple Appeals Specialist or Coordinators. Direct Hire & Fully Remote This Jobot Job is hosted by: Ba Tran Are you a fit? Easy Apply now by clicking the \"Quick Apply\" button and",
+    "source": "Adzuna"
+  },
+  {
     "id": "5982512166",
     "title": "Appeals Specialist / Coordinator (Legal)",
     "company": "Jobot",
@@ -55595,6 +56995,16 @@
     "company": "Jobot",
     "location": "La Canada, Los Angeles County",
     "url": "https://www.adzuna.com/land/ad/5982512166?se=5h3tHKr58RGwRLJs7vw8Iw&utm_medium=api&utm_source=f6273cbd&v=A9CAF78B3F9F8BDAD31CEEBD51B79BCB1812BCA8",
+    "date_posted": "2026-11-29T04:28:35Z",
+    "description_snippet": "Reputable, well established and growing Law Firm with tons of opportunity! We are currently seeking multiple Appeals Specialist or Coordinators. Direct Hire & Fully Remote This Jobot Job is hosted by: Ba Tran Are you a fit? Easy Apply now by clicking the \"Quick Apply\" button and",
+    "source": "Adzuna"
+  },
+  {
+    "id": "5982512166",
+    "title": "Appeals Specialist / Coordinator (Legal)",
+    "company": "Jobot",
+    "location": "La Canada, Los Angeles County",
+    "url": "https://www.adzuna.com/land/ad/5982512166?se=rlA4a8_58RGebu80NCc2_w&utm_medium=api&utm_source=f6273cbd&v=A9CAF78B3F9F8BDAD31CEEBD51B79BCB1812BCA8",
     "date_posted": "2026-11-29T04:28:35Z",
     "description_snippet": "Reputable, well established and growing Law Firm with tons of opportunity! We are currently seeking multiple Appeals Specialist or Coordinators. Direct Hire & Fully Remote This Jobot Job is hosted by: Ba Tran Are you a fit? Easy Apply now by clicking the \"Quick Apply\" button and",
     "source": "Adzuna"
@@ -55735,6 +57145,16 @@
     "company": "Jobot",
     "location": "Virginia Gardens, Miami-Dade County",
     "url": "https://www.adzuna.com/land/ad/5982511695?se=5h3tHKr58RGwRLJs7vw8Iw&utm_medium=api&utm_source=f6273cbd&v=40BF01A7597D66BCC9CEBB865E76B89975A80E7C",
+    "date_posted": "2026-11-29T04:28:27Z",
+    "description_snippet": "Reputable, well established and growing Law Firm with tons of opportunity! We are currently seeking multiple Appeals Specialist or Coordinators. Direct Hire & Fully Remote This Jobot Job is hosted by: Ba Tran Are you a fit? Easy Apply now by clicking the \"Quick Apply\" button and",
+    "source": "Adzuna"
+  },
+  {
+    "id": "5982511695",
+    "title": "Appeals Specialist / Coordinator (Legal)",
+    "company": "Jobot",
+    "location": "Virginia Gardens, Miami-Dade County",
+    "url": "https://www.adzuna.com/land/ad/5982511695?se=rlA4a8_58RGebu80NCc2_w&utm_medium=api&utm_source=f6273cbd&v=40BF01A7597D66BCC9CEBB865E76B89975A80E7C",
     "date_posted": "2026-11-29T04:28:27Z",
     "description_snippet": "Reputable, well established and growing Law Firm with tons of opportunity! We are currently seeking multiple Appeals Specialist or Coordinators. Direct Hire & Fully Remote This Jobot Job is hosted by: Ba Tran Are you a fit? Easy Apply now by clicking the \"Quick Apply\" button and",
     "source": "Adzuna"
@@ -55925,6 +57345,16 @@
     "company": "Jobot",
     "location": "K-Town, Chicago",
     "url": "https://www.adzuna.com/land/ad/5982511230?se=5h3tHKr58RGwRLJs7vw8Iw&utm_medium=api&utm_source=f6273cbd&v=71C2E1328A09E94DAD84B018FA6C0424B2C5E9C1",
+    "date_posted": "2026-11-29T04:28:20Z",
+    "description_snippet": "Reputable, well established and growing Law Firm with tons of opportunity! We are currently seeking multiple Appeals Specialist or Coordinators. Direct Hire & Fully Remote This Jobot Job is hosted by: Ba Tran Are you a fit? Easy Apply now by clicking the \"Quick Apply\" button and",
+    "source": "Adzuna"
+  },
+  {
+    "id": "5982511230",
+    "title": "Appeals Specialist / Coordinator (Legal)",
+    "company": "Jobot",
+    "location": "K-Town, Chicago",
+    "url": "https://www.adzuna.com/land/ad/5982511230?se=rlA4a8_58RGebu80NCc2_w&utm_medium=api&utm_source=f6273cbd&v=71C2E1328A09E94DAD84B018FA6C0424B2C5E9C1",
     "date_posted": "2026-11-29T04:28:20Z",
     "description_snippet": "Reputable, well established and growing Law Firm with tons of opportunity! We are currently seeking multiple Appeals Specialist or Coordinators. Direct Hire & Fully Remote This Jobot Job is hosted by: Ba Tran Are you a fit? Easy Apply now by clicking the \"Quick Apply\" button and",
     "source": "Adzuna"
@@ -68865,6 +70295,16 @@
     "company": "Ryder System",
     "location": "Atlanta, Fulton County",
     "url": "https://www.adzuna.com/land/ad/5978392552?se=5h3tHKr58RGwRLJs7vw8Iw&utm_medium=api&utm_source=f6273cbd&v=234F6B471F1744FDD6702D619DF4EF74458DACA8",
+    "date_posted": "2026-11-25T08:32:53Z",
+    "description_snippet": "_Job Seekers can review the Job Applicant Privacy Policy by clicking here (http://ryder.com/job-applicant-privacy-policy) ._ Job Description : Summary The Billing Coordinator III is responsible for: Becoming familiar with the organization's systems and making recommendations to m",
+    "source": "Adzuna"
+  },
+  {
+    "id": "5978392552",
+    "title": "Contractual Billing Coordinator - REMOTE",
+    "company": "Ryder System",
+    "location": "Atlanta, Fulton County",
+    "url": "https://www.adzuna.com/land/ad/5978392552?se=rlA4a8_58RGebu80NCc2_w&utm_medium=api&utm_source=f6273cbd&v=234F6B471F1744FDD6702D619DF4EF74458DACA8",
     "date_posted": "2026-11-25T08:32:53Z",
     "description_snippet": "_Job Seekers can review the Job Applicant Privacy Policy by clicking here (http://ryder.com/job-applicant-privacy-policy) ._ Job Description : Summary The Billing Coordinator III is responsible for: Becoming familiar with the organization's systems and making recommendations to m",
     "source": "Adzuna"
@@ -88980,6 +90420,16 @@
     "source": "Adzuna"
   },
   {
+    "id": "5974148532",
+    "title": "Default Invoice Coordinator I",
+    "company": "Carrington",
+    "location": "Frankfort, Franklin County",
+    "url": "https://www.adzuna.com/land/ad/5974148532?se=rlA4a8_58RGebu80NCc2_w&utm_medium=api&utm_source=f6273cbd&v=CBCD812C823C68D614C9D563335B9DA3B66639B5",
+    "date_posted": "2026-11-21T09:16:00Z",
+    "description_snippet": "Come join our amazing team and work a from home The Default Invoice Coordinator is responsible for reviewing vendor invoices for approval and ensuring that all invoices are assessed within the applicable agency and/or company agreed upon allowable amounts. Perform various reconci",
+    "source": "Adzuna"
+  },
+  {
     "id": "5974147273",
     "title": "Logistics Technical Trainer",
     "company": "Microsoft",
@@ -89725,6 +91175,16 @@
     "company": "Carrington",
     "location": "Ny State Campus, Albany County",
     "url": "https://www.adzuna.com/land/ad/5974122521?se=5h3tHKr58RGwRLJs7vw8Iw&utm_medium=api&utm_source=f6273cbd&v=028CC574D5015315CC4572ECB57073AD3D7C613C",
+    "date_posted": "2026-11-21T08:27:00Z",
+    "description_snippet": "Come join our amazing team and work a from home The Default Invoice Coordinator is responsible for reviewing vendor invoices for approval and ensuring that all invoices are assessed within the applicable agency and/or company agreed upon allowable amounts. Perform various reconci",
+    "source": "Adzuna"
+  },
+  {
+    "id": "5974122521",
+    "title": "Default Invoice Coordinator I",
+    "company": "Carrington",
+    "location": "Ny State Campus, Albany County",
+    "url": "https://www.adzuna.com/land/ad/5974122521?se=rlA4a8_58RGebu80NCc2_w&utm_medium=api&utm_source=f6273cbd&v=028CC574D5015315CC4572ECB57073AD3D7C613C",
     "date_posted": "2026-11-21T08:27:00Z",
     "description_snippet": "Come join our amazing team and work a from home The Default Invoice Coordinator is responsible for reviewing vendor invoices for approval and ensuring that all invoices are assessed within the applicable agency and/or company agreed upon allowable amounts. Perform various reconci",
     "source": "Adzuna"
@@ -91130,6 +92590,16 @@
     "source": "Adzuna"
   },
   {
+    "id": "5974105149",
+    "title": "Default Invoice Coordinator I",
+    "company": "Carrington",
+    "location": "Tumwater, Thurston County",
+    "url": "https://www.adzuna.com/land/ad/5974105149?se=rlA4a8_58RGebu80NCc2_w&utm_medium=api&utm_source=f6273cbd&v=4642515085BACD3E9F7CC2739962451D3F11A707",
+    "date_posted": "2026-11-21T08:17:39Z",
+    "description_snippet": "Come join our amazing team and work a from home The Default Invoice Coordinator is responsible for reviewing vendor invoices for approval and ensuring that all invoices are assessed within the applicable agency and/or company agreed upon allowable amounts. Perform various reconci",
+    "source": "Adzuna"
+  },
+  {
     "id": "5974103252",
     "title": "Business Analyst- REMOTE",
     "company": "Prime Therapeutics",
@@ -91705,6 +93175,26 @@
     "company": "Carrington",
     "location": "Grandview Heights, Franklin County",
     "url": "https://www.adzuna.com/land/ad/5974101779?se=5h3tHKr58RGwRLJs7vw8Iw&utm_medium=api&utm_source=f6273cbd&v=2C4942F06E93D278CD81273A59AF0041AE1B4E2A",
+    "date_posted": "2026-11-21T08:16:25Z",
+    "description_snippet": "Come join our amazing team and work a from home The Default Invoice Coordinator is responsible for reviewing vendor invoices for approval and ensuring that all invoices are assessed within the applicable agency and/or company agreed upon allowable amounts. Perform various reconci",
+    "source": "Adzuna"
+  },
+  {
+    "id": "5974101743",
+    "title": "Default Invoice Coordinator I",
+    "company": "Carrington",
+    "location": "Five Points, Wake County",
+    "url": "https://www.adzuna.com/land/ad/5974101743?se=rlA4a8_58RGebu80NCc2_w&utm_medium=api&utm_source=f6273cbd&v=B99015C884628F8E4EBF01B0F8239E24DFAB347F",
+    "date_posted": "2026-11-21T08:16:25Z",
+    "description_snippet": "Come join our amazing team and work a from home The Default Invoice Coordinator is responsible for reviewing vendor invoices for approval and ensuring that all invoices are assessed within the applicable agency and/or company agreed upon allowable amounts. Perform various reconci",
+    "source": "Adzuna"
+  },
+  {
+    "id": "5974101779",
+    "title": "Default Invoice Coordinator I",
+    "company": "Carrington",
+    "location": "Grandview Heights, Franklin County",
+    "url": "https://www.adzuna.com/land/ad/5974101779?se=rlA4a8_58RGebu80NCc2_w&utm_medium=api&utm_source=f6273cbd&v=2C4942F06E93D278CD81273A59AF0041AE1B4E2A",
     "date_posted": "2026-11-21T08:16:25Z",
     "description_snippet": "Come join our amazing team and work a from home The Default Invoice Coordinator is responsible for reviewing vendor invoices for approval and ensuring that all invoices are assessed within the applicable agency and/or company agreed upon allowable amounts. Perform various reconci",
     "source": "Adzuna"
@@ -114947,466 +116437,6 @@
     "url": "https://www.adzuna.com/details/5968896364?utm_medium=api&utm_source=f6273cbd",
     "date_posted": "2026-11-17T05:29:33Z",
     "description_snippet": "Revenue Cycle Operations Analyst Location: Anaheim, CA, United States Date Posted: Nov 14, 2026 Share: SAVE JOB SAVED Description Job Title: Revenue Cycle Operations Analyst Location: California (Remote/Hybrid) Must live in CA in proximity of Locations being served. Employment Ty",
-    "source": "Adzuna"
-  },
-  {
-    "id": "5968858620",
-    "title": "Threat Intelligence Analyst",
-    "company": "Cognyte",
-    "location": "US",
-    "url": "https://www.adzuna.com/details/5968858620?utm_medium=api&utm_source=f6273cbd",
-    "date_posted": "2026-11-17T03:50:42Z",
-    "description_snippet": "Curious about what it\u2019s like to work at Cognyte? At Cognyte, you\u2019ll collaborate with expert colleagues around the globe to solve problems most people will never even know exist! You\u2019ll be part of building unique solutions shaped by real investigative methodologies, enabling our c",
-    "source": "Adzuna"
-  },
-  {
-    "id": "5968822233",
-    "title": "Enterprise AI Architecture Consultant",
-    "company": "Accenture",
-    "location": "San Francisco, California",
-    "url": "https://www.adzuna.com/details/5968822233?utm_medium=api&utm_source=f6273cbd",
-    "date_posted": "2026-11-17T02:59:34Z",
-    "description_snippet": "Who we are: Accenture Song Service helps leading brands turn customer interactions into an engine for growth, moving service beyond a cost center to something that builds trust, loyalty, and share of wallet. Our Service practice works end to end: we shape the vision and strategy",
-    "source": "Adzuna"
-  },
-  {
-    "id": "5968814057",
-    "title": "Virtual Assistant-Full time",
-    "company": "DLN Consulting Group",
-    "location": "Manchester, Hillsborough County",
-    "url": "https://www.adzuna.com/details/5968814057?utm_medium=api&utm_source=f6273cbd",
-    "date_posted": "2026-11-17T02:52:09Z",
-    "description_snippet": "Virtual Assistant DLN Consulting Group \u00b7 About DLN Consulting Group DLN Consulting Group is a healthcare operations, technology, data, and workforce solutions firm founded in 2011. We work with organizations across the country to deliver strategic consulting, operational support,",
-    "source": "Adzuna"
-  },
-  {
-    "id": "5968814061",
-    "title": "Virtual Assistant-Full time",
-    "company": "DLN Consulting Group",
-    "location": "Newark, Essex County",
-    "url": "https://www.adzuna.com/details/5968814061?utm_medium=api&utm_source=f6273cbd",
-    "date_posted": "2026-11-17T02:52:09Z",
-    "description_snippet": "Virtual Assistant DLN Consulting Group \u00b7 About DLN Consulting Group DLN Consulting Group is a healthcare operations, technology, data, and workforce solutions firm founded in 2011. We work with organizations across the country to deliver strategic consulting, operational support,",
-    "source": "Adzuna"
-  },
-  {
-    "id": "5968814067",
-    "title": "Administrative Assistant-full time",
-    "company": "DLN Consulting Group",
-    "location": "Wake Island, Honolulu",
-    "url": "https://www.adzuna.com/details/5968814067?utm_medium=api&utm_source=f6273cbd",
-    "date_posted": "2026-11-17T02:52:09Z",
-    "description_snippet": "Administrative Assistant DLN Consulting Group \u00b7 Austin, TX \u00b7 Remote/Hybrid \u00b7 Full-Time About DLN Consulting Group DLN Consulting Group is a healthcare operations, technology, data, and workforce solutions firm founded in 2011. We deliver strategic consulting services that empower",
-    "source": "Adzuna"
-  },
-  {
-    "id": "5968814062",
-    "title": "Administrative Assistant-full time",
-    "company": "DLN Consulting Group",
-    "location": "Bridgeport, Fairfield County",
-    "url": "https://www.adzuna.com/details/5968814062?utm_medium=api&utm_source=f6273cbd",
-    "date_posted": "2026-11-17T02:52:09Z",
-    "description_snippet": "Administrative Assistant DLN Consulting Group \u00b7 Austin, TX \u00b7 Remote/Hybrid \u00b7 Full-Time About DLN Consulting Group DLN Consulting Group is a healthcare operations, technology, data, and workforce solutions firm founded in 2011. We deliver strategic consulting services that empower",
-    "source": "Adzuna"
-  },
-  {
-    "id": "5968814077",
-    "title": "Virtual Assistant-Full time",
-    "company": "DLN Consulting Group",
-    "location": "Charlotte, Mecklenburg County",
-    "url": "https://www.adzuna.com/details/5968814077?utm_medium=api&utm_source=f6273cbd",
-    "date_posted": "2026-11-17T02:52:09Z",
-    "description_snippet": "Virtual Assistant DLN Consulting Group \u00b7 About DLN Consulting Group DLN Consulting Group is a healthcare operations, technology, data, and workforce solutions firm founded in 2011. We work with organizations across the country to deliver strategic consulting, operational support,",
-    "source": "Adzuna"
-  },
-  {
-    "id": "5968814066",
-    "title": "Administrative Assistant-full time",
-    "company": "DLN Consulting Group",
-    "location": "Atlanta, Fulton County",
-    "url": "https://www.adzuna.com/details/5968814066?utm_medium=api&utm_source=f6273cbd",
-    "date_posted": "2026-11-17T02:52:09Z",
-    "description_snippet": "Administrative Assistant DLN Consulting Group \u00b7 Austin, TX \u00b7 Remote/Hybrid \u00b7 Full-Time About DLN Consulting Group DLN Consulting Group is a healthcare operations, technology, data, and workforce solutions firm founded in 2011. We deliver strategic consulting services that empower",
-    "source": "Adzuna"
-  },
-  {
-    "id": "5968814068",
-    "title": "Administrative Assistant-full time",
-    "company": "DLN Consulting Group",
-    "location": "Boise, Ada County",
-    "url": "https://www.adzuna.com/details/5968814068?utm_medium=api&utm_source=f6273cbd",
-    "date_posted": "2026-11-17T02:52:09Z",
-    "description_snippet": "Administrative Assistant DLN Consulting Group \u00b7 Austin, TX \u00b7 Remote/Hybrid \u00b7 Full-Time About DLN Consulting Group DLN Consulting Group is a healthcare operations, technology, data, and workforce solutions firm founded in 2011. We deliver strategic consulting services that empower",
-    "source": "Adzuna"
-  },
-  {
-    "id": "5968814058",
-    "title": "Virtual Assistant-Full time",
-    "company": "DLN Consulting Group",
-    "location": "Church Street, Manhattan",
-    "url": "https://www.adzuna.com/details/5968814058?utm_medium=api&utm_source=f6273cbd",
-    "date_posted": "2026-11-17T02:52:09Z",
-    "description_snippet": "Virtual Assistant DLN Consulting Group \u00b7 About DLN Consulting Group DLN Consulting Group is a healthcare operations, technology, data, and workforce solutions firm founded in 2011. We work with organizations across the country to deliver strategic consulting, operational support,",
-    "source": "Adzuna"
-  },
-  {
-    "id": "5968814065",
-    "title": "Administrative Assistant-full time",
-    "company": "DLN Consulting Group",
-    "location": "Jacksonville, Duval County",
-    "url": "https://www.adzuna.com/details/5968814065?utm_medium=api&utm_source=f6273cbd",
-    "date_posted": "2026-11-17T02:52:09Z",
-    "description_snippet": "Administrative Assistant DLN Consulting Group \u00b7 Austin, TX \u00b7 Remote/Hybrid \u00b7 Full-Time About DLN Consulting Group DLN Consulting Group is a healthcare operations, technology, data, and workforce solutions firm founded in 2011. We deliver strategic consulting services that empower",
-    "source": "Adzuna"
-  },
-  {
-    "id": "5968814064",
-    "title": "Virtual Assistant-Full time",
-    "company": "DLN Consulting Group",
-    "location": "Albuquerque, Bernalillo County",
-    "url": "https://www.adzuna.com/details/5968814064?utm_medium=api&utm_source=f6273cbd",
-    "date_posted": "2026-11-17T02:52:09Z",
-    "description_snippet": "Virtual Assistant DLN Consulting Group \u00b7 About DLN Consulting Group DLN Consulting Group is a healthcare operations, technology, data, and workforce solutions firm founded in 2011. We work with organizations across the country to deliver strategic consulting, operational support,",
-    "source": "Adzuna"
-  },
-  {
-    "id": "5968814063",
-    "title": "Administrative Assistant-full time",
-    "company": "DLN Consulting Group",
-    "location": "Wilmington, New Castle County",
-    "url": "https://www.adzuna.com/details/5968814063?utm_medium=api&utm_source=f6273cbd",
-    "date_posted": "2026-11-17T02:52:09Z",
-    "description_snippet": "Administrative Assistant DLN Consulting Group \u00b7 Austin, TX \u00b7 Remote/Hybrid \u00b7 Full-Time About DLN Consulting Group DLN Consulting Group is a healthcare operations, technology, data, and workforce solutions firm founded in 2011. We deliver strategic consulting services that empower",
-    "source": "Adzuna"
-  },
-  {
-    "id": "5968814054",
-    "title": "Virtual Assistant-Full time",
-    "company": "DLN Consulting Group",
-    "location": "College Park, Clark County",
-    "url": "https://www.adzuna.com/details/5968814054?utm_medium=api&utm_source=f6273cbd",
-    "date_posted": "2026-11-17T02:52:09Z",
-    "description_snippet": "Virtual Assistant DLN Consulting Group \u00b7 About DLN Consulting Group DLN Consulting Group is a healthcare operations, technology, data, and workforce solutions firm founded in 2011. We work with organizations across the country to deliver strategic consulting, operational support,",
-    "source": "Adzuna"
-  },
-  {
-    "id": "5968807096",
-    "title": "Administrative Assistant",
-    "company": "DLN Consult",
-    "location": "Boise, Ada County",
-    "url": "https://www.adzuna.com/details/5968807096?utm_medium=api&utm_source=f6273cbd",
-    "date_posted": "2026-11-17T02:41:01Z",
-    "description_snippet": "Administrative Assistant DLN Consulting Group \u00b7 About DLN Consulting Group DLN Consulting Group is a healthcare operations, technology, data, and workforce solutions firm founded in 2011. We deliver strategic consulting services that empower organizations to operate smarter, grow",
-    "source": "Adzuna"
-  },
-  {
-    "id": "5968749958",
-    "title": "Business Analyst (Remote) with Security Clearance",
-    "company": "Koniag Government Services",
-    "location": "Chantilly, Fairfax County",
-    "url": "https://www.adzuna.com/land/ad/5968749958?se=PHozKJri8RG6ZPLp0AWy5Q&utm_medium=api&utm_source=f6273cbd&v=E01568BD967E13F75AC44DAED0408FAC41281528",
-    "date_posted": "2026-11-17T02:04:08Z",
-    "description_snippet": "Applications for this position will be accepted through 12/31/26. This position supports a contract that has not yet been awarded to the Company, and the application deadline and start date depend on the status of that contract. If the contract is not awarded, or if the customer",
-    "source": "Adzuna"
-  },
-  {
-    "id": "5968749958",
-    "title": "Business Analyst (Remote) with Security Clearance",
-    "company": "Koniag Government Services",
-    "location": "Chantilly, Fairfax County",
-    "url": "https://www.adzuna.com/land/ad/5968749958?se=Fjh2seXi8RGmeZIKnoNrKQ&utm_medium=api&utm_source=f6273cbd&v=E01568BD967E13F75AC44DAED0408FAC41281528",
-    "date_posted": "2026-11-17T02:04:08Z",
-    "description_snippet": "Applications for this position will be accepted through 12/31/26. This position supports a contract that has not yet been awarded to the Company, and the application deadline and start date depend on the status of that contract. If the contract is not awarded, or if the customer",
-    "source": "Adzuna"
-  },
-  {
-    "id": "5968749216",
-    "title": "Network Engineer with Security Clearance",
-    "company": "Honu Services",
-    "location": "Port Tobacco, Charles County",
-    "url": "https://www.adzuna.com/land/ad/5968749216?se=1sG6KJri8RG6ZPLp0AWy5Q&utm_medium=api&utm_source=f6273cbd&v=C534A6ACB675E62C08D26951CA60CDD962E95343",
-    "date_posted": "2026-11-17T02:03:57Z",
-    "description_snippet": "Overview Job Summary Galapagos Federal Systems LLC is seeking a highly qualified and motivated Network Engineer to support the Mission System Research and Development requirement at the Blossom Point Satellite Command and Tracking Facility (BPTF). In this critical role, the Netwo",
-    "source": "Adzuna"
-  },
-  {
-    "id": "5968749216",
-    "title": "Network Engineer with Security Clearance",
-    "company": "Honu Services",
-    "location": "Port Tobacco, Charles County",
-    "url": "https://www.adzuna.com/land/ad/5968749216?se=emYpsuXi8RG6ZPLp0AWy5Q&utm_medium=api&utm_source=f6273cbd&v=C534A6ACB675E62C08D26951CA60CDD962E95343",
-    "date_posted": "2026-11-17T02:03:57Z",
-    "description_snippet": "Overview Job Summary Galapagos Federal Systems LLC is seeking a highly qualified and motivated Network Engineer to support the Mission System Research and Development requirement at the Blossom Point Satellite Command and Tracking Facility (BPTF). In this critical role, the Netwo",
-    "source": "Adzuna"
-  },
-  {
-    "id": "5968733466",
-    "title": "Accounts Payable Coordinator",
-    "company": "Grainger Businesses",
-    "location": "Janesville, Rock County",
-    "url": "https://www.adzuna.com/details/5968733466?utm_medium=api&utm_source=f6273cbd",
-    "date_posted": "2026-11-17T01:56:08Z",
-    "description_snippet": "Work Location Type: Remote Req Number 336117 About Grainger W.W. Grainger, Inc. is a leading broad line distributor with operations primarily in North America and Japan. At Grainger, We Keep the World Working\u00ae by serving more than 4.6 million customers worldwide with maintenance,",
-    "source": "Adzuna"
-  },
-  {
-    "id": "5968668315",
-    "title": "FinOps Investment Recon Associate",
-    "company": "Fidelity",
-    "location": "Merrimack, Hillsborough County",
-    "url": "https://www.adzuna.com/details/5968668315?utm_medium=api&utm_source=f6273cbd",
-    "date_posted": "2026-11-17T01:06:50Z",
-    "description_snippet": "Fidelity will not provide immigration sponsorship for this position. Job Description: The Role The FinOps Associate completes daily vital activities to support Workplace Investing (WI) Defined Contribution (DC) product offerings. Working within both a dynamic team environment and",
-    "source": "Adzuna"
-  },
-  {
-    "id": "5968645707",
-    "title": "Digital Management Product Analyst",
-    "company": "Carhartt",
-    "location": "Dearborn, Wayne County",
-    "url": "https://www.adzuna.com/details/5968645707?utm_medium=api&utm_source=f6273cbd",
-    "date_posted": "2026-11-17T00:59:32Z",
-    "description_snippet": "Title: Digital Product Management Analyst Location: Remote / Dearborn, MI Job Summary The Digital Product Management Analyst is a business-facing product professional who partners with Product Owners, business stakeholders, technology teams, UX, analytics, and external partners t",
-    "source": "Adzuna"
-  },
-  {
-    "id": "5968635169",
-    "title": "iOS Software Engineer, Artificial Intelligence (AI) Required, Work From Home",
-    "company": "Parallel Partners",
-    "location": "Presidio, San Francisco",
-    "url": "https://www.adzuna.com/land/ad/5968635169?se=PHozKJri8RG6ZPLp0AWy5Q&utm_medium=api&utm_source=f6273cbd&v=009AD0A98A8A7BF7EC9CD2C86FFE1CCF3E194693",
-    "date_posted": "2026-11-17T00:26:42Z",
-    "description_snippet": "Job Description Job Description Job Description iOS Software Engineer, Artificial Intelligence (AI) Required, Work From Home We are looking for a talented iOS Software Engineer to build and evolve mobile applications that power insurance and financial products. You will also cont",
-    "source": "Adzuna"
-  },
-  {
-    "id": "5968627576",
-    "title": "Security Architect Consultant (Cloud Engineer)",
-    "company": "InterSources Inc.",
-    "location": "Pineridge, Lexington County",
-    "url": "https://www.adzuna.com/land/ad/5968627576?se=wF-iJ5ri8RGFj9ZV7xwfgA&utm_medium=api&utm_source=f6273cbd&v=60B4666356E32F0113043417C9D02FAB8D36FAF1",
-    "date_posted": "2026-11-17T00:23:48Z",
-    "description_snippet": "Job Description Job Description Job Title: Security Architect \u2013 Consultant (Cloud Engineer) ( 13017 ) Location: Columbia, SC 29210 Work Arrangement: Hybrid \u2013 first week onsite, followed by approximately 3 onsite days per month Contract Duration: 12 months Interview Process: One v",
-    "source": "Adzuna"
-  },
-  {
-    "id": "5968627576",
-    "title": "Security Architect Consultant (Cloud Engineer)",
-    "company": "InterSources Inc.",
-    "location": "Pineridge, Lexington County",
-    "url": "https://www.adzuna.com/land/ad/5968627576?se=EqzAsOXi8RG6ZPLp0AWy5Q&utm_medium=api&utm_source=f6273cbd&v=60B4666356E32F0113043417C9D02FAB8D36FAF1",
-    "date_posted": "2026-11-17T00:23:48Z",
-    "description_snippet": "Job Description Job Description Job Title: Security Architect \u2013 Consultant (Cloud Engineer) ( 13017 ) Location: Columbia, SC 29210 Work Arrangement: Hybrid \u2013 first week onsite, followed by approximately 3 onsite days per month Contract Duration: 12 months Interview Process: One v",
-    "source": "Adzuna"
-  },
-  {
-    "id": "5968626934",
-    "title": "Configuration Management Analyst",
-    "company": "eTeam Inc.",
-    "location": "Charlotte, Mecklenburg County",
-    "url": "https://www.adzuna.com/land/ad/5968626934?se=PHozKJri8RG6ZPLp0AWy5Q&utm_medium=api&utm_source=f6273cbd&v=BCF4266C4368823A6F0AECA710431EFDD823FA22",
-    "date_posted": "2026-11-17T00:23:41Z",
-    "description_snippet": "Job Description Job Description Job Title: Configuration Management Analyst 100% Remote Duration: 6 Months Contract Years of Experience: Mid (5-7 Years) Summary: Provides technical solutions across systems, applications, or infrastructure. Supports the implementation, operational",
-    "source": "Adzuna"
-  },
-  {
-    "id": "5968626343",
-    "title": "Dispatch Specialist (Remote)",
-    "company": "Proof",
-    "location": "Vinnings, Cobb County",
-    "url": "https://www.adzuna.com/land/ad/5968626343?se=ymxGJpri8RG6ZPLp0AWy5Q&utm_medium=api&utm_source=f6273cbd&v=D0DB598D74A9993916466F1C3948C2538246F539",
-    "date_posted": "2026-11-17T00:23:32Z",
-    "description_snippet": "Job Description Job Description Location: Remote - United States Level: Specialist I (entry-level \u2014 clear growth path to Specialist II and Senior) Reports to: Dispatch Manager About Proof Launched in 2018, Proof is a national platform for service of process supporting thousands o",
-    "source": "Adzuna"
-  },
-  {
-    "id": "5968626343",
-    "title": "Dispatch Specialist (Remote)",
-    "company": "Proof",
-    "location": "Vinnings, Cobb County",
-    "url": "https://www.adzuna.com/land/ad/5968626343?se=BpPOruXi8RGQyoQu81wFRQ&utm_medium=api&utm_source=f6273cbd&v=D0DB598D74A9993916466F1C3948C2538246F539",
-    "date_posted": "2026-11-17T00:23:32Z",
-    "description_snippet": "Job Description Job Description Location: Remote - United States Level: Specialist I (entry-level \u2014 clear growth path to Specialist II and Senior) Reports to: Dispatch Manager About Proof Launched in 2018, Proof is a national platform for service of process supporting thousands o",
-    "source": "Adzuna"
-  },
-  {
-    "id": "5968625827",
-    "title": "DAS Installation Technician",
-    "company": "EJO Ventures",
-    "location": "Jere Baxter, Davidson County",
-    "url": "https://www.adzuna.com/land/ad/5968625827?se=IoYfJ5ri8RGvetEb-95Ieg&utm_medium=api&utm_source=f6273cbd&v=285E24E6E79F7794813E79B574547108E94FB4A3",
-    "date_posted": "2026-11-17T00:23:26Z",
-    "description_snippet": "Job Description Job Description EJO Ventures is seeking 3\u20134 Temporary DAS (Distributed Antenna System) Installation Technicians to support a high-profile telecommunications deployment project at a major sports and entertainment facility in Nashville, TN. Technicians will be respo",
-    "source": "Adzuna"
-  },
-  {
-    "id": "5968625641",
-    "title": "Learning & Development Coordinator",
-    "company": "Kodiak",
-    "location": "Lancaster, Dallas",
-    "url": "https://www.adzuna.com/land/ad/5968625641?se=1sG6KJri8RG6ZPLp0AWy5Q&utm_medium=api&utm_source=f6273cbd&v=193944B8BF7927B045C239BFB6293D411BFE7257",
-    "date_posted": "2026-11-17T00:23:23Z",
-    "description_snippet": "Job Description Job Description Kodiak AI, Inc. (Nasdaq: KDK), founded in 2018, is a leader in Physical AI, developing driverless technology that powers machines that move. Its Kodiak Driver is a vehicle-agnostic autonomous driving system that combines AI-powered software with mo",
-    "source": "Adzuna"
-  },
-  {
-    "id": "5968618629",
-    "title": "Referral Coordinator",
-    "company": "CenterWell",
-    "location": "El Paso, El Paso County",
-    "url": "https://www.adzuna.com/details/5968618629?utm_medium=api&utm_source=f6273cbd",
-    "date_posted": "2026-11-17T00:04:56Z",
-    "description_snippet": "Become a part of our caring community The Referral and Scheduling Coordinator 1 schedules and pre-registers patients for exams and procedures with specialists and providers outside of the primary care physician's office. The Referral and Scheduling Coordinator 1 performs basic ad",
-    "source": "Adzuna"
-  },
-  {
-    "id": "5968612406",
-    "title": "Project Coordinator",
-    "company": "INSPYR Solutions",
-    "location": "Vienna, Fairfax County",
-    "url": "https://www.adzuna.com/land/ad/5968612406?se=wF-iJ5ri8RGFj9ZV7xwfgA&utm_medium=api&utm_source=f6273cbd&v=708A40C817C57AE0B443F3359E20C111547487BF",
-    "date_posted": "2026-11-16T23:58:55Z",
-    "description_snippet": "Title: Project Coordinator Location: Vienna, VA (REMOTE) Duration: Initial 6-month contract with possible extensions Compensation: $35/hour - $45/hour Work Requirements: , Holders or Authorized to Work in the U.S. Project Coordinator We are seeking a project management profession",
-    "source": "Adzuna"
-  },
-  {
-    "id": "5968612406",
-    "title": "Project Coordinator",
-    "company": "INSPYR Solutions",
-    "location": "Vienna, Fairfax County",
-    "url": "https://www.adzuna.com/land/ad/5968612406?se=EqzAsOXi8RG6ZPLp0AWy5Q&utm_medium=api&utm_source=f6273cbd&v=708A40C817C57AE0B443F3359E20C111547487BF",
-    "date_posted": "2026-11-16T23:58:55Z",
-    "description_snippet": "Title: Project Coordinator Location: Vienna, VA (REMOTE) Duration: Initial 6-month contract with possible extensions Compensation: $35/hour - $45/hour Work Requirements: , Holders or Authorized to Work in the U.S. Project Coordinator We are seeking a project management profession",
-    "source": "Adzuna"
-  },
-  {
-    "id": "5968612388",
-    "title": "SAP S/4HANA Business Delivery Lead",
-    "company": "FourthSquare",
-    "location": "US",
-    "url": "https://www.adzuna.com/land/ad/5968612388?se=PHozKJri8RG6ZPLp0AWy5Q&utm_medium=api&utm_source=f6273cbd&v=3127320DEDBD2A207F4D1F839C0968C39EEFF3A7",
-    "date_posted": "2026-11-16T23:58:44Z",
-    "description_snippet": "SAP S/4HANA Business Delivery Lead \u2013 Systems Analyst Remote Global Supply Chain SAP S/4HANA Business Delivery Lead to turn business requirements into reliable S/4HANA solutions across the Global Supply Chain. This service-oriented role is the bridge between business users and thi",
-    "source": "Adzuna"
-  },
-  {
-    "id": "5968612388",
-    "title": "SAP S/4HANA Business Delivery Lead",
-    "company": "FourthSquare",
-    "location": "US",
-    "url": "https://www.adzuna.com/land/ad/5968612388?se=Fjh2seXi8RGmeZIKnoNrKQ&utm_medium=api&utm_source=f6273cbd&v=3127320DEDBD2A207F4D1F839C0968C39EEFF3A7",
-    "date_posted": "2026-11-16T23:58:44Z",
-    "description_snippet": "SAP S/4HANA Business Delivery Lead \u2013 Systems Analyst Remote Global Supply Chain SAP S/4HANA Business Delivery Lead to turn business requirements into reliable S/4HANA solutions across the Global Supply Chain. This service-oriented role is the bridge between business users and thi",
-    "source": "Adzuna"
-  },
-  {
-    "id": "5968610545",
-    "title": "Pharmacy 340B Analyst",
-    "company": "Visante Consulting LLC",
-    "location": "Saint Paul, Ramsey County",
-    "url": "https://www.adzuna.com/land/ad/5968610545?se=LEy1Kpri8RGXMNRRpZDicQ&utm_medium=api&utm_source=f6273cbd&v=3E168F8BECB839565833BB69A8DD9F0D1280E844",
-    "date_posted": "2026-11-16T23:54:39Z",
-    "description_snippet": "Job Description Job Description Description: ABOUT VISANTE We are relentless in solving the most complex challenges in health system pharmacy\u2014designing pharmacy footprints that meet our clients where they are today and position them to win tomorrow. Our work delivers measurable f",
-    "source": "Adzuna"
-  },
-  {
-    "id": "5968608984",
-    "title": "HSE Program Administrator",
-    "company": "Atlas Sand Employee Company, LLC.",
-    "location": "Four Points, Travis County",
-    "url": "https://www.adzuna.com/land/ad/5968608984?se=iNCxJZri8RGXMNRRpZDicQ&utm_medium=api&utm_source=f6273cbd&v=27A042832FA22F7FE6FCCE1A0F3BD43859FFC735",
-    "date_posted": "2026-11-16T23:54:19Z",
-    "description_snippet": "Job Description Job Description Who We Are : Atlas Energy Solutions Inc. (NYSE: AESI) is a leading solutions provider to the energy industry. Atlas\u2019 portfolio of offerings includes oilfield logistics, distributed power systems, and the largest proppant supply network in the Permi",
-    "source": "Adzuna"
-  },
-  {
-    "id": "5968608968",
-    "title": "Data Center Technician 3rd Shift",
-    "company": "Ignite IT",
-    "location": "Memphis, DeSoto County",
-    "url": "https://www.adzuna.com/land/ad/5968608968?se=1sG6KJri8RG6ZPLp0AWy5Q&utm_medium=api&utm_source=f6273cbd&v=085CC9D702BC2D28C2ECE770628CB86A9C90AB40",
-    "date_posted": "2026-11-16T23:54:19Z",
-    "description_snippet": "Job Description Job Description Position Summary The 3rd Shift Data Center Technician provides overnight support for enterprise data center and infrastructure operations. This role is primarily responsible for monitoring, maintaining, and supporting data center services and infra",
-    "source": "Adzuna"
-  },
-  {
-    "id": "5968608155",
-    "title": "Data Center Technician- 1st shift (Wednesday- Saturday)",
-    "company": "Cologix",
-    "location": "Mount Air, Franklin County",
-    "url": "https://www.adzuna.com/land/ad/5968608155?se=1sG6KJri8RG6ZPLp0AWy5Q&utm_medium=api&utm_source=f6273cbd&v=A50D2832602F245D94FB63EA075D1727F34E7CFA",
-    "date_posted": "2026-11-16T23:54:09Z",
-    "description_snippet": "Job Description Job Description About Our Company: Headquartered in Denver, Colorado, Cologix is a leading North America network-neutral interconnection and hyperscale edge data center company. Our platform gives customers access to 45 digital edge and Scalelogix\u2120 hyperscale edge",
-    "source": "Adzuna"
-  },
-  {
-    "id": "5968604879",
-    "title": "Data Center Engineer (in Santa Clara, CA)",
-    "company": "Five9",
-    "location": "Holy, Santa Clara County",
-    "url": "https://www.adzuna.com/land/ad/5968604879?se=wF-iJ5ri8RGFj9ZV7xwfgA&utm_medium=api&utm_source=f6273cbd&v=48F0FAD87BF84E240589F89444558E5FC5E8DA14",
-    "date_posted": "2026-11-16T23:53:24Z",
-    "description_snippet": "Job Description Job Description Join us in bringing joy to customer experience. Five9 is a leading provider of cloud contact center software, bringing the power of cloud innovation to customers worldwide. Living our values everyday results in our team-first culture and enables us",
-    "source": "Adzuna"
-  },
-  {
-    "id": "5968603429",
-    "title": "Datacenter Technician Location",
-    "company": "Tekfortune Inc.",
-    "location": "Olathe, Johnson County",
-    "url": "https://www.adzuna.com/land/ad/5968603429?se=wF-iJ5ri8RGFj9ZV7xwfgA&utm_medium=api&utm_source=f6273cbd&v=55B1827241A004E57C079EA4A62E65149CF617A3",
-    "date_posted": "2026-11-16T23:52:59Z",
-    "description_snippet": "Job Description Job Description Role : Datacenter Technician Location : Olathe, KS,(onsite) Rate :- $35/hr. Need Only USC & GC Job Description: 5-10 years experience Understanding of server/network hardware. Ability to follow detailed instructions from remote teams. Familiarity w",
-    "source": "Adzuna"
-  },
-  {
-    "id": "5968600510",
-    "title": "Data Center Technician - Future Opportunities",
-    "company": "TensorWave",
-    "location": "Hialeah, Miami-Dade County",
-    "url": "https://www.adzuna.com/land/ad/5968600510?se=1sG6KJri8RG6ZPLp0AWy5Q&utm_medium=api&utm_source=f6273cbd&v=76C8719CA8B27DB383F7714618FD79EF5B9DCE0F",
-    "date_posted": "2026-11-16T23:52:23Z",
-    "description_snippet": "Job Description Job Description About TensorWave Our mission is simple: deliver seamless, secure, reliable, and resilient AI compute at scale. We've built a versatile cloud platform that eliminates infrastructure barriers, empowering builders to focus on innovation instead of fig",
-    "source": "Adzuna"
-  },
-  {
-    "id": "5968599923",
-    "title": "Data Center Technician",
-    "company": "ApTask",
-    "location": "Colorado City, Mitchell County",
-    "url": "https://www.adzuna.com/land/ad/5968599923?se=1sG6KJri8RG6ZPLp0AWy5Q&utm_medium=api&utm_source=f6273cbd&v=E40AE1102C8B537B2BA16B0CA2E8E407521F1E06",
-    "date_posted": "2026-11-16T23:52:16Z",
-    "description_snippet": "Job Description Job Description About Client: The client is a leading national provider of operations, maintenance, and engineering services for critical telecom and renewable energy infrastructure. The company supports wireless and fiber networks, data centers, wind and solar en",
-    "source": "Adzuna"
-  },
-  {
-    "id": "5968595792",
-    "title": "Data Center Technician (Military Veterans Preferred)",
-    "company": "Salute Inc.",
-    "location": "Meridian, Lauderdale County",
-    "url": "https://www.adzuna.com/land/ad/5968595792?se=1sG6KJri8RG6ZPLp0AWy5Q&utm_medium=api&utm_source=f6273cbd&v=07B544CF10673517589ACEB095BCBAF02925D24B",
-    "date_posted": "2026-11-16T23:51:20Z",
-    "description_snippet": "Job Description Job Description Salute is a leading provider of cutting-edge Data Center Infrastructure Services, dedicated to serving data center clients worldwide. We pride ourselves on delivering sustainable solutions, unparalleled reliability, and outstanding customer service",
-    "source": "Adzuna"
-  },
-  {
-    "id": "5968594608",
-    "title": "Data Center Technician- 2nd shift (Wednesday- Saturday)",
-    "company": "Cologix",
-    "location": "Mount Air, Franklin County",
-    "url": "https://www.adzuna.com/land/ad/5968594608?se=1sG6KJri8RG6ZPLp0AWy5Q&utm_medium=api&utm_source=f6273cbd&v=1856B291DEBD4A4936B67B46B6B45D0E874E2370",
-    "date_posted": "2026-11-16T23:51:01Z",
-    "description_snippet": "Job Description Job Description About Our Company: Headquartered in Denver, Colorado, Cologix is a leading North America network-neutral interconnection and hyperscale edge data center company. Our platform gives customers access to 45 digital edge and Scalelogix\u2120 hyperscale edge",
-    "source": "Adzuna"
-  },
-  {
-    "id": "5968593009",
-    "title": "Junior Deal Desk Analyst",
-    "company": "Bask Health",
-    "location": "US",
-    "url": "https://www.adzuna.com/details/5968593009?utm_medium=api&utm_source=f6273cbd",
-    "date_posted": "2026-11-16T23:50:27Z",
-    "description_snippet": "About Bask Health Bask Health is a telehealth technology platform that helps entrepreneurs, healthcare businesses, and brands launch, manage, and grow their own telehealth businesses. Our platform brings together storefronts, patient experiences, clinical workflows, pharmacy oper",
     "source": "Adzuna"
   }
 ]
