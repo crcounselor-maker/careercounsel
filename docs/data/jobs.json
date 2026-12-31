@@ -1,5 +1,895 @@
 [
   {
+    "id": "6026564404",
+    "title": "Insurance Analyst I",
+    "company": "TEKsystems",
+    "location": "Illinois Medical District, Chicago",
+    "url": "https://www.adzuna.com/details/6026564404?utm_medium=api&utm_source=f6273cbd",
+    "date_posted": "2026-12-31T08:36:14Z",
+    "description_snippet": "Job Overview We are seeking a detail-oriented Insurance Analyst I to join a growing healthcare team! This position focuses on insurance verification, medical and pharmacy claims, prior authorizations, and reimbursement support to help patients access the medications they need. Th",
+    "source": "Adzuna"
+  },
+  {
+    "id": "6026562034",
+    "title": "Analyst - Workforce Management Remote",
+    "company": "Maximus",
+    "location": "Grandview Heights, Franklin County",
+    "url": "https://www.adzuna.com/details/6026562034?utm_medium=api&utm_source=f6273cbd",
+    "date_posted": "2026-12-31T08:35:37Z",
+    "description_snippet": "Maximus is looking to fill a Workforce Management position that plays a key role in driving call center success. In this position, you'll use data, analytics, and workforce management tools to forecast staffing needs, optimize schedules, monitor real-time performance, and improve",
+    "source": "Adzuna"
+  },
+  {
+    "id": "6026561460",
+    "title": "Analyst - Workforce Management Remote",
+    "company": "Maximus",
+    "location": "Tallahassee, Leon County",
+    "url": "https://www.adzuna.com/details/6026561460?utm_medium=api&utm_source=f6273cbd",
+    "date_posted": "2026-12-31T08:35:26Z",
+    "description_snippet": "Maximus is looking to fill a Workforce Management position that plays a key role in driving call center success. In this position, you'll use data, analytics, and workforce management tools to forecast staffing needs, optimize schedules, monitor real-time performance, and improve",
+    "source": "Adzuna"
+  },
+  {
+    "id": "6026560965",
+    "title": "Lead Compliance Analyst (Identity)",
+    "company": "NBC Universal",
+    "location": "Grand Central, Manhattan",
+    "url": "https://www.adzuna.com/details/6026560965?utm_medium=api&utm_source=f6273cbd",
+    "date_posted": "2026-12-31T08:35:17Z",
+    "description_snippet": "NBCUniversal is one of the world's leading media and entertainment companies. We create world-class content, which we distribute across our portfolio of film, television, and streaming, and bring to life through our global theme park destinations, consumer products, and experienc",
+    "source": "Adzuna"
+  },
+  {
+    "id": "6026557240",
+    "title": "Analyst - Workforce Management Remote",
+    "company": "Maximus",
+    "location": "Atlanta, Fulton County",
+    "url": "https://www.adzuna.com/details/6026557240?utm_medium=api&utm_source=f6273cbd",
+    "date_posted": "2026-12-31T08:34:07Z",
+    "description_snippet": "Maximus is looking to fill a Workforce Management position that plays a key role in driving call center success. In this position, you'll use data, analytics, and workforce management tools to forecast staffing needs, optimize schedules, monitor real-time performance, and improve",
+    "source": "Adzuna"
+  },
+  {
+    "id": "6026556642",
+    "title": "Operations Process Analyst",
+    "company": "UMB Bank",
+    "location": "Kansas City, Jackson County",
+    "url": "https://www.adzuna.com/details/6026556642?utm_medium=api&utm_source=f6273cbd",
+    "date_posted": "2026-12-31T08:33:54Z",
+    "description_snippet": "Kansas City MO Full time R-9970 The Operational Effectiveness team develop solutions that automate, mitigate risk, or provide operational efficiencies across the bank operations space. We are tasked with being the leaders in how technology can help operations think differently to",
+    "source": "Adzuna"
+  },
+  {
+    "id": "6026555947",
+    "title": "Analyst - Workforce Management Remote",
+    "company": "Maximus",
+    "location": "Nashville, Davidson County",
+    "url": "https://www.adzuna.com/details/6026555947?utm_medium=api&utm_source=f6273cbd",
+    "date_posted": "2026-12-31T08:33:39Z",
+    "description_snippet": "Maximus is looking to fill a Workforce Management position that plays a key role in driving call center success. In this position, you'll use data, analytics, and workforce management tools to forecast staffing needs, optimize schedules, monitor real-time performance, and improve",
+    "source": "Adzuna"
+  },
+  {
+    "id": "6026554545",
+    "title": "Analyst - Workforce Management Remote",
+    "company": "Maximus",
+    "location": "Tumwater, Thurston County",
+    "url": "https://www.adzuna.com/details/6026554545?utm_medium=api&utm_source=f6273cbd",
+    "date_posted": "2026-12-31T08:33:16Z",
+    "description_snippet": "Maximus is looking to fill a Workforce Management position that plays a key role in driving call center success. In this position, you'll use data, analytics, and workforce management tools to forecast staffing needs, optimize schedules, monitor real-time performance, and improve",
+    "source": "Adzuna"
+  },
+  {
+    "id": "6026554084",
+    "title": "Analyst - Workforce Management Remote",
+    "company": "Maximus",
+    "location": "Uptown, Marion County",
+    "url": "https://www.adzuna.com/details/6026554084?utm_medium=api&utm_source=f6273cbd",
+    "date_posted": "2026-12-31T08:33:02Z",
+    "description_snippet": "Maximus is looking to fill a Workforce Management position that plays a key role in driving call center success. In this position, you'll use data, analytics, and workforce management tools to forecast staffing needs, optimize schedules, monitor real-time performance, and improve",
+    "source": "Adzuna"
+  },
+  {
+    "id": "6026553629",
+    "title": "Revenue Cycle Management Operations Support Lead - Remote",
+    "company": "UnitedHealth Group",
+    "location": "Eden Prairie, Hennepin County",
+    "url": "https://www.adzuna.com/details/6026553629?utm_medium=api&utm_source=f6273cbd",
+    "date_posted": "2026-12-31T08:32:49Z",
+    "description_snippet": "Requisition number: 2409912 Job category: Project/Program Management Optum Insight is improving the flow of health data and information to create a more connected system. We remove friction and drive alignment between care providers and payers, and ultimately consumers. Our deep",
+    "source": "Adzuna"
+  },
+  {
+    "id": "6026553423",
+    "title": "Analyst - Workforce Management Remote",
+    "company": "Maximus",
+    "location": "Cedar, Cole County",
+    "url": "https://www.adzuna.com/details/6026553423?utm_medium=api&utm_source=f6273cbd",
+    "date_posted": "2026-12-31T08:32:45Z",
+    "description_snippet": "Maximus is looking to fill a Workforce Management position that plays a key role in driving call center success. In this position, you'll use data, analytics, and workforce management tools to forecast staffing needs, optimize schedules, monitor real-time performance, and improve",
+    "source": "Adzuna"
+  },
+  {
+    "id": "6026553389",
+    "title": "Analyst - Workforce Management Remote",
+    "company": "Maximus",
+    "location": "Trenton, Mercer County",
+    "url": "https://www.adzuna.com/details/6026553389?utm_medium=api&utm_source=f6273cbd",
+    "date_posted": "2026-12-31T08:32:44Z",
+    "description_snippet": "Maximus is looking to fill a Workforce Management position that plays a key role in driving call center success. In this position, you'll use data, analytics, and workforce management tools to forecast staffing needs, optimize schedules, monitor real-time performance, and improve",
+    "source": "Adzuna"
+  },
+  {
+    "id": "6026553259",
+    "title": "Analyst - Workforce Management Remote",
+    "company": "Maximus",
+    "location": "Boston, Suffolk County",
+    "url": "https://www.adzuna.com/details/6026553259?utm_medium=api&utm_source=f6273cbd",
+    "date_posted": "2026-12-31T08:32:39Z",
+    "description_snippet": "Maximus is looking to fill a Workforce Management position that plays a key role in driving call center success. In this position, you'll use data, analytics, and workforce management tools to forecast staffing needs, optimize schedules, monitor real-time performance, and improve",
+    "source": "Adzuna"
+  },
+  {
+    "id": "6026552803",
+    "title": "Executive Assistant 2 - Exec 2",
+    "company": "State of Minnesota",
+    "location": "Saint Paul, Ramsey County",
+    "url": "https://www.adzuna.com/details/6026552803?utm_medium=api&utm_source=f6273cbd",
+    "date_posted": "2026-12-31T08:32:25Z",
+    "description_snippet": "Working Title: Executive Assistant 2 - Exec 2 Job Class: Executive 2 Agency: MN Department of Natural Resources  Job ID : 99186  Location : St. Paul  Telework Eligible : Limited  Full/Part Time : Full-Time  Regular/Temporary : Unlimited  Who May Apply : Open to all qualified job",
+    "source": "Adzuna"
+  },
+  {
+    "id": "6026552237",
+    "title": "Analyst - Workforce Management Remote",
+    "company": "Maximus",
+    "location": "Lansing, Ingham County",
+    "url": "https://www.adzuna.com/details/6026552237?utm_medium=api&utm_source=f6273cbd",
+    "date_posted": "2026-12-31T08:32:11Z",
+    "description_snippet": "Maximus is looking to fill a Workforce Management position that plays a key role in driving call center success. In this position, you'll use data, analytics, and workforce management tools to forecast staffing needs, optimize schedules, monitor real-time performance, and improve",
+    "source": "Adzuna"
+  },
+  {
+    "id": "6026552186",
+    "title": "Analyst - Workforce Management Remote",
+    "company": "Maximus",
+    "location": "Madison, Dane County",
+    "url": "https://www.adzuna.com/details/6026552186?utm_medium=api&utm_source=f6273cbd",
+    "date_posted": "2026-12-31T08:32:10Z",
+    "description_snippet": "Maximus is looking to fill a Workforce Management position that plays a key role in driving call center success. In this position, you'll use data, analytics, and workforce management tools to forecast staffing needs, optimize schedules, monitor real-time performance, and improve",
+    "source": "Adzuna"
+  },
+  {
+    "id": "6026551613",
+    "title": "Analyst - Workforce Management Remote",
+    "company": "Maximus",
+    "location": "Edgewood, Richland County",
+    "url": "https://www.adzuna.com/details/6026551613?utm_medium=api&utm_source=f6273cbd",
+    "date_posted": "2026-12-31T08:31:49Z",
+    "description_snippet": "Maximus is looking to fill a Workforce Management position that plays a key role in driving call center success. In this position, you'll use data, analytics, and workforce management tools to forecast staffing needs, optimize schedules, monitor real-time performance, and improve",
+    "source": "Adzuna"
+  },
+  {
+    "id": "6026551496",
+    "title": "Analyst - Workforce Management Remote",
+    "company": "Maximus",
+    "location": "Phoenix, Maricopa County",
+    "url": "https://www.adzuna.com/details/6026551496?utm_medium=api&utm_source=f6273cbd",
+    "date_posted": "2026-12-31T08:31:44Z",
+    "description_snippet": "Maximus is looking to fill a Workforce Management position that plays a key role in driving call center success. In this position, you'll use data, analytics, and workforce management tools to forecast staffing needs, optimize schedules, monitor real-time performance, and improve",
+    "source": "Adzuna"
+  },
+  {
+    "id": "6026551366",
+    "title": "Analyst - Workforce Management Remote",
+    "company": "Maximus",
+    "location": "Frankfort, Franklin County",
+    "url": "https://www.adzuna.com/details/6026551366?utm_medium=api&utm_source=f6273cbd",
+    "date_posted": "2026-12-31T08:31:39Z",
+    "description_snippet": "Maximus is looking to fill a Workforce Management position that plays a key role in driving call center success. In this position, you'll use data, analytics, and workforce management tools to forecast staffing needs, optimize schedules, monitor real-time performance, and improve",
+    "source": "Adzuna"
+  },
+  {
+    "id": "6026551126",
+    "title": "Analyst - Workforce Management Remote",
+    "company": "Maximus",
+    "location": "Penbrook, Dauphin County",
+    "url": "https://www.adzuna.com/details/6026551126?utm_medium=api&utm_source=f6273cbd",
+    "date_posted": "2026-12-31T08:31:33Z",
+    "description_snippet": "Maximus is looking to fill a Workforce Management position that plays a key role in driving call center success. In this position, you'll use data, analytics, and workforce management tools to forecast staffing needs, optimize schedules, monitor real-time performance, and improve",
+    "source": "Adzuna"
+  },
+  {
+    "id": "6026550712",
+    "title": "Analyst - Workforce Management Remote",
+    "company": "Maximus",
+    "location": "Chisolm, Montgomery County",
+    "url": "https://www.adzuna.com/details/6026550712?utm_medium=api&utm_source=f6273cbd",
+    "date_posted": "2026-12-31T08:31:18Z",
+    "description_snippet": "Maximus is looking to fill a Workforce Management position that plays a key role in driving call center success. In this position, you'll use data, analytics, and workforce management tools to forecast staffing needs, optimize schedules, monitor real-time performance, and improve",
+    "source": "Adzuna"
+  },
+  {
+    "id": "6026550543",
+    "title": "Analyst - Workforce Management Remote",
+    "company": "Maximus",
+    "location": "Annapolis, Anne Arundel County",
+    "url": "https://www.adzuna.com/details/6026550543?utm_medium=api&utm_source=f6273cbd",
+    "date_posted": "2026-12-31T08:31:14Z",
+    "description_snippet": "Maximus is looking to fill a Workforce Management position that plays a key role in driving call center success. In this position, you'll use data, analytics, and workforce management tools to forecast staffing needs, optimize schedules, monitor real-time performance, and improve",
+    "source": "Adzuna"
+  },
+  {
+    "id": "6026550366",
+    "title": "Analyst - Workforce Management Remote",
+    "company": "Maximus",
+    "location": "Baton Rouge, East Baton Rouge Parish",
+    "url": "https://www.adzuna.com/details/6026550366?utm_medium=api&utm_source=f6273cbd",
+    "date_posted": "2026-12-31T08:31:09Z",
+    "description_snippet": "Maximus is looking to fill a Workforce Management position that plays a key role in driving call center success. In this position, you'll use data, analytics, and workforce management tools to forecast staffing needs, optimize schedules, monitor real-time performance, and improve",
+    "source": "Adzuna"
+  },
+  {
+    "id": "6026549686",
+    "title": "2027 Summer Internship Program - Compliance Analyst",
+    "company": "CareSource",
+    "location": "Oakwood, Montgomery County",
+    "url": "https://www.adzuna.com/details/6026549686?utm_medium=api&utm_source=f6273cbd",
+    "date_posted": "2026-12-31T08:30:45Z",
+    "description_snippet": "2027 Summer Internship Program - Compliance Analyst Apply (https://caresource.wd1.myworkdayjobs.com/en-US/CareSource/job/Remote/XMLNAME-2027-Summer-Internship-ProgramCompliance-Analyst\\_R14109/apply) remote type Remote locations Remote time type Full time posted on Posted Today j",
+    "source": "Adzuna"
+  },
+  {
+    "id": "6026549629",
+    "title": "Analyst - Workforce Management Remote",
+    "company": "Maximus",
+    "location": "Oklahoma City, Oklahoma County",
+    "url": "https://www.adzuna.com/details/6026549629?utm_medium=api&utm_source=f6273cbd",
+    "date_posted": "2026-12-31T08:30:42Z",
+    "description_snippet": "Maximus is looking to fill a Workforce Management position that plays a key role in driving call center success. In this position, you'll use data, analytics, and workforce management tools to forecast staffing needs, optimize schedules, monitor real-time performance, and improve",
+    "source": "Adzuna"
+  },
+  {
+    "id": "6026548290",
+    "title": "Analyst - Workforce Management Remote",
+    "company": "Maximus",
+    "location": "Salem, Marion County",
+    "url": "https://www.adzuna.com/details/6026548290?utm_medium=api&utm_source=f6273cbd",
+    "date_posted": "2026-12-31T08:29:41Z",
+    "description_snippet": "Maximus is looking to fill a Workforce Management position that plays a key role in driving call center success. In this position, you'll use data, analytics, and workforce management tools to forecast staffing needs, optimize schedules, monitor real-time performance, and improve",
+    "source": "Adzuna"
+  },
+  {
+    "id": "6026548133",
+    "title": "Analyst - Workforce Management Remote",
+    "company": "Maximus",
+    "location": "Topeka, Shawnee County",
+    "url": "https://www.adzuna.com/details/6026548133?utm_medium=api&utm_source=f6273cbd",
+    "date_posted": "2026-12-31T08:29:35Z",
+    "description_snippet": "Maximus is looking to fill a Workforce Management position that plays a key role in driving call center success. In this position, you'll use data, analytics, and workforce management tools to forecast staffing needs, optimize schedules, monitor real-time performance, and improve",
+    "source": "Adzuna"
+  },
+  {
+    "id": "6026547758",
+    "title": "Analyst - Workforce Management Remote",
+    "company": "Maximus",
+    "location": "Jackson, Hinds County",
+    "url": "https://www.adzuna.com/details/6026547758?utm_medium=api&utm_source=f6273cbd",
+    "date_posted": "2026-12-31T08:29:23Z",
+    "description_snippet": "Maximus is looking to fill a Workforce Management position that plays a key role in driving call center success. In this position, you'll use data, analytics, and workforce management tools to forecast staffing needs, optimize schedules, monitor real-time performance, and improve",
+    "source": "Adzuna"
+  },
+  {
+    "id": "6026547506",
+    "title": "Analyst - Workforce Management Remote",
+    "company": "Maximus",
+    "location": "Carson Mall, Carson City",
+    "url": "https://www.adzuna.com/details/6026547506?utm_medium=api&utm_source=f6273cbd",
+    "date_posted": "2026-12-31T08:29:13Z",
+    "description_snippet": "Maximus is looking to fill a Workforce Management position that plays a key role in driving call center success. In this position, you'll use data, analytics, and workforce management tools to forecast staffing needs, optimize schedules, monitor real-time performance, and improve",
+    "source": "Adzuna"
+  },
+  {
+    "id": "6026547315",
+    "title": "Analyst - Workforce Management Remote",
+    "company": "Maximus",
+    "location": "Cammack Village, Pulaski County",
+    "url": "https://www.adzuna.com/details/6026547315?utm_medium=api&utm_source=f6273cbd",
+    "date_posted": "2026-12-31T08:29:05Z",
+    "description_snippet": "Maximus is looking to fill a Workforce Management position that plays a key role in driving call center success. In this position, you'll use data, analytics, and workforce management tools to forecast staffing needs, optimize schedules, monitor real-time performance, and improve",
+    "source": "Adzuna"
+  },
+  {
+    "id": "6026546502",
+    "title": "Analyst - Workforce Management Remote",
+    "company": "Maximus",
+    "location": "Bonnie, Utah County",
+    "url": "https://www.adzuna.com/details/6026546502?utm_medium=api&utm_source=f6273cbd",
+    "date_posted": "2026-12-31T08:28:25Z",
+    "description_snippet": "Maximus is looking to fill a Workforce Management position that plays a key role in driving call center success. In this position, you'll use data, analytics, and workforce management tools to forecast staffing needs, optimize schedules, monitor real-time performance, and improve",
+    "source": "Adzuna"
+  },
+  {
+    "id": "6026546356",
+    "title": "Analyst - Workforce Management Remote",
+    "company": "Maximus",
+    "location": "Des Moines, Polk County",
+    "url": "https://www.adzuna.com/details/6026546356?utm_medium=api&utm_source=f6273cbd",
+    "date_posted": "2026-12-31T08:28:18Z",
+    "description_snippet": "Maximus is looking to fill a Workforce Management position that plays a key role in driving call center success. In this position, you'll use data, analytics, and workforce management tools to forecast staffing needs, optimize schedules, monitor real-time performance, and improve",
+    "source": "Adzuna"
+  },
+  {
+    "id": "6026546272",
+    "title": "Analyst - Workforce Management Remote",
+    "company": "Maximus",
+    "location": "Charleston, Kanawha County",
+    "url": "https://www.adzuna.com/details/6026546272?utm_medium=api&utm_source=f6273cbd",
+    "date_posted": "2026-12-31T08:28:15Z",
+    "description_snippet": "Maximus is looking to fill a Workforce Management position that plays a key role in driving call center success. In this position, you'll use data, analytics, and workforce management tools to forecast staffing needs, optimize schedules, monitor real-time performance, and improve",
+    "source": "Adzuna"
+  },
+  {
+    "id": "6026545351",
+    "title": "Analyst - Workforce Management Remote",
+    "company": "Maximus",
+    "location": "La Cienga, Santa Fe County",
+    "url": "https://www.adzuna.com/details/6026545351?utm_medium=api&utm_source=f6273cbd",
+    "date_posted": "2026-12-31T08:27:49Z",
+    "description_snippet": "Maximus is looking to fill a Workforce Management position that plays a key role in driving call center success. In this position, you'll use data, analytics, and workforce management tools to forecast staffing needs, optimize schedules, monitor real-time performance, and improve",
+    "source": "Adzuna"
+  },
+  {
+    "id": "6026544298",
+    "title": "Analyst - Workforce Management Remote",
+    "company": "Maximus",
+    "location": "State House, Lancaster County",
+    "url": "https://www.adzuna.com/details/6026544298?utm_medium=api&utm_source=f6273cbd",
+    "date_posted": "2026-12-31T08:27:18Z",
+    "description_snippet": "Maximus is looking to fill a Workforce Management position that plays a key role in driving call center success. In this position, you'll use data, analytics, and workforce management tools to forecast staffing needs, optimize schedules, monitor real-time performance, and improve",
+    "source": "Adzuna"
+  },
+  {
+    "id": "6026543072",
+    "title": "Analyst - Workforce Management Remote",
+    "company": "Maximus",
+    "location": "Washington, D.C., US",
+    "url": "https://www.adzuna.com/details/6026543072?utm_medium=api&utm_source=f6273cbd",
+    "date_posted": "2026-12-31T08:26:26Z",
+    "description_snippet": "Maximus is looking to fill a Workforce Management position that plays a key role in driving call center success. In this position, you'll use data, analytics, and workforce management tools to forecast staffing needs, optimize schedules, monitor real-time performance, and improve",
+    "source": "Adzuna"
+  },
+  {
+    "id": "6026542756",
+    "title": "Facilities Coordinator - US Remote",
+    "company": "CBRE",
+    "location": "Phoenix, Maricopa County",
+    "url": "https://www.adzuna.com/details/6026542756?utm_medium=api&utm_source=f6273cbd",
+    "date_posted": "2026-12-31T08:26:15Z",
+    "description_snippet": "About the Role: As a CBRE Facilities Coordinator, you will work with clients, vendors, and contractors to ensure that facility tasks and work orders are complete. This job is a part of the Facilities Management functional area which focuses on all aspects of the operations of a s",
+    "source": "Adzuna"
+  },
+  {
+    "id": "6026542238",
+    "title": "Analyst - Workforce Management Remote",
+    "company": "Maximus",
+    "location": "Boise, Ada County",
+    "url": "https://www.adzuna.com/details/6026542238?utm_medium=api&utm_source=f6273cbd",
+    "date_posted": "2026-12-31T08:25:52Z",
+    "description_snippet": "Maximus is looking to fill a Workforce Management position that plays a key role in driving call center success. In this position, you'll use data, analytics, and workforce management tools to forecast staffing needs, optimize schedules, monitor real-time performance, and improve",
+    "source": "Adzuna"
+  },
+  {
+    "id": "6026541872",
+    "title": "HR Assistants",
+    "company": "Aston Carter",
+    "location": "Paradise, Clark County",
+    "url": "https://www.adzuna.com/details/6026541872?utm_medium=api&utm_source=f6273cbd",
+    "date_posted": "2026-12-31T08:25:38Z",
+    "description_snippet": "The Compassionate Care Operations Specialist serves as a frontline HR assistant, providing concierge-level support to employees and their families during some of lifes most challenging moments, including serious illness, loss, and caregiving situations. In this role, you guide in",
+    "source": "Adzuna"
+  },
+  {
+    "id": "6026538421",
+    "title": "Analyst - Workforce Management Remote",
+    "company": "Maximus",
+    "location": "Glendale, Denver",
+    "url": "https://www.adzuna.com/details/6026538421?utm_medium=api&utm_source=f6273cbd",
+    "date_posted": "2026-12-31T08:24:05Z",
+    "description_snippet": "Maximus is looking to fill a Workforce Management position that plays a key role in driving call center success. In this position, you'll use data, analytics, and workforce management tools to forecast staffing needs, optimize schedules, monitor real-time performance, and improve",
+    "source": "Adzuna"
+  },
+  {
+    "id": "6026537017",
+    "title": "Remote Healthcare Client Coordinator",
+    "company": "TEKsystems",
+    "location": "West Miami, Miami-Dade County",
+    "url": "https://www.adzuna.com/details/6026537017?utm_medium=api&utm_source=f6273cbd",
+    "date_posted": "2026-12-31T08:23:21Z",
+    "description_snippet": "Remote Healthcare Client Coordinator (Must be comfortable utilizing own laptop or desktop compatible with Windows 11) Job Description This full-time remote role focuses on accurately entering and processing sensitive medical review information into internal systems using Microsof",
+    "source": "Adzuna"
+  },
+  {
+    "id": "6026517238",
+    "title": "Analyst - Workforce Management Remote",
+    "company": "Maximus",
+    "location": "Sacramento, Sacramento County",
+    "url": "https://www.adzuna.com/details/6026517238?utm_medium=api&utm_source=f6273cbd",
+    "date_posted": "2026-12-31T08:04:03Z",
+    "description_snippet": "Maximus is looking to fill a Workforce Management position that plays a key role in driving call center success. In this position, you'll use data, analytics, and workforce management tools to forecast staffing needs, optimize schedules, monitor real-time performance, and improve",
+    "source": "Adzuna"
+  },
+  {
+    "id": "6026517149",
+    "title": "Vulnerability Management Lead (63147)",
+    "company": "Bma Technical Services",
+    "location": "Panama City Beach, Bay County",
+    "url": "https://www.adzuna.com/details/6026517149?utm_medium=api&utm_source=f6273cbd",
+    "date_posted": "2026-12-31T08:04:00Z",
+    "description_snippet": "Description BMA is seeking a Vulnerability Management Lead for anticipated C5ISRT Next Generation Cybersecurity and Information Assurance support at Naval Surface Warfare Center Panama City Division (NSWC PCD), Panama City, Florida. Job Summary Lead continuous vulnerability manag",
+    "source": "Adzuna"
+  },
+  {
+    "id": "6026505993",
+    "title": "Payroll Associate",
+    "company": "TEKsystems",
+    "location": "Fort Myer, Arlington County",
+    "url": "https://www.adzuna.com/details/6026505993?utm_medium=api&utm_source=f6273cbd",
+    "date_posted": "2026-12-31T07:56:16Z",
+    "description_snippet": "Payroll Associate Location: 100% Remote Pay: $30$35/hour Duration: 2-Month Contract Start Date: January 10, 2027 Work Environment: A nonpartisan, not-for-profit organization specializing in behavioral and social science research and technical assistance. The organization focuses",
+    "source": "Adzuna"
+  },
+  {
+    "id": "6026504242",
+    "title": "Analyst - Workforce Management Remote",
+    "company": "Maximus",
+    "location": "Capitol, Richmond",
+    "url": "https://www.adzuna.com/details/6026504242?utm_medium=api&utm_source=f6273cbd",
+    "date_posted": "2026-12-31T07:53:33Z",
+    "description_snippet": "Maximus is looking to fill a Workforce Management position that plays a key role in driving call center success. In this position, you'll use data, analytics, and workforce management tools to forecast staffing needs, optimize schedules, monitor real-time performance, and improve",
+    "source": "Adzuna"
+  },
+  {
+    "id": "6026499976",
+    "title": "Operations Business Analyst I",
+    "company": "First Merchants Bank",
+    "location": "Indiana, US",
+    "url": "https://www.adzuna.com/details/6026499976?utm_medium=api&utm_source=f6273cbd",
+    "date_posted": "2026-12-31T07:46:55Z",
+    "description_snippet": "First Merchants Bank is seeking a Operations Business Analyst I to join our team! This position can be remote only within our operational footprint of Indiana, Michigan, and Ohio. This position will solve business problems through analysis and facilitation to achieve more efficie",
+    "source": "Adzuna"
+  },
+  {
+    "id": "6026496286",
+    "title": "Timecard Administrator - Saturday - Wednesday - REMOTE",
+    "company": "Paxon Energy & Infrastructure Services",
+    "location": "Texas, US",
+    "url": "https://www.adzuna.com/details/6026496286?utm_medium=api&utm_source=f6273cbd",
+    "date_posted": "2026-12-31T07:39:23Z",
+    "description_snippet": "Company Description Paxon Energy & Infrastructure Services, LLC provides engineering, construction management, inspection, and infrastructure support services to electric and gas utilities, pipeline operators, and energy companies nationwide. Our work includes utility infrastruct",
+    "source": "Adzuna"
+  },
+  {
+    "id": "6026494525",
+    "title": "AI Project Coordinator \u2013 Entry Level (NOT Remote)",
+    "company": "Parkway Family Auto Group",
+    "location": "Tomball, Harris County",
+    "url": "https://www.adzuna.com/details/6026494525?utm_medium=api&utm_source=f6273cbd",
+    "date_posted": "2026-12-31T07:37:04Z",
+    "description_snippet": "Parkway Family Auto Group Location : Tomball, TX Employment Type : Full-Time Compensation : $35,000\u2013$45,000 annually, based on qualifications About the Opportunity Are you passionate about technology, artificial intelligence and finding better ways to do things? Do you enjoy expe",
+    "source": "Adzuna"
+  },
+  {
+    "id": "6026476322",
+    "title": "Systems Administrator II",
+    "company": "Link Technologies",
+    "location": "Cheyenne, Laramie County",
+    "url": "https://www.adzuna.com/details/6026476322?utm_medium=api&utm_source=f6273cbd",
+    "date_posted": "2026-12-31T07:20:16Z",
+    "description_snippet": "Job Description Link Technologies (LinkTechConsulting.com), a Las Vegas-based IT consulting firm, is currently seeking a Systems Administrator II join our team. This position will require you to be in an office. We are seeking an experienced, highly motivated Systems Administrato",
+    "source": "Adzuna"
+  },
+  {
+    "id": "6026475735",
+    "title": "Application Programmer Analyst",
+    "company": "CMC Phoenix",
+    "location": "Phoenix, Maricopa County",
+    "url": "https://www.adzuna.com/details/6026475735?utm_medium=api&utm_source=f6273cbd",
+    "date_posted": "2026-12-31T07:20:05Z",
+    "description_snippet": "CMC Phoenix - At College Medical Center Phoenix, we recognize that you have a choice about where to go for your health care. We are committed to providing the highest quality of customer service, delivered with warmth, friendliness, and organizational pride. Join our team and exp",
+    "source": "Adzuna"
+  },
+  {
+    "id": "6026470452",
+    "title": "Lead Business Solutions Analyst - Mercy Remote",
+    "company": "Mercy",
+    "location": "US",
+    "url": "https://www.adzuna.com/details/6026470452?utm_medium=api&utm_source=f6273cbd",
+    "date_posted": "2026-12-31T07:14:34Z",
+    "description_snippet": "Find your calling at Mercy! Primary Function Formulates and defines business scope and objectives through research and fact-finding combined with an understanding of business and industry requirements Performs functional analysis, requirements, definition and application module c",
+    "source": "Adzuna"
+  },
+  {
+    "id": "6026469270",
+    "title": "Satellite Operations Engineer (Secret Clearance)",
+    "company": "Vantor",
+    "location": "Longmont, Boulder County",
+    "url": "https://www.adzuna.com/details/6026469270?utm_medium=api&utm_source=f6273cbd",
+    "date_posted": "2026-12-31T07:13:08Z",
+    "description_snippet": "Vantor is forging the new frontier of spatial intelligence, helping decision makers and operators navigate what\u2019s happening now and shape what\u2019s coming next. Vantor is a place for problem solvers, changemakers, and go-getters\u2014where people are working together to help our customer",
+    "source": "Adzuna"
+  },
+  {
+    "id": "6026457909",
+    "title": "Business Systems Analyst",
+    "company": "Apex Systems",
+    "location": "Fargo, Cass County",
+    "url": "https://www.adzuna.com/details/6026457909?utm_medium=api&utm_source=f6273cbd",
+    "date_posted": "2026-12-31T06:56:20Z",
+    "description_snippet": "Business Systems Analyst Job: 3058658 Job Description: Business Systems Analyst Location: Remote (Eligible candidates must reside within Washington, Oregon, Idaho, Utah, or North Dakota, and must be willing to work Central Time Zone hours.) Role Overview The Business Systems Anal",
+    "source": "Adzuna"
+  },
+  {
+    "id": "6026457521",
+    "title": "Principle AP/CP Beaker",
+    "company": "Apex Systems",
+    "location": "Pleasanton, Alameda County",
+    "url": "https://www.adzuna.com/details/6026457521?utm_medium=api&utm_source=f6273cbd",
+    "date_posted": "2026-12-31T06:56:17Z",
+    "description_snippet": "Principle AP/CP Beaker Job: 3060029 Job Description: Principle AP/CP Beaker Location: Pleasanton, California (Remote) Role Overview The Principal Applications Coordinator must provide senior technical direction across enterprise laboratory software initiatives, with an initial pr",
+    "source": "Adzuna"
+  },
+  {
+    "id": "6026428446",
+    "title": "Booking and Scheduling Coordinator \u2013 Remote -Travel Industry",
+    "company": "Travel Career Launch",
+    "location": "Salt Lake City, Salt Lake County",
+    "url": "https://www.adzuna.com/details/6026428446?utm_medium=api&utm_source=f6273cbd",
+    "date_posted": "2026-12-31T06:29:31Z",
+    "description_snippet": "This is a remote position. We are seeking an organized Booking and Scheduling Coordinator to assist customers with coordinating reservations, schedules, and related service requests. The ideal candidate is detail-oriented, responsive, and comfortable managing customer information",
+    "source": "Adzuna"
+  },
+  {
+    "id": "6026417488",
+    "title": "Administrative Services Coordinator (Remote in Wisconsin)",
+    "company": "Atos Medical",
+    "location": "US",
+    "url": "https://www.adzuna.com/details/6026417488?utm_medium=api&utm_source=f6273cbd",
+    "date_posted": "2026-12-31T06:10:59Z",
+    "description_snippet": "Job Description : Instructs end users regarding compliance requirements, explains documents, forms and information requirements including but not limited to patient service agreements, consent forms, etc. Completes necessary documentation as provided by law, regulation, and estab",
+    "source": "Adzuna"
+  },
+  {
+    "id": "6026408042",
+    "title": "EO/IR Remote Sensing Modeling & Simulation Engineer",
+    "company": "The Aerospace Corporation",
+    "location": "Chantilly, Fairfax County",
+    "url": "https://www.adzuna.com/details/6026408042?utm_medium=api&utm_source=f6273cbd",
+    "date_posted": "2026-12-31T05:56:19Z",
+    "description_snippet": "The Aerospace Corporation is the trusted partner to the nation\u2019s space programs, solving the hardest problems and providing unmatched technical expertise. As the operator of a federally funded research and development center (FFRDC), we are broadly engaged across all aspects of s",
+    "source": "Adzuna"
+  },
+  {
+    "id": "6026390059",
+    "title": "Temporary RCM Credentialing Coordinator",
+    "company": "Clarvida",
+    "location": "US",
+    "url": "https://www.adzuna.com/details/6026390059?utm_medium=api&utm_source=f6273cbd",
+    "date_posted": "2026-12-31T05:50:10Z",
+    "description_snippet": "Temporary RCM Credentialing Coordinator Location: , United States Date Posted: Dec 30, 2026 Share: SAVE JOB SAVED Description Job Title: Credentialing Coordinator Location: Remote Employment Type: Full-time (Temporary) Salary: $ 2 5.0 0 / hour Date Posted: 12 -09- 2026 About the",
+    "source": "Adzuna"
+  },
+  {
+    "id": "6026387622",
+    "title": "Project Coordinator / Administrative Assistant",
+    "company": "Thomas Sign & Awning",
+    "location": "Pinellas Park, Pinellas County",
+    "url": "https://www.adzuna.com/details/6026387622?utm_medium=api&utm_source=f6273cbd",
+    "date_posted": "2026-12-31T05:47:07Z",
+    "description_snippet": "Project Coordinator / Administrative Assistant Thomas Sign and Awning in Clearwater, Florida, creates brands that get businesses noticed and tower over the competition! We are looking for a Project Coordinator to join our project management team. The Project Coordinator will work",
+    "source": "Adzuna"
+  },
+  {
+    "id": "6026330532",
+    "title": "Mission Architect",
+    "company": "VivSoft Technologies",
+    "location": "Oak Hill, Fairfax County",
+    "url": "https://www.adzuna.com/details/6026330532?utm_medium=api&utm_source=f6273cbd",
+    "date_posted": "2026-12-31T04:24:56Z",
+    "description_snippet": "Title: Mission Architect (DAF Operations / Requirements / Agile) Location: Remote Employment Type: Full-time, W2 Clearance: Active Secret Clearance Salary Range: $170,000 to $190,000 WHAT YOU'LL WORK ON Join VivSoft as a Mission Architect supporting the ARES program, bridging the",
+    "source": "Adzuna"
+  },
+  {
+    "id": "6026325931",
+    "title": "Dispatcher - Weekend Overnight Shift",
+    "company": "Sagent",
+    "location": "Addison, Dallas",
+    "url": "https://www.adzuna.com/details/6026325931?utm_medium=api&utm_source=f6273cbd",
+    "date_posted": "2026-12-31T04:10:53Z",
+    "description_snippet": "SUMMARY OF JOB FUNCTIONS The Dispatcher is responsible for coordinating the timely and efficient deployment of field service personnel, equipment, and other resources while providing Level 1 remote technical support for applicable customer service requests. This position oversees",
+    "source": "Adzuna"
+  },
+  {
+    "id": "6026322890",
+    "title": "Chief Financial Officer",
+    "company": "Client Growth Resources",
+    "location": "Grand Rapids, Itasca County",
+    "url": "https://www.adzuna.com/details/6026322890?utm_medium=api&utm_source=f6273cbd",
+    "date_posted": "2026-12-31T04:01:12Z",
+    "description_snippet": "TITLE : Chief Financial Officer ENVIRONMENT : Manufacturing LOCATION : Grand Rapids, MN Onsite COMPENSATION RANGE : $210,000.00 - $235,000.00 Bonus potential DEGREE REQUIREMENTS : Bachelors Degree in Accounting/ CPA Preferred CITIZENSHIP : Must be a U.S. Citizen or Green Card Hol",
+    "source": "Adzuna"
+  },
+  {
+    "id": "6026308206",
+    "title": "Accounts Receivable Representative III",
+    "company": "SKYGEN",
+    "location": "US",
+    "url": "https://www.adzuna.com/details/6026308206?utm_medium=api&utm_source=f6273cbd",
+    "date_posted": "2026-12-31T03:42:34Z",
+    "description_snippet": "Description Candidate must be a resident of one of the following states to qualify for this opportunity: AZ, FL, MO, KS, NV, TX, WA, UT and WI. Job Purpose: Works directly with provider offices and client to rectify any potential issues leading to problems with payments. Posts pa",
+    "source": "Adzuna"
+  },
+  {
+    "id": "6026294127",
+    "title": "Business Analyst- Application Development",
+    "company": "Capstone I T",
+    "location": "US",
+    "url": "https://www.adzuna.com/details/6026294127?utm_medium=api&utm_source=f6273cbd",
+    "date_posted": "2026-12-31T03:20:02Z",
+    "description_snippet": "Job Description Business Analyst \u2013 Application Development Location: Remote \u2013 United States Duration: 6-month contract-to-hire Work Authorization: U.S. Citizen or Green Card holder required per end client requirement.  No C2C or third party vendors or candidates, please. Capstone",
+    "source": "Adzuna"
+  },
+  {
+    "id": "6026292991",
+    "title": "CNB Bank, IT Service Desk Analyst -Hybrid",
+    "company": "CNB Bank",
+    "location": "Clearfield, Clearfield County",
+    "url": "https://www.adzuna.com/details/6026292991?utm_medium=api&utm_source=f6273cbd",
+    "date_posted": "2026-12-31T03:17:14Z",
+    "description_snippet": "Full-time Description The IT Service Desk Analyst role is to ensure proper computer (hardware & software) operation so that end users can accomplish their daily business tasks. This includes receiving, prioritizing, documenting, and actively resolving end-user help requests and i",
+    "source": "Adzuna"
+  },
+  {
+    "id": "6026287887",
+    "title": "End User Computing Specialist II",
+    "company": "Denver Health and Hospital Authority",
+    "location": "Denver, Colorado",
+    "url": "https://www.adzuna.com/details/6026287887?utm_medium=api&utm_source=f6273cbd",
+    "date_posted": "2026-12-31T03:09:07Z",
+    "description_snippet": "We are recruiting for a mission-driven End User Computing Specialist II to join our team! We're with you for life\u2019s journey. At Denver Health, purpose isn\u2019t just something we believe in\u2014it\u2019s something we live every day, for life\u2019s journey. Our Values Respect | Belonging | Account",
+    "source": "Adzuna"
+  },
+  {
+    "id": "6026228500",
+    "title": "Construction Project Coordinator- Melbourne",
+    "company": "Paul Davis Restoration of Central Florida",
+    "location": "Palm Shores, Brevard County",
+    "url": "https://www.adzuna.com/details/6026228500?utm_medium=api&utm_source=f6273cbd",
+    "date_posted": "2026-12-31T02:03:22Z",
+    "description_snippet": "Job Tittle: Project Coordinator Pay Range: $18.000 -25.00hr. Reports to: Project manager Supervisor Work Schedule: Monday-Friday 8am-5pm ( this is not a remote position ) Position Overview The Project Coordinator provides assistance to the Project Manager by coordinating project",
+    "source": "Adzuna"
+  },
+  {
+    "id": "6026227585",
+    "title": "Weekend Intake Coordinator",
+    "company": "Signature Healthcare at Home",
+    "location": "Bellingham, Whatcom County",
+    "url": "https://www.adzuna.com/details/6026227585?utm_medium=api&utm_source=f6273cbd",
+    "date_posted": "2026-12-31T02:01:24Z",
+    "description_snippet": "Signature Healthcare at Home is looking to add a Weekend Intake Coordinator to our Team! This role offers the flexibility to work remotely supporting our back-office operations. Duties and Responsibilities Responsible for the end-to-end Intake process, from establishing connectio",
+    "source": "Adzuna"
+  },
+  {
+    "id": "6026227365",
+    "title": "Program Coordinator - Event Transportation",
+    "company": "CharterUP",
+    "location": "Salt Lake County, Utah",
+    "url": "https://www.adzuna.com/details/6026227365?utm_medium=api&utm_source=f6273cbd",
+    "date_posted": "2026-12-31T02:00:54Z",
+    "description_snippet": "CharterUP is transforming the $365 billion global group transportation and mobility market with an AI native platform that powers modern charter, shuttle, and emerging autonomous vehicle operations. Trusted by many Fortune 500 companies, CharterUP connects enterprises, institutio",
+    "source": "Adzuna"
+  },
+  {
+    "id": "6026225510",
+    "title": "Technical Analyst, Pharmacy Support-Remote [Su - W 11a-9:30p CT]",
+    "company": "ScriptPro",
+    "location": "Roeland Park, Johnson County",
+    "url": "https://www.adzuna.com/details/6026225510?utm_medium=api&utm_source=f6273cbd",
+    "date_posted": "2026-12-31T01:57:15Z",
+    "description_snippet": "Who is ScriptPro? Imagine working at a place where innovation meets impact, and every day brings new opportunities to revolutionize the pharmacy industry! At ScriptPro, you\u2019ll be part of a dynamic team that\u2019s at the cutting edge of technology, creating solutions that make a real",
+    "source": "Adzuna"
+  },
+  {
+    "id": "6026224622",
+    "title": "Optimization Specialist",
+    "company": "ONeil Interactive",
+    "location": "Hunt Valley, Baltimore County",
+    "url": "https://www.adzuna.com/details/6026224622?utm_medium=api&utm_source=f6273cbd",
+    "date_posted": "2026-12-31T01:54:27Z",
+    "description_snippet": "The goal of search engine optimization is to increase a website\u2019s discoverability. In recent years, the act of consumer discovery occurs across an increasingly diverse collection of interfaces. The Optimization Specialist at ONeil Interactive is responsible for working in concert",
+    "source": "Adzuna"
+  },
+  {
+    "id": "6026221959",
+    "title": "Engineering Technician",
+    "company": "Sinclair Broadcast Group",
+    "location": "Johnstown, Cambria County",
+    "url": "https://www.adzuna.com/details/6026221959?utm_medium=api&utm_source=f6273cbd",
+    "date_posted": "2026-12-31T01:51:15Z",
+    "description_snippet": "Description WJAC in Johnstown, PA is seeking a motivated and technologically adept Broadcast Engineer to join their team. This position involves maintaining computers, servers, cabling, cameras, microphones, facilities, and other equipment related to television production and tra",
+    "source": "Adzuna"
+  },
+  {
+    "id": "6026142797",
+    "title": "1151 - Supervisor, Critical Facilities Operations",
+    "company": "NTT Global Data Centers",
+    "location": "Mesa, Maricopa County",
+    "url": "https://www.adzuna.com/details/6026142797?utm_medium=api&utm_source=f6273cbd",
+    "date_posted": "2026-12-31T01:31:28Z",
+    "description_snippet": "Make an impact at NTT Global Data Centers Join NTT Global Data Centers and be part of a team that drives innovation and sustainability in the digital world. With over 150 data centers across more than 20 countries globally, we offer unparalleled opportunities to work on cutting-e",
+    "source": "Adzuna"
+  },
+  {
+    "id": "6026136417",
+    "title": "Epic Cadence, Prelude, Grand Central Analyst",
+    "company": "ZipStaff",
+    "location": "Grand Prairie, Dallas",
+    "url": "https://www.adzuna.com/details/6026136417?utm_medium=api&utm_source=f6273cbd",
+    "date_posted": "2026-12-31T01:10:27Z",
+    "description_snippet": "Title: Epic Cadence, Prelude, Grand Central Analyst. Location: Irving, TX (Remote). Type: Contract, 6 months. Overview: ZipStaff is hiring an Epic Cadence, Prelude, and Grand Central Analyst for our client, a global technology consulting firm, to join an application managed servi",
+    "source": "Adzuna"
+  },
+  {
+    "id": "6026109063",
+    "title": "IT Support Tech - ONSITE ONLY",
+    "company": "Bay Area Hospital District",
+    "location": "US",
+    "url": "https://www.adzuna.com/details/6026109063?utm_medium=api&utm_source=f6273cbd",
+    "date_posted": "2026-12-31T00:19:05Z",
+    "description_snippet": "Time Type: Full time Hours per Pay Period: 80 Shift: Varied Minimum: $24.18 USD Maximum: $35.90 USD(This represents the rate for an individual with significant experience in this job) Department: Computer Operations Current Bay Area Hospital Employee: If you are a current Bay Are",
+    "source": "Adzuna"
+  },
+  {
+    "id": "6026106644",
+    "title": "Analyst - Workforce Management Remote",
+    "company": "Maximus",
+    "location": "Pierre, Hughes County",
+    "url": "https://www.adzuna.com/details/6026106644?utm_medium=api&utm_source=f6273cbd",
+    "date_posted": "2026-12-31T00:12:29Z",
+    "description_snippet": "Maximus is looking to fill a Workforce Management position that plays a key role in driving call center success. In this position, you'll use data, analytics, and workforce management tools to forecast staffing needs, optimize schedules, monitor real-time performance, and improve",
+    "source": "Adzuna"
+  },
+  {
+    "id": "6026106547",
+    "title": "Analyst - Workforce Management Remote",
+    "company": "Maximus",
+    "location": "Archer, Laramie County",
+    "url": "https://www.adzuna.com/details/6026106547?utm_medium=api&utm_source=f6273cbd",
+    "date_posted": "2026-12-31T00:12:14Z",
+    "description_snippet": "Maximus is looking to fill a Workforce Management position that plays a key role in driving call center success. In this position, you'll use data, analytics, and workforce management tools to forecast staffing needs, optimize schedules, monitor real-time performance, and improve",
+    "source": "Adzuna"
+  },
+  {
+    "id": "6026105784",
+    "title": "Analyst - Workforce Management Remote",
+    "company": "Maximus",
+    "location": "Wyoming, Kent County",
+    "url": "https://www.adzuna.com/details/6026105784?utm_medium=api&utm_source=f6273cbd",
+    "date_posted": "2026-12-31T00:10:37Z",
+    "description_snippet": "Maximus is looking to fill a Workforce Management position that plays a key role in driving call center success. In this position, you'll use data, analytics, and workforce management tools to forecast staffing needs, optimize schedules, monitor real-time performance, and improve",
+    "source": "Adzuna"
+  },
+  {
+    "id": "6026105765",
+    "title": "Analyst - Workforce Management Remote",
+    "company": "Maximus",
+    "location": "Bismarck, Burleigh County",
+    "url": "https://www.adzuna.com/details/6026105765?utm_medium=api&utm_source=f6273cbd",
+    "date_posted": "2026-12-31T00:10:33Z",
+    "description_snippet": "Maximus is looking to fill a Workforce Management position that plays a key role in driving call center success. In this position, you'll use data, analytics, and workforce management tools to forecast staffing needs, optimize schedules, monitor real-time performance, and improve",
+    "source": "Adzuna"
+  },
+  {
+    "id": "6026105751",
+    "title": "Analyst - Workforce Management Remote",
+    "company": "Maximus",
+    "location": "Providence, Providence County",
+    "url": "https://www.adzuna.com/details/6026105751?utm_medium=api&utm_source=f6273cbd",
+    "date_posted": "2026-12-31T00:10:30Z",
+    "description_snippet": "Maximus is looking to fill a Workforce Management position that plays a key role in driving call center success. In this position, you'll use data, analytics, and workforce management tools to forecast staffing needs, optimize schedules, monitor real-time performance, and improve",
+    "source": "Adzuna"
+  },
+  {
+    "id": "6026105638",
+    "title": "Analyst - Workforce Management Remote",
+    "company": "Maximus",
+    "location": "Douglas, Juneau",
+    "url": "https://www.adzuna.com/details/6026105638?utm_medium=api&utm_source=f6273cbd",
+    "date_posted": "2026-12-31T00:10:04Z",
+    "description_snippet": "Maximus is looking to fill a Workforce Management position that plays a key role in driving call center success. In this position, you'll use data, analytics, and workforce management tools to forecast staffing needs, optimize schedules, monitor real-time performance, and improve",
+    "source": "Adzuna"
+  },
+  {
+    "id": "6026104817",
+    "title": "Analyst - Workforce Management Remote",
+    "company": "Maximus",
+    "location": "Urbanizaci\u00f3n El Vedado, San Juan",
+    "url": "https://www.adzuna.com/details/6026104817?utm_medium=api&utm_source=f6273cbd",
+    "date_posted": "2026-12-31T00:09:14Z",
+    "description_snippet": "Maximus is looking to fill a Workforce Management position that plays a key role in driving call center success. In this position, you'll use data, analytics, and workforce management tools to forecast staffing needs, optimize schedules, monitor real-time performance, and improve",
+    "source": "Adzuna"
+  },
+  {
+    "id": "6026082917",
+    "title": "Principal Security Engineer",
+    "company": "Veracity Insurance Solutions",
+    "location": "Pleasant Grove, Utah County",
+    "url": "https://www.adzuna.com/details/6026082917?utm_medium=api&utm_source=f6273cbd",
+    "date_posted": "2026-12-30T23:36:15Z",
+    "description_snippet": "At Veracity, we aim to be a different kind of insurance partner \u2013 one that is free from outside investors, venture capital, or the pressures of a corporate parent. Ours is a culture of empowerment \u2013 one that believes in effort, results, and accountability. We believe that transpa",
+    "source": "Adzuna"
+  },
+  {
+    "id": "6026079851",
+    "title": "Online Entry-Level | Scheduling Coordinator",
+    "company": "Aisles & Abroad",
+    "location": "Chelsea and Clinton, Manhattan",
+    "url": "https://www.adzuna.com/details/6026079851?utm_medium=api&utm_source=f6273cbd",
+    "date_posted": "2026-12-30T23:35:56Z",
+    "description_snippet": "Online Entry-Level | Scheduling Coordinator Position Overview We are seeking a reliable and detail-oriented Remote Scheduling Coordinator to support client coordination and scheduling activities. This entry-level role focuses on managing requests, organizing key details, and ensu",
+    "source": "Adzuna"
+  },
+  {
+    "id": "6026079838",
+    "title": "Remote-Luxury Travel Specialist",
+    "company": "Aisles & Abroad",
+    "location": "Chelsea and Clinton, Manhattan",
+    "url": "https://www.adzuna.com/details/6026079838?utm_medium=api&utm_source=f6273cbd",
+    "date_posted": "2026-12-30T23:35:56Z",
+    "description_snippet": "Remote-Luxury Travel Specialist Position Overview We are seeking a detail-oriented and service-driven Luxury Travel Specialist to support high-end travel planning and client coordination in a remote environment. This position focuses on delivering a seamless and elevated client e",
+    "source": "Adzuna"
+  },
+  {
+    "id": "6026065541",
+    "title": "Associate - Project Finance",
+    "company": "Ecoplexus",
+    "location": "Jefferson City, Cole County",
+    "url": "https://www.adzuna.com/details/6026065541?utm_medium=api&utm_source=f6273cbd",
+    "date_posted": "2026-12-30T23:31:35Z",
+    "description_snippet": "Position: Associate - Project Finance Position Type: Full Time Location: Remote, US-based About Ecoplexus Ecoplexus Inc. ( www.ecoplexus.com ) is a rapidly growing renewable energy development firm headquartered in San Francisco, with offices in North Carolina, Dallas, Mexico Cit",
+    "source": "Adzuna"
+  },
+  {
+    "id": "6026065548",
+    "title": "Associate - Project Finance",
+    "company": "Ecoplexus",
+    "location": "Nashville, Davidson County",
+    "url": "https://www.adzuna.com/details/6026065548?utm_medium=api&utm_source=f6273cbd",
+    "date_posted": "2026-12-30T23:31:35Z",
+    "description_snippet": "Position: Associate - Project Finance Position Type: Full Time Location: Remote, US-based About Ecoplexus Ecoplexus Inc. ( www.ecoplexus.com ) is a rapidly growing renewable energy development firm headquartered in San Francisco, with offices in North Carolina, Dallas, Mexico Cit",
+    "source": "Adzuna"
+  },
+  {
+    "id": "6026065499",
+    "title": "Associate - Project Finance",
+    "company": "Ecoplexus",
+    "location": "Lincoln County, Nebraska",
+    "url": "https://www.adzuna.com/details/6026065499?utm_medium=api&utm_source=f6273cbd",
+    "date_posted": "2026-12-30T23:31:34Z",
+    "description_snippet": "Position: Associate - Project Finance Position Type: Full Time Location: Remote, US-based About Ecoplexus Ecoplexus Inc. ( www.ecoplexus.com ) is a rapidly growing renewable energy development firm headquartered in San Francisco, with offices in North Carolina, Dallas, Mexico Cit",
+    "source": "Adzuna"
+  },
+  {
+    "id": "6026065502",
+    "title": "Associate - Project Finance",
+    "company": "Ecoplexus",
+    "location": "Lansing, Ingham County",
+    "url": "https://www.adzuna.com/details/6026065502?utm_medium=api&utm_source=f6273cbd",
+    "date_posted": "2026-12-30T23:31:34Z",
+    "description_snippet": "Position: Associate - Project Finance Position Type: Full Time Location: Remote, US-based About Ecoplexus Ecoplexus Inc. ( www.ecoplexus.com ) is a rapidly growing renewable energy development firm headquartered in San Francisco, with offices in North Carolina, Dallas, Mexico Cit",
+    "source": "Adzuna"
+  },
+  {
     "id": "6026053530",
     "title": "Service Center Associate - Remote / Telecommute",
     "company": "CYNET SYSTEMS",
@@ -1730,6 +2620,16 @@
     "source": "Adzuna"
   },
   {
+    "id": "6025287729",
+    "title": "Level 2 Engineer (Onsite Augmentation)",
+    "company": "OSIbeyond",
+    "location": "North Bethesda, Montgomery County",
+    "url": "https://www.adzuna.com/land/ad/6025287729?se=jsjEQyAF8hGTd9Wf_bpZGA&utm_medium=api&utm_source=f6273cbd&v=793221357EA912C7F89DEA576EF6CA33291C0CF1",
+    "date_posted": "2026-12-30T03:38:43Z",
+    "description_snippet": "Since 2004, OSIbeyond has provided managed technology and cybersecurity services to commercial organizations, nonprofits, associations, and government contractors, guided by a founding principle that outstanding technical expertise must be matched by an exceptional client experie",
+    "source": "Adzuna"
+  },
+  {
     "id": "6025274645",
     "title": "Support Analyst - Silicon manufacturing",
     "company": "Aroha Technologies",
@@ -2055,6 +2955,16 @@
     "company": "Amazing Technology",
     "location": "Newport News, Newport News City",
     "url": "https://www.adzuna.com/land/ad/6025109010?se=7mKZ-lQE8hGsIccRxfR6UQ&utm_medium=api&utm_source=f6273cbd&v=D23E54BFA072AF501C9A1155CC2925FA11F57D68",
+    "date_posted": "2026-12-30T00:28:17Z",
+    "description_snippet": "Job Description Job Description Thank you for your interest. We are a premier staffing company looking to add some experienced on-call field service techs to the team. I would like to invite you to apply. Our office is in Newport News, Virginia. Field Technician - PT Position com",
+    "source": "Adzuna"
+  },
+  {
+    "id": "6025109010",
+    "title": "Field Support Technician- PT Position",
+    "company": "Amazing Technology",
+    "location": "Newport News, Newport News City",
+    "url": "https://www.adzuna.com/land/ad/6025109010?se=tonYQSAF8hGqxv1Fnqpjbw&utm_medium=api&utm_source=f6273cbd&v=D23E54BFA072AF501C9A1155CC2925FA11F57D68",
     "date_posted": "2026-12-30T00:28:17Z",
     "description_snippet": "Job Description Job Description Thank you for your interest. We are a premier staffing company looking to add some experienced on-call field service techs to the team. I would like to invite you to apply. Our office is in Newport News, Virginia. Field Technician - PT Position com",
     "source": "Adzuna"
@@ -14820,6 +15730,16 @@
     "source": "Adzuna"
   },
   {
+    "id": "6018562025",
+    "title": "Security Field Supervisor",
+    "company": "Allied Universal",
+    "location": "Jacksonville, Onslow County",
+    "url": "https://www.adzuna.com/land/ad/6018562025?se=5PyOPyAF8hGqxv1Fnqpjbw&utm_medium=api&utm_source=f6273cbd&v=0D3C7151ABBCA17A871DF2B5058E025616B64DFD",
+    "date_posted": "2026-12-23T11:43:17Z",
+    "description_snippet": "Job Description Job Description Overview Company Overview: Allied Universal\u00ae, North America\u2019s leading security and facility services company, offers rewarding careers that provide you a sense of purpose. While working in a dynamic, welcoming, and collaborative workplace, you will",
+    "source": "Adzuna"
+  },
+  {
     "id": "6018558081",
     "title": "Field Service - Managed Access Technician",
     "company": "Mobile Technologies Inc",
@@ -21865,6 +22785,16 @@
     "company": "Rula Health",
     "location": "East Union, King County",
     "url": "https://www.adzuna.com/land/ad/6016425096?se=yLTovtME8hGnQ5_g8Ip7DQ&utm_medium=api&utm_source=f6273cbd&v=E45A3ABA4C559F558497D654BEE955E656356EB2",
+    "date_posted": "2026-12-21T20:27:00Z",
+    "description_snippet": "About Rula Rula is a comprehensive behavioral health solution that works with a network of licensed clinicians to deliver high-quality care to individuals, couples, and families. By taking care of all the new client marketing and administrative heavy-lifting, we allow providers a",
+    "source": "Adzuna"
+  },
+  {
+    "id": "6016425096",
+    "title": "Licensed Marriage and Family Therapist (LMFT) (No Associates) - Remote",
+    "company": "Rula Health",
+    "location": "East Union, King County",
+    "url": "https://www.adzuna.com/land/ad/6016425096?se=2oEBPiAF8hGNgcpXESgjaQ&utm_medium=api&utm_source=f6273cbd&v=E45A3ABA4C559F558497D654BEE955E656356EB2",
     "date_posted": "2026-12-21T20:27:00Z",
     "description_snippet": "About Rula Rula is a comprehensive behavioral health solution that works with a network of licensed clinicians to deliver high-quality care to individuals, couples, and families. By taking care of all the new client marketing and administrative heavy-lifting, we allow providers a",
     "source": "Adzuna"
@@ -42725,6 +43655,16 @@
     "company": "Classic Collision",
     "location": "Hesperia, San Bernardino County",
     "url": "https://www.adzuna.com/land/ad/6009483017?se=ughGxtME8hGTd9Wf_bpZGA&utm_medium=api&utm_source=f6273cbd&v=FBC2ED8EA602C7EDF098B698920A7A57AE36C392",
+    "date_posted": "2026-12-18T05:00:30Z",
+    "description_snippet": "Compliance Coordinator $75k-$85k, depending on experience PRIMARY OBJECTIVES/JOB SUMMARY The Central Review Compliance Coordinator ensures Classic Collision operates within carrier guidelines, OE standards, and internal compliance procedures. This role requires accuracy in estima",
+    "source": "Adzuna"
+  },
+  {
+    "id": "6009483017",
+    "title": "Compliance Coordinator (Remote)",
+    "company": "Classic Collision",
+    "location": "Hesperia, San Bernardino County",
+    "url": "https://www.adzuna.com/land/ad/6009483017?se=nlCFRSAF8hGTd9Wf_bpZGA&utm_medium=api&utm_source=f6273cbd&v=FBC2ED8EA602C7EDF098B698920A7A57AE36C392",
     "date_posted": "2026-12-18T05:00:30Z",
     "description_snippet": "Compliance Coordinator $75k-$85k, depending on experience PRIMARY OBJECTIVES/JOB SUMMARY The Central Review Compliance Coordinator ensures Classic Collision operates within carrier guidelines, OE standards, and internal compliance procedures. This role requires accuracy in estima",
     "source": "Adzuna"
@@ -76645,6 +77585,16 @@
     "company": "Orchard",
     "location": "Crystal, Arlington County",
     "url": "https://www.adzuna.com/land/ad/5996995443?se=1gwnwNME8hGTd9Wf_bpZGA&utm_medium=api&utm_source=f6273cbd&v=214B22A4394ED6FF6AA52B44609F7CF49E8F4367",
+    "date_posted": "2026-12-10T00:31:26Z",
+    "description_snippet": "Project Management Office (PMO) Analyst Remote within the Metro DC Area (some visits to the Pentagon) Must be a U.S. Citizen with an active or interim Secret Clearance @Orchard LLC is looking to identify a detail-oriented, organized, and proactive PMO Analyst to support our clien",
+    "source": "Adzuna"
+  },
+  {
+    "id": "5996995443",
+    "title": "Project Management Office Analyst",
+    "company": "Orchard",
+    "location": "Crystal, Arlington County",
+    "url": "https://www.adzuna.com/land/ad/5996995443?se=JNAhPyAF8hGTd9Wf_bpZGA&utm_medium=api&utm_source=f6273cbd&v=214B22A4394ED6FF6AA52B44609F7CF49E8F4367",
     "date_posted": "2026-12-10T00:31:26Z",
     "description_snippet": "Project Management Office (PMO) Analyst Remote within the Metro DC Area (some visits to the Pentagon) Must be a U.S. Citizen with an active or interim Secret Clearance @Orchard LLC is looking to identify a detail-oriented, organized, and proactive PMO Analyst to support our clien",
     "source": "Adzuna"
@@ -110917,436 +111867,6 @@
     "url": "https://www.adzuna.com/land/ad/5985276931?se=Is-1Sjbu8RGTPshBeuvjLQ&utm_medium=api&utm_source=f6273cbd&v=81DFCAA977E276632FE59457D61D86B3DE996E0F",
     "date_posted": "2026-12-01T15:35:30Z",
     "description_snippet": "Would you like to join an international team working to improve the future of healthcare? Do you want to enhance the lives of millions of people? Grifols is a global healthcare company that since 1909 has been working to improve the health and well-being of people around the worl",
-    "source": "Adzuna"
-  },
-  {
-    "id": "5985046944",
-    "title": "Remote Venture Capital Analyst",
-    "company": "Turing Enterprise Inc.",
-    "location": "New York City, New York",
-    "url": "https://www.adzuna.com/details/5985046944?utm_medium=api&utm_source=f6273cbd",
-    "date_posted": "2026-12-01T13:08:44Z",
-    "description_snippet": "About Turing: Based in San Francisco, California, Turing is the world\u2019s leading research accelerator for frontier AI labs and a trusted partner for global enterprises deploying advanced AI systems. Turing supports customers in two ways: first, by accelerating frontier research wi",
-    "source": "Adzuna"
-  },
-  {
-    "id": "5985046949",
-    "title": "Remote Venture Capital Analyst",
-    "company": "Turing Enterprise Inc.",
-    "location": "San Francisco, California",
-    "url": "https://www.adzuna.com/details/5985046949?utm_medium=api&utm_source=f6273cbd",
-    "date_posted": "2026-12-01T13:08:44Z",
-    "description_snippet": "About Turing: Based in San Francisco, California, Turing is the world\u2019s leading research accelerator for frontier AI labs and a trusted partner for global enterprises deploying advanced AI systems. Turing supports customers in two ways: first, by accelerating frontier research wi",
-    "source": "Adzuna"
-  },
-  {
-    "id": "5985046946",
-    "title": "Remote Venture Capital Analyst",
-    "company": "Turing Enterprise Inc.",
-    "location": "Seattle, King County",
-    "url": "https://www.adzuna.com/details/5985046946?utm_medium=api&utm_source=f6273cbd",
-    "date_posted": "2026-12-01T13:08:44Z",
-    "description_snippet": "About Turing: Based in San Francisco, California, Turing is the world\u2019s leading research accelerator for frontier AI labs and a trusted partner for global enterprises deploying advanced AI systems. Turing supports customers in two ways: first, by accelerating frontier research wi",
-    "source": "Adzuna"
-  },
-  {
-    "id": "5985046712",
-    "title": "Remote Quantitative Finance Analyst",
-    "company": "Turing Enterprise Inc.",
-    "location": "San Francisco, California",
-    "url": "https://www.adzuna.com/details/5985046712?utm_medium=api&utm_source=f6273cbd",
-    "date_posted": "2026-12-01T13:08:42Z",
-    "description_snippet": "About Turing: Based in San Francisco, California, Turing is the world\u2019s leading research accelerator for frontier AI labs and a trusted partner for global enterprises deploying advanced AI systems. Turing supports customers in two ways: first, by accelerating frontier research wi",
-    "source": "Adzuna"
-  },
-  {
-    "id": "5985046713",
-    "title": "Remote Quantitative Finance Analyst",
-    "company": "Turing Enterprise Inc.",
-    "location": "New York City, New York",
-    "url": "https://www.adzuna.com/details/5985046713?utm_medium=api&utm_source=f6273cbd",
-    "date_posted": "2026-12-01T13:08:42Z",
-    "description_snippet": "About Turing: Based in San Francisco, California, Turing is the world\u2019s leading research accelerator for frontier AI labs and a trusted partner for global enterprises deploying advanced AI systems. Turing supports customers in two ways: first, by accelerating frontier research wi",
-    "source": "Adzuna"
-  },
-  {
-    "id": "5985046714",
-    "title": "Remote Quantitative Finance Analyst",
-    "company": "Turing Enterprise Inc.",
-    "location": "Seattle, King County",
-    "url": "https://www.adzuna.com/details/5985046714?utm_medium=api&utm_source=f6273cbd",
-    "date_posted": "2026-12-01T13:08:42Z",
-    "description_snippet": "About Turing: Based in San Francisco, California, Turing is the world\u2019s leading research accelerator for frontier AI labs and a trusted partner for global enterprises deploying advanced AI systems. Turing supports customers in two ways: first, by accelerating frontier research wi",
-    "source": "Adzuna"
-  },
-  {
-    "id": "5985046654",
-    "title": "Remote Production & Operations Supervisors (Manufacturing)",
-    "company": "Turing Enterprise Inc.",
-    "location": "San Francisco, California",
-    "url": "https://www.adzuna.com/details/5985046654?utm_medium=api&utm_source=f6273cbd",
-    "date_posted": "2026-12-01T13:08:41Z",
-    "description_snippet": "Turing is looking for candidates with strong experience in manufacturing operations, production workflow management, and team supervision, particularly at the level expected for frontline production or operations leads. Role overview: In this role, you will contribute to projects",
-    "source": "Adzuna"
-  },
-  {
-    "id": "5985046662",
-    "title": "Remote Production & Operations Supervisors (Manufacturing)",
-    "company": "Turing Enterprise Inc.",
-    "location": "Seattle, King County",
-    "url": "https://www.adzuna.com/details/5985046662?utm_medium=api&utm_source=f6273cbd",
-    "date_posted": "2026-12-01T13:08:41Z",
-    "description_snippet": "Turing is looking for candidates with strong experience in manufacturing operations, production workflow management, and team supervision, particularly at the level expected for frontline production or operations leads. Role overview: In this role, you will contribute to projects",
-    "source": "Adzuna"
-  },
-  {
-    "id": "5985046655",
-    "title": "Remote Production & Operations Supervisors (Manufacturing)",
-    "company": "Turing Enterprise Inc.",
-    "location": "New York City, New York",
-    "url": "https://www.adzuna.com/details/5985046655?utm_medium=api&utm_source=f6273cbd",
-    "date_posted": "2026-12-01T13:08:41Z",
-    "description_snippet": "Turing is looking for candidates with strong experience in manufacturing operations, production workflow management, and team supervision, particularly at the level expected for frontline production or operations leads. Role overview: In this role, you will contribute to projects",
-    "source": "Adzuna"
-  },
-  {
-    "id": "5985005696",
-    "title": "Roofing and Exterior Repair Technician",
-    "company": "PJ Fitzpatrick",
-    "location": "Philadelphia, Philadelphia County",
-    "url": "https://www.adzuna.com/land/ad/5985005696?se=LGjHDq7z8RGWHrfZyhfk8g&utm_medium=api&utm_source=f6273cbd&v=644AEAB00A7D8C48EA6A1BFCA2279E12916B19DC",
-    "date_posted": "2026-12-01T12:50:17Z",
-    "description_snippet": "Job Description Job Description \\n The PICC Virtual Repair Technician (VRT) is responsible for providing remote technical support to customers with warranty and service-related concerns. The primary objective of this role is to accurately diagnose and resolve issues without requi",
-    "source": "Adzuna"
-  },
-  {
-    "id": "5985000967",
-    "title": "HSE Program Administrator",
-    "company": "Atlas Sand Employee Company, LLC.",
-    "location": "Stanton, Martin County",
-    "url": "https://www.adzuna.com/land/ad/5985000967?se=OjB_IyTv8RGPT_vv_v1_SQ&utm_medium=api&utm_source=f6273cbd&v=FCB70CF9463ABE2E5745A43F1B0047750F247272",
-    "date_posted": "2026-12-01T12:48:45Z",
-    "description_snippet": "Job Description Job Description Who We Are : \\n \\n Atlas Energy Solutions Inc. (NYSE: AESI) is a leading solutions provider to the energy industry. Atlas\u2019 portfolio of offerings includes oilfield logistics, distributed power systems, and the largest proppant supply network in the",
-    "source": "Adzuna"
-  },
-  {
-    "id": "5984997193",
-    "title": "Restoration Sales (Emergency Response Coordinator)",
-    "company": "Merit Restorations",
-    "location": "Chesapeake, Chesapeake City",
-    "url": "https://www.adzuna.com/land/ad/5984997193?se=fqwoTjbu8RGCVKvD_uTuqg&utm_medium=api&utm_source=f6273cbd&v=E09188D16CF1BA9BE945B48986C850378EC97BC0",
-    "date_posted": "2026-12-01T12:47:46Z",
-    "description_snippet": "Job Description Job Description Welcome to Merit Restorations. \\n We specialize in mitigating and rebuilding residential and commercial properties damaged by fire, water, storms, and other disasters. We partner with leading insurance carriers and handle everything from emergency",
-    "source": "Adzuna"
-  },
-  {
-    "id": "5984915346",
-    "title": "Pricing Analyst - REMOTE",
-    "company": "Prime Therapeutics",
-    "location": "Tarrytown, Travis County",
-    "url": "https://www.adzuna.com/details/5984915346?utm_medium=api&utm_source=f6273cbd",
-    "date_posted": "2026-12-01T12:02:58Z",
-    "description_snippet": "Home Full time R-17325 At Prime Therapeutics (Prime), we are a different kind of PBM, with a purpose beyond profits and a unique ability to connect care for those we serve. Looking for a purpose-driven career? Come build the future of pharmacy with us. Job Posting Title Pricing A",
-    "source": "Adzuna"
-  },
-  {
-    "id": "5984914642",
-    "title": "Vehicle Return Clerk (Remote)",
-    "company": "Morley",
-    "location": "Tarrytown, Travis County",
-    "url": "https://www.adzuna.com/details/5984914642?utm_medium=api&utm_source=f6273cbd",
-    "date_posted": "2026-12-01T12:01:49Z",
-    "description_snippet": "About the Role _Location: Remote - Michigan residents_ Do you have a strong eye for detail? This could be a great opportunity for you - especially if you're interested in working from home! As a remote Vehicle Return Clerk (Repurchase Coordinator) at Morley, you'll help arrange t",
-    "source": "Adzuna"
-  },
-  {
-    "id": "5984914573",
-    "title": "Accounts Receivable Associate",
-    "company": "Sevita",
-    "location": "Tarrytown, Travis County",
-    "url": "https://www.adzuna.com/details/5984914573?utm_medium=api&utm_source=f6273cbd",
-    "date_posted": "2026-12-01T12:01:43Z",
-    "description_snippet": "D&S Community Services , a part of the Sevita family, provides community-based services for individuals with intellectual and developmental disabilities. Here we believe every person has the right to live well, and everyone deserves to have a fulfilling career. You'll join a miss",
-    "source": "Adzuna"
-  },
-  {
-    "id": "5984910721",
-    "title": "Remote Workday HRIS Analyst (Time Tracking)",
-    "company": "Insight Global",
-    "location": "Old Sixth Ward, Houston",
-    "url": "https://www.adzuna.com/details/5984910721?utm_medium=api&utm_source=f6273cbd",
-    "date_posted": "2026-12-01T11:57:17Z",
-    "description_snippet": "Job Description We are seeking a highly experienced Senior HRIS Analyst specializing in Workday Time Tracking to serve as the functional expert responsible for the design, configuration, optimization, and ongoing support of Workday Time Tracking solutions. This role will partner",
-    "source": "Adzuna"
-  },
-  {
-    "id": "5984907292",
-    "title": "Business Analyst",
-    "company": "GovCIO",
-    "location": "Tarrytown, Travis County",
-    "url": "https://www.adzuna.com/details/5984907292?utm_medium=api&utm_source=f6273cbd",
-    "date_posted": "2026-12-01T11:54:15Z",
-    "description_snippet": "United States Suitability/Public Trust Fully remote Information Technology Overview GovCIO is currently hiring for Business Analyst with 8 years experience supporting the United States Postal Service (USPS) identifing business problems, gathers requirements, analyzes processes, a",
-    "source": "Adzuna"
-  },
-  {
-    "id": "5984901056",
-    "title": "Intrusion Analyst (Remote)",
-    "company": "CrowdStrike",
-    "location": "Tarrytown, Travis County",
-    "url": "https://www.adzuna.com/details/5984901056?utm_medium=api&utm_source=f6273cbd",
-    "date_posted": "2026-12-01T11:47:29Z",
-    "description_snippet": "USA - Remote Full time R31150 As a global leader in cybersecurity, CrowdStrike protects the people, processes and technologies that drive modern organizations. Since 2011, our mission hasn't changed - we're here to stop breaches, and we've redefined modern security with the world",
-    "source": "Adzuna"
-  },
-  {
-    "id": "5984897402",
-    "title": "Business Analyst",
-    "company": "GovCIO",
-    "location": "Concord, Merrimack County",
-    "url": "https://www.adzuna.com/land/ad/5984897402?se=VAIuSjbu8RGmp-RlV4Co-g&utm_medium=api&utm_source=f6273cbd&v=CA3BCF1210CBE92EC8581AA88E32296A04420FD2",
-    "date_posted": "2026-12-01T11:38:48Z",
-    "description_snippet": "United States Suitability/Public Trust Fully remote Information Technology Overview GovCIO is currently hiring for Business Analyst with 8 years experience supporting the United States Postal Service (USPS) identifing business problems, gathers requirements, analyzes processes, a",
-    "source": "Adzuna"
-  },
-  {
-    "id": "5984890552",
-    "title": "Power Platform Developer",
-    "company": "Technica Corporation",
-    "location": "Crystal, Arlington County",
-    "url": "https://www.adzuna.com/details/5984890552?utm_medium=api&utm_source=f6273cbd",
-    "date_posted": "2026-12-01T11:30:06Z",
-    "description_snippet": "Technica Corporation is seeking a Power Platform Developer, Senior who will Collaborate with stakeholders to gather and understand requirements. Create wireframes, mockups, and prototypes to visualize the user interface. Key Responsibilities: Design, develop, and maintain advance",
-    "source": "Adzuna"
-  },
-  {
-    "id": "5984888176",
-    "title": "Junior Systems Administrator (remote)",
-    "company": "ISHPI Information Technologies",
-    "location": "US",
-    "url": "https://www.adzuna.com/details/5984888176?utm_medium=api&utm_source=f6273cbd",
-    "date_posted": "2026-12-01T11:24:03Z",
-    "description_snippet": "ISHPI provides engineering, information technology, cybersecurity, and operational support services to the Department of Defense (DoD) and Department of the Navy (DoN) under the NIWC Atlantic Software Services contract. This effort supports the design, development, integration, o",
-    "source": "Adzuna"
-  },
-  {
-    "id": "5984888174",
-    "title": "Management Analyst (Remote)",
-    "company": "ISHPI Information Technologies",
-    "location": "US",
-    "url": "https://www.adzuna.com/details/5984888174?utm_medium=api&utm_source=f6273cbd",
-    "date_posted": "2026-12-01T11:24:03Z",
-    "description_snippet": "NIWC Atlantic Software Services requires ISHPI to provide emerging Department of Defense (DoD) and Department of Navy (DON) information technology, to design, develop, engineer, and maintain systems that will improve customer organizational efficiency. ISHPI provides support in t",
-    "source": "Adzuna"
-  },
-  {
-    "id": "5984883796",
-    "title": "AC247 - Full Time Executive & Personal Assistant - Mill Valley",
-    "company": "British American Household Staffing",
-    "location": "Mill Valley, Marin County",
-    "url": "https://www.adzuna.com/details/5984883796?utm_medium=api&utm_source=f6273cbd",
-    "date_posted": "2026-12-01T11:10:26Z",
-    "description_snippet": "The co-founder and COO of a fast-growing beauty brand is seeking a sharp, discreet, and highly organized Executive and Personal Assistant to be her right hand across both her professional and personal life. This is a hybrid role for someone equally at ease managing a fast-moving",
-    "source": "Adzuna"
-  },
-  {
-    "id": "5984877103",
-    "title": "Fully Remote - Client Experience Associate",
-    "company": "AO Garcia Agency",
-    "location": "Vienna, Wood County",
-    "url": "https://www.adzuna.com/details/5984877103?utm_medium=api&utm_source=f6273cbd",
-    "date_posted": "2026-12-01T11:00:47Z",
-    "description_snippet": "Virtual consultant role. You assess needs, teach options, and stay in the relationship after the first meeting. Admin is part of the job: notes, appointments, CRM hygiene. What comes with the seat \u2022 No cold calling \u2022 Qualified-interest pipeline \u2022 Performance-based advancement \u2022 F",
-    "source": "Adzuna"
-  },
-  {
-    "id": "5984873084",
-    "title": "Work From Home - Client Care Coordinator",
-    "company": "AO Garcia Agency",
-    "location": "Chattanooga, Hamilton County",
-    "url": "https://www.adzuna.com/details/5984873084?utm_medium=api&utm_source=f6273cbd",
-    "date_posted": "2026-12-01T10:59:51Z",
-    "description_snippet": "Virtual consultant role. You assess needs, teach options, and stay in the relationship after the first meeting. Admin is part of the job: notes, appointments, CRM hygiene. What comes with the seat \u2022 No cold calling \u2022 Qualified-interest pipeline \u2022 Performance-based advancement \u2022 F",
-    "source": "Adzuna"
-  },
-  {
-    "id": "5984871383",
-    "title": "Benefits Guidance Associate - Work From Home",
-    "company": "AO Garcia Agency",
-    "location": "Fayetteville, Washington County",
-    "url": "https://www.adzuna.com/details/5984871383?utm_medium=api&utm_source=f6273cbd",
-    "date_posted": "2026-12-01T10:58:48Z",
-    "description_snippet": "Virtual consultant role. You assess needs, teach options, and stay in the relationship after the first meeting. Admin is part of the job: notes, appointments, CRM hygiene. What comes with the seat \u2022 No cold calling \u2022 Qualified-interest pipeline \u2022 Performance-based advancement \u2022 F",
-    "source": "Adzuna"
-  },
-  {
-    "id": "5984863789",
-    "title": "Client Care Coordinator - Work From Home",
-    "company": "AO Garcia Agency",
-    "location": "Laurel, Sussex County",
-    "url": "https://www.adzuna.com/details/5984863789?utm_medium=api&utm_source=f6273cbd",
-    "date_posted": "2026-12-01T10:48:55Z",
-    "description_snippet": "This is a remote financial-services seat built around warm leads and a training system. If you are competitive and willing to be coached, it can become a long-term career. If you want a job with no conversations, it will not. Daily work \u2022 Speak with people who asked for informati",
-    "source": "Adzuna"
-  },
-  {
-    "id": "5984849353",
-    "title": "Online - Itinerary Support Representative - No Experience Needed",
-    "company": "Destination Careers",
-    "location": "New York City, New York",
-    "url": "https://www.adzuna.com/details/5984849353?utm_medium=api&utm_source=f6273cbd",
-    "date_posted": "2026-12-01T10:23:39Z",
-    "description_snippet": "Itinerary Support Coordinator \u2013 Remote Location: Remote (United States) About Us : We are a coordination-focused services company that supports clients with planning, scheduling, and experience-related logistics. We assist with organizing itineraries, timelines, and reservations",
-    "source": "Adzuna"
-  },
-  {
-    "id": "5984797455",
-    "title": "Pathology Care Coordinator",
-    "company": "Aspire Dermatology LLC",
-    "location": "Meadowbrook, Shelby County",
-    "url": "https://www.adzuna.com/land/ad/5984797455?se=nCB_Rzbu8RGCVKvD_uTuqg&utm_medium=api&utm_source=f6273cbd&v=16C04C35A547E695B3F25B2A883B0BCDEBE4F440",
-    "date_posted": "2026-12-01T09:03:40Z",
-    "description_snippet": "We are seeking Professional, Remote Pathology Care Coordinator to help us provide excellent quality of care to our patients. Company description: Aspire Dermatology is a highly professional provider of comprehensive dermatology services, with twelve conveniently located offices t",
-    "source": "Adzuna"
-  },
-  {
-    "id": "5984795594",
-    "title": "Office Clerk",
-    "company": "ATA Services Inc",
-    "location": "Albuquerque, Bernalillo County",
-    "url": "https://www.adzuna.com/land/ad/5984795594?se=nCB_Rzbu8RGCVKvD_uTuqg&utm_medium=api&utm_source=f6273cbd&v=53AE9C6D972470457D91E8FCFC0ABDE773B57927",
-    "date_posted": "2026-12-01T09:03:23Z",
-    "description_snippet": "ATA Services, Inc. is currently seeking to hire a part-time Office Clerk to work on a long-term temporary assignment. Pay Rate: $18.00 per hour Start Date: Immediate Assignment End Date: June 30, 2027 Hours: 20 hours per week Remote position \u2013 MUST LIVE IN NEW MEXICO Position Sum",
-    "source": "Adzuna"
-  },
-  {
-    "id": "5984704645",
-    "title": "GOLDEN VALLEY, AZ - IT DEPLOYMENT AND MIGRATION SUPPORT",
-    "company": "Heunets",
-    "location": "Golden Valley, Mohave County",
-    "url": "https://www.adzuna.com/details/5984704645?utm_medium=api&utm_source=f6273cbd",
-    "date_posted": "2026-12-01T08:20:42Z",
-    "description_snippet": "We are seeking a skilled Desktop Support Technician to join our team as a 1099 independent contractor. The technicians will be responsible for providing on-site Level 2 technical support, infrastructure migration, and Smart Hands support throughout the various phases of the proje",
-    "source": "Adzuna"
-  },
-  {
-    "id": "5984704643",
-    "title": "CHLORIDE, AZ - IT DEPLOYMENT AND MIGRATION SUPPORT",
-    "company": "Heunets",
-    "location": "Chloride, Sierra County",
-    "url": "https://www.adzuna.com/details/5984704643?utm_medium=api&utm_source=f6273cbd",
-    "date_posted": "2026-12-01T08:20:42Z",
-    "description_snippet": "We are seeking a skilled Desktop Support Technician to join our team as a 1099 independent contractor. The technicians will be responsible for providing on-site Level 2 technical support, infrastructure migration, and Smart Hands support throughout the various phases of the proje",
-    "source": "Adzuna"
-  },
-  {
-    "id": "5984703863",
-    "title": "Remote Travel Booking Coordinator",
-    "company": "Sunkissedandmoonlitravel",
-    "location": "Phoenix, Maricopa County",
-    "url": "https://www.adzuna.com/details/5984703863?utm_medium=api&utm_source=f6273cbd",
-    "date_posted": "2026-12-01T08:20:37Z",
-    "description_snippet": "We are looking for an organized and detail-oriented Remote Travel Booking Coordinator to assist with coordinating travel arrangements, organizing booking details, and ensuring all plans are accurate and well-structured for clients. This position involves a mix of administrative s",
-    "source": "Adzuna"
-  },
-  {
-    "id": "5984653775",
-    "title": "Credit Analyst - Contract (Remote)",
-    "company": "Employer.com",
-    "location": "San Francisco, California",
-    "url": "https://www.adzuna.com/details/5984653775?utm_medium=api&utm_source=f6273cbd",
-    "date_posted": "2026-12-01T08:06:03Z",
-    "description_snippet": "Job Description Our client is an AI safety and research company headquartered in San Francisco. Its mission is to create reliable, interpretable, and steerable AI systems that are safe and beneficial for users and for society as a whole. The company is a quickly growing group of",
-    "source": "Adzuna"
-  },
-  {
-    "id": "5984550331",
-    "title": "Security Systems Technical Support Representative",
-    "company": "Johnson Controls",
-    "location": "Charlotte, Mecklenburg County",
-    "url": "https://www.adzuna.com/land/ad/5984550331?se=VAIuSjbu8RGmp-RlV4Co-g&utm_medium=api&utm_source=f6273cbd&v=CF1EB0284E223FDB410C01B77F874DDC5A2F5829",
-    "date_posted": "2026-12-01T07:14:01Z",
-    "description_snippet": "Provide technical support and maintenance for corporate physical security systems, including alarms, digital video and card access. Diagnose issues, program systems remotely, coordinate vendor repairs, update system information and escalate unresolved risks to help keep security",
-    "source": "Adzuna"
-  },
-  {
-    "id": "5984531379",
-    "title": "Identity Operation Engineer",
-    "company": "Ekman Associates, Inc",
-    "location": "Los Angeles, Los Angeles County",
-    "url": "https://www.adzuna.com/land/ad/5984531379?se=XgmbSTbu8RGTPshBeuvjLQ&utm_medium=api&utm_source=f6273cbd&v=B087252BE4AC24C54115935A43654145C9E7260A",
-    "date_posted": "2026-12-01T07:00:19Z",
-    "description_snippet": "Job Description Job Description \\n Job Description \\n \\n Title: Identity Operation Engineer \\n Location: Nashville, TN / 4 days onsite and 1 day remote \\n \\n Ekman Associates is a management consulting firm that specializes in developing business, digital, and technology strategy",
-    "source": "Adzuna"
-  },
-  {
-    "id": "5984529432",
-    "title": "_ Immediate Remote Openings | Beginner Friendly | No Experience Needed",
-    "company": "Globe Life AO",
-    "location": "US",
-    "url": "https://www.adzuna.com/details/5984529432?utm_medium=api&utm_source=f6273cbd",
-    "date_posted": "2026-12-01T06:58:55Z",
-    "description_snippet": "Company: Globe Life AO Location: 100% Remote (Work from Anywhere) Job Type: Full-Time or Part-Time Start Date: Immediate Openings Available Globe Life AO has a remote opportunity where entry-level candidates are welcome, with the ability to start as soon as possible. We\u2019re lookin",
-    "source": "Adzuna"
-  },
-  {
-    "id": "5984511261",
-    "title": "Remote Care Coordinator Chronic Care Management (CCM) (Needs Point Click Care Experience)",
-    "company": "SNF Healthcare",
-    "location": "US",
-    "url": "https://www.adzuna.com/details/5984511261?utm_medium=api&utm_source=f6273cbd",
-    "date_posted": "2026-12-01T06:44:50Z",
-    "description_snippet": "SNF Healthcare - We are seeking a detail-oriented and tech-savvy Care Coordinator to perform CCM (Chronic Care Management) chart reviews for Long Term Care patients remotely. The ideal candidate is a quick learner , proficient with software systems and EHRs (especially PointClick",
-    "source": "Adzuna"
-  },
-  {
-    "id": "5984422148",
-    "title": "Travel Med Surg / Telemetry RN",
-    "company": "American Traveler",
-    "location": "Fircrest, Pierce County",
-    "url": "https://www.adzuna.com/land/ad/5984422148?se=TGt0BW3w8RGY4okLTBGrZA&utm_medium=api&utm_source=f6273cbd&v=F196D614E3C6F811330BA84191A1FB16C608826F",
-    "date_posted": "2026-12-01T05:44:13Z",
-    "description_snippet": "Job Description \\n American Traveler is seeking a travel nurse RN Med Surg / Telemetry for a travel nursing job in Tacoma, Washington. Job Description & Requirements\\n \\n Specialty: Med Surg / Telemetry \\n Discipline: RN \\n Start Date: 12/21/2026 \\n Duration: 13 weeks \\n 36 hours",
-    "source": "Adzuna"
-  },
-  {
-    "id": "5984422148",
-    "title": "Travel Med Surg / Telemetry RN",
-    "company": "American Traveler",
-    "location": "Fircrest, Pierce County",
-    "url": "https://www.adzuna.com/land/ad/5984422148?se=pqUOabzw8RGeBt23hAuzJg&utm_medium=api&utm_source=f6273cbd&v=F196D614E3C6F811330BA84191A1FB16C608826F",
-    "date_posted": "2026-12-01T05:44:13Z",
-    "description_snippet": "Job Description \\n American Traveler is seeking a travel nurse RN Med Surg / Telemetry for a travel nursing job in Tacoma, Washington. Job Description & Requirements\\n \\n Specialty: Med Surg / Telemetry \\n Discipline: RN \\n Start Date: 12/21/2026 \\n Duration: 13 weeks \\n 36 hours",
-    "source": "Adzuna"
-  },
-  {
-    "id": "5984422148",
-    "title": "Travel Med Surg / Telemetry RN",
-    "company": "American Traveler",
-    "location": "Fircrest, Pierce County",
-    "url": "https://www.adzuna.com/land/ad/5984422148?se=zkw4SgXx8RGd66TepZIIPg&utm_medium=api&utm_source=f6273cbd&v=F196D614E3C6F811330BA84191A1FB16C608826F",
-    "date_posted": "2026-12-01T05:44:13Z",
-    "description_snippet": "Job Description \\n American Traveler is seeking a travel nurse RN Med Surg / Telemetry for a travel nursing job in Tacoma, Washington. Job Description & Requirements\\n \\n Specialty: Med Surg / Telemetry \\n Discipline: RN \\n Start Date: 12/21/2026 \\n Duration: 13 weeks \\n 36 hours",
-    "source": "Adzuna"
-  },
-  {
-    "id": "5984422148",
-    "title": "Travel Med Surg / Telemetry RN",
-    "company": "American Traveler",
-    "location": "Fircrest, Pierce County",
-    "url": "https://www.adzuna.com/land/ad/5984422148?se=AC7lbs_x8RGd66TepZIIPg&utm_medium=api&utm_source=f6273cbd&v=F196D614E3C6F811330BA84191A1FB16C608826F",
-    "date_posted": "2026-12-01T05:44:13Z",
-    "description_snippet": "Job Description \\n American Traveler is seeking a travel nurse RN Med Surg / Telemetry for a travel nursing job in Tacoma, Washington. Job Description & Requirements\\n \\n Specialty: Med Surg / Telemetry \\n Discipline: RN \\n Start Date: 12/21/2026 \\n Duration: 13 weeks \\n 36 hours",
-    "source": "Adzuna"
-  },
-  {
-    "id": "5984422148",
-    "title": "Travel Med Surg / Telemetry RN",
-    "company": "American Traveler",
-    "location": "Fircrest, Pierce County",
-    "url": "https://www.adzuna.com/land/ad/5984422148?se=Zk3Q3P_x8RGIcuhQ5mYYug&utm_medium=api&utm_source=f6273cbd&v=F196D614E3C6F811330BA84191A1FB16C608826F",
-    "date_posted": "2026-12-01T05:44:13Z",
-    "description_snippet": "Job Description \\n American Traveler is seeking a travel nurse RN Med Surg / Telemetry for a travel nursing job in Tacoma, Washington. Job Description & Requirements\\n \\n Specialty: Med Surg / Telemetry \\n Discipline: RN \\n Start Date: 12/21/2026 \\n Duration: 13 weeks \\n 36 hours",
     "source": "Adzuna"
   }
 ]
